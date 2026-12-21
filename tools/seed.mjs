@@ -1,27 +1,27 @@
 // One-off: writes the first ten styles (ported from the ImpressDeck skill's craft/styles.md, our own text).
 import fs from 'node:fs'; import path from 'node:path';
 const cats = [
-  ['pitch', 'Pitch', 'Investor, sales and strategy decks: clear argument, one hero moment.', 'blueprint-night'],
-  ['explainer', 'Explainer', 'Teaching and how-it-works pieces: friendly, step by step.', 'soft-pastel'],
-  ['product', 'Product', 'Launch reels and feature tours: crisp, fast, modern.', 'glass-aurora'],
-  ['celebration', 'Celebration', 'Weddings, invitations, certificates, cards.', 'heritage-ornate'],
-  ['report', 'Report', 'Meeting recaps, briefings, reviews: calm and readable.', 'editorial-quiet'],
-  ['story', 'Story', 'Films and talks that carry a mood or a narrative.', 'cinematic-noir'],
-  ['showcase', 'Showcase', 'Brochures, portfolios, talking resumes, luxury.', 'luxe-minimal'],
+  ['occasion', 'Occasion', 'Weddings, invitations, certificates, cards, celebrations.', 'heritage-ornate'],
+  ['story-book', 'Story book', 'Narrative pieces and films that carry a mood.', 'cinematic-noir'],
+  ['document', 'Document', 'Reports, recaps, briefings, brochures that are read.', 'editorial-quiet'],
+  ['identity', 'Identity', 'Talking resumes, portfolios, personal and brand showcases.', 'luxe-minimal'],
+  ['kiosk', 'Kiosk', 'Unattended looping displays: lobbies, stands, signage.', 'glass-aurora'],
+  ['teach', 'Teach', 'Explainers and lessons: friendly, step by step.', 'soft-pastel'],
+  ['present', 'Present', 'Live talks, pitches and launches with a presenter.', 'blueprint-night'],
 ];
-fs.writeFileSync('categories.json', JSON.stringify({ version: 1, note: 'Provisional ids: align with the skill categories before the first release.', categories: cats.map(([id, name, about, defaultStyle]) => ({ id, name, about, defaultStyle })) }, null, 2) + '\n');
+fs.writeFileSync('categories.json', JSON.stringify({ version: 1, note: 'Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Present).', categories: cats.map(([id, name, about, defaultStyle]) => ({ id, name, about, defaultStyle })) }, null, 2) + '\n');
 // id, name, category, ground, ink, accent, glow, display, text, ease, tempo, motion, avoid, tags
 const S = [
- ['blueprint-night','Blueprint Night','pitch','#0d1321','#f1ead8','#f2b84b','#5ec8c0','Poppins','Inter','.45,0,.25,1','calm','Lines draw, nodes pop, one pulse rides along.','Glow on everything; filled boxes.',['technical','dark','diagram','trust']],
- ['editorial-quiet','Editorial Quiet','report','#f6f1e7','#1c1b19','#b3402a',null,'Fraunces','Inter','.33,0,.15,1','slow','Rules draw, headlines settle from a few pixels below.','Shadows, gradients, icons.',['light','serif','calm','print']],
- ['cinematic-noir','Cinematic Noir','story','#0a0a0c','#ece6da','#e0a458','#3f6f7a','Bebas Neue','Inter','.65,0,.35,1','measured','Slow dolly pushes, film grain overlay, long holds.','Bright fills; bounce.',['dark','film','moody','camera']],
- ['kinetic-type','Kinetic Type','product','#ffd400','#111111','#ff3b30',null,'Archivo Black','Archivo','.7,0,.2,1','fast','Words slam and stretch, hard cuts every 0.4 s.','More than two colours; soft easing.',['bold','type','energy','light']],
- ['heritage-ornate','Heritage Ornate','celebration','#3a0f1c','#f5e6c8','#d9a441','#ffcf70','Playfair Display','Lora','.4,0,.2,1','slow','Borders unfurl, lamps flicker softly.','Neon; sans display faces.',['warm','serif','ornament','wedding']],
- ['soft-pastel','Soft Pastel','explainer','#fdf0ee','#4a3b47','#e58aa0','#b9e0d0','Fredoka','Nunito','.34,1.4,.64,1','floaty','Blobs breathe, shapes settle with a small overshoot.','Hard black; sharp angles.',['friendly','light','rounded','playful']],
- ['glass-aurora','Glass Aurora','product','#0b1030','#eef2ff','#6ee7f9','#c084fc','Sora','Inter','.22,1,.36,1','drift','Refraction sweeps, slow parallax, two glows at most.','Flat colour; a third glow.',['dark','glass','gradient','modern']],
- ['paper-craft','Paper Craft','explainer','#f4e9d8','#2b2118','#e4572e',null,'Rubik','Rubik','.3,1.3,.5,1','tactile','Paper layers fold and slide with a soft shadow.','Gradients; glow.',['light','tactile','playful','layers']],
- ['neon-terminal','Neon Terminal','product','#05070a','#c9f4d0','#39ff88','#0f5132','JetBrains Mono','JetBrains Mono','.45,0,.25,1','stepped','Type-on in steps, a single scan line.','Glitch longer than 3 s; gradients.',['dark','mono','developer','retro']],
- ['luxe-minimal','Luxe Minimal','showcase','#0c0b0a','#efe7d8','#c9a96a',null,'Cormorant Garamond','Inter','.25,.1,.25,1','very slow','One shimmer sweeps once, long holds, nothing busy.','Extra colour; busy motion.',['dark','serif','luxury','minimal']],
+ ['blueprint-night','Blueprint Night','present','#0d1321','#f1ead8','#f2b84b','#5ec8c0','Poppins','Inter','.45,0,.25,1','calm','Lines draw, nodes pop, one pulse rides along.','Glow on everything; filled boxes.',['technical','dark','diagram','trust']],
+ ['editorial-quiet','Editorial Quiet','document','#f6f1e7','#1c1b19','#b3402a',null,'Fraunces','Inter','.33,0,.15,1','slow','Rules draw, headlines settle from a few pixels below.','Shadows, gradients, icons.',['light','serif','calm','print']],
+ ['cinematic-noir','Cinematic Noir','story-book','#0a0a0c','#ece6da','#e0a458','#3f6f7a','Bebas Neue','Inter','.65,0,.35,1','measured','Slow dolly pushes, film grain overlay, long holds.','Bright fills; bounce.',['dark','film','moody','camera']],
+ ['kinetic-type','Kinetic Type','present','#ffd400','#111111','#ff3b30',null,'Archivo Black','Archivo','.7,0,.2,1','fast','Words slam and stretch, hard cuts every 0.4 s.','More than two colours; soft easing.',['bold','type','energy','light']],
+ ['heritage-ornate','Heritage Ornate','occasion','#3a0f1c','#f5e6c8','#d9a441','#ffcf70','Playfair Display','Lora','.4,0,.2,1','slow','Borders unfurl, lamps flicker softly.','Neon; sans display faces.',['warm','serif','ornament','wedding']],
+ ['soft-pastel','Soft Pastel','teach','#fdf0ee','#4a3b47','#e58aa0','#b9e0d0','Fredoka','Nunito','.34,1.4,.64,1','floaty','Blobs breathe, shapes settle with a small overshoot.','Hard black; sharp angles.',['friendly','light','rounded','playful']],
+ ['glass-aurora','Glass Aurora','kiosk','#0b1030','#eef2ff','#6ee7f9','#c084fc','Sora','Inter','.22,1,.36,1','drift','Refraction sweeps, slow parallax, two glows at most.','Flat colour; a third glow.',['dark','glass','gradient','modern']],
+ ['paper-craft','Paper Craft','teach','#f4e9d8','#2b2118','#e4572e',null,'Rubik','Rubik','.3,1.3,.5,1','tactile','Paper layers fold and slide with a soft shadow.','Gradients; glow.',['light','tactile','playful','layers']],
+ ['neon-terminal','Neon Terminal','present','#05070a','#c9f4d0','#39ff88','#0f5132','JetBrains Mono','JetBrains Mono','.45,0,.25,1','stepped','Type-on in steps, a single scan line.','Glitch longer than 3 s; gradients.',['dark','mono','developer','retro']],
+ ['luxe-minimal','Luxe Minimal','identity','#0c0b0a','#efe7d8','#c9a96a',null,'Cormorant Garamond','Inter','.25,.1,.25,1','very slow','One shimmer sweeps once, long holds, nothing busy.','Extra colour; busy motion.',['dark','serif','luxury','minimal']],
 ];
 for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,avoid,tags] of S) {
   const d = path.join('styles', id); fs.mkdirSync(d, { recursive: true });
