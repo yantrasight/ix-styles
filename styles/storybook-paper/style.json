@@ -10,6 +10,9 @@
     "Fable",
     "Illustrated tale"
   ],
+  "fits": [
+    "occasion"
+  ],
   "category": "story-book",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

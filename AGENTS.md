@@ -38,3 +38,9 @@ Only the reviewing agent merges. Use the skill at `.claude/skills/style-review/S
 
 ## Reading a style in order
 1. `styles/README.md` (generated index: names, aliases, uses) or `index.json`. 2. `art-direction.md`: Essence and Not this first, then Colour, Type, Motion, Pitfalls. 3. `tokens.css` for exact values. 4. `sample.slide.html` as a worked example. A style gives the look and motion language, never the story or script: write those yourself.
+
+## Category to style mapping (many to many, lives only here)
+- `style.json` has one primary `category` and a `fits` list of other categories it suits.
+- `categories.json` gives each category an ordered `shortlist` of style ids. The first is the `defaultStyle`. The skill's category files name a category id only, never a style.
+- To pick: take the brief's category, use the user's named style if any (match `id`, `name`, `aka`), otherwise the first shortlist entry; offer the next two as alternatives.
+- CI checks every id resolves, the default is first, and `fits` and shortlists agree.

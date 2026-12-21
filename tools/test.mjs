@@ -23,3 +23,7 @@ execFileSync('node', [path.join(root, 'tools/verify-index.mjs'), tmp, pub], { st
 fs.appendFileSync(path.join(tmp, 'styles/soft-pastel/tokens.css'), ' ');
 assert.throws(() => execFileSync('node', [path.join(root, 'tools/verify-index.mjs'), tmp, pub], { stdio: 'pipe' }), 'tampered file must fail');
 console.log('all tests passed');
+// mapping: a broken shortlist must fail validation
+{ const t = fs.mkdtempSync(path.join(os.tmpdir(), 'ixm-')); fs.cpSync('styles', path.join(t, 'styles'), { recursive: true });
+  const c = JSON.parse(fs.readFileSync('categories.json', 'utf8')); c.categories[0].shortlist = ['nope', ...c.categories[0].shortlist]; fs.writeFileSync(path.join(t, 'categories.json'), JSON.stringify(c));
+  assert.throws(() => execFileSync('node', [path.resolve('tools/validate.mjs'), t], { stdio: 'pipe' }), 'bad shortlist must fail'); console.log('mapping tests passed'); }

@@ -10,6 +10,10 @@
     "API launch",
     "Hackathon demo"
   ],
+  "fits": [
+    "kiosk",
+    "teach"
+  ],
   "category": "present",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

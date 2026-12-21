@@ -10,6 +10,9 @@ Weddings, invitations, certificates, cards, celebrations. Good for: wedding invi
 | Style | Folder | Also called | Good for | Default |
 |---|---|---|---|---|
 | Heritage Ornate | [`heritage-ornate`](heritage-ornate/art-direction.md) | ornate, royal | Wedding invitation, Certificate, Anniversary | yes |
+| Soft Pastel | [`soft-pastel`](soft-pastel/art-direction.md) | pastel, soft | Kids lesson, Friendly explainer, Onboarding | also fits |
+| Luxe Minimal | [`luxe-minimal`](luxe-minimal/art-direction.md) | luxe, luxury | Talking resume, Portfolio, Luxury brand | also fits |
+| Storybook Paper | [`storybook-paper`](storybook-paper/art-direction.md) | storybook, picture-book | Children's story, Fable, Illustrated tale | also fits |
 
 ## Story book
 
@@ -18,6 +21,9 @@ Picture-book narratives: cream paper, hand-drawn line, flat colour. Good for: ch
 | Style | Folder | Also called | Good for | Default |
 |---|---|---|---|---|
 | Storybook Paper | [`storybook-paper`](storybook-paper/art-direction.md) | storybook, picture-book | Children's story, Fable, Illustrated tale | yes |
+| Paper Craft | [`paper-craft`](paper-craft/art-direction.md) | papercraft, cutout | How it works, Workshop, Step-by-step lesson | also fits |
+| Soft Pastel | [`soft-pastel`](soft-pastel/art-direction.md) | pastel, soft | Kids lesson, Friendly explainer, Onboarding | also fits |
+| Heritage Ornate | [`heritage-ornate`](heritage-ornate/art-direction.md) | ornate, royal | Wedding invitation, Certificate, Anniversary | also fits |
 
 ## Document
 
@@ -26,6 +32,8 @@ Reports, recaps, briefings, brochures that are read. Good for: meeting recap, re
 | Style | Folder | Also called | Good for | Default |
 |---|---|---|---|---|
 | Editorial Quiet | [`editorial-quiet`](editorial-quiet/art-direction.md) | editorial, magazine | Meeting recap, Annual report, Briefing | yes |
+| Luxe Minimal | [`luxe-minimal`](luxe-minimal/art-direction.md) | luxe, luxury | Talking resume, Portfolio, Luxury brand | also fits |
+| Paper Craft | [`paper-craft`](paper-craft/art-direction.md) | papercraft, cutout | How it works, Workshop, Step-by-step lesson | also fits |
 
 ## Identity
 
@@ -34,6 +42,9 @@ Talking resumes, portfolios, personal and brand showcases. Good for: talking res
 | Style | Folder | Also called | Good for | Default |
 |---|---|---|---|---|
 | Luxe Minimal | [`luxe-minimal`](luxe-minimal/art-direction.md) | luxe, luxury | Talking resume, Portfolio, Luxury brand | yes |
+| Editorial Quiet | [`editorial-quiet`](editorial-quiet/art-direction.md) | editorial, magazine | Meeting recap, Annual report, Briefing | also fits |
+| Cinematic Noir | [`cinematic-noir`](cinematic-noir/art-direction.md) | noir, film-dark | Keynote opener, Mood piece, Case study | also fits |
+| Glass Aurora | [`glass-aurora`](glass-aurora/art-direction.md) | aurora, glassmorphism | Product tour, App launch, Lobby loop | also fits |
 
 ## Kiosk
 
@@ -41,8 +52,10 @@ Unattended looping displays: high contrast, dark, huge type. Good for: lobby scr
 
 | Style | Folder | Also called | Good for | Default |
 |---|---|---|---|---|
-| Glass Aurora | [`glass-aurora`](glass-aurora/art-direction.md) | aurora, glassmorphism | Product tour, App launch, Lobby loop |  |
 | Kiosk Bold | [`kiosk-bold`](kiosk-bold/art-direction.md) | kiosk, signage | Lobby screen, Event loop, Signage | yes |
+| Glass Aurora | [`glass-aurora`](glass-aurora/art-direction.md) | aurora, glassmorphism | Product tour, App launch, Lobby loop |  |
+| Kinetic Type | [`kinetic-type`](kinetic-type/art-direction.md) | kinetic, typographic | Launch teaser, Feature slam, Event promo | also fits |
+| Neon Terminal | [`neon-terminal`](neon-terminal/art-direction.md) | terminal, hacker | Developer talk, API launch, Hackathon demo | also fits |
 
 ## Teach
 
@@ -50,8 +63,10 @@ Explainers and lessons: friendly, step by step. Good for: lesson, explainer, how
 
 | Style | Folder | Also called | Good for | Default |
 |---|---|---|---|---|
-| Paper Craft | [`paper-craft`](paper-craft/art-direction.md) | papercraft, cutout | How it works, Workshop, Step-by-step lesson |  |
 | Soft Pastel | [`soft-pastel`](soft-pastel/art-direction.md) | pastel, soft | Kids lesson, Friendly explainer, Onboarding | yes |
+| Paper Craft | [`paper-craft`](paper-craft/art-direction.md) | papercraft, cutout | How it works, Workshop, Step-by-step lesson |  |
+| Blueprint Night | [`blueprint-night`](blueprint-night/art-direction.md) | blueprint, technical-dark | Technical pitch, Architecture walk-through, Trust-building strategy | also fits |
+| Neon Terminal | [`neon-terminal`](neon-terminal/art-direction.md) | terminal, hacker | Developer talk, API launch, Hackathon demo | also fits |
 
 ## Present
 
@@ -62,4 +77,6 @@ Live talks, pitches and launches with a presenter. Good for: investor pitch, pro
 | Blueprint Night | [`blueprint-night`](blueprint-night/art-direction.md) | blueprint, technical-dark | Technical pitch, Architecture walk-through, Trust-building strategy | yes |
 | Cinematic Noir | [`cinematic-noir`](cinematic-noir/art-direction.md) | noir, film-dark | Keynote opener, Mood piece, Case study |  |
 | Kinetic Type | [`kinetic-type`](kinetic-type/art-direction.md) | kinetic, typographic | Launch teaser, Feature slam, Event promo |  |
+| Glass Aurora | [`glass-aurora`](glass-aurora/art-direction.md) | aurora, glassmorphism | Product tour, App launch, Lobby loop | also fits |
 | Neon Terminal | [`neon-terminal`](neon-terminal/art-direction.md) | terminal, hacker | Developer talk, API launch, Hackathon demo |  |
+| Editorial Quiet | [`editorial-quiet`](editorial-quiet/art-direction.md) | editorial, magazine | Meeting recap, Annual report, Briefing | also fits |

@@ -7,49 +7,92 @@
       "name": "Occasion",
       "about": "Weddings, invitations, certificates, cards, celebrations.",
       "uses": "wedding invitation, birthday, certificate, greeting card",
-      "defaultStyle": "heritage-ornate"
+      "defaultStyle": "heritage-ornate",
+      "shortlist": [
+        "heritage-ornate",
+        "soft-pastel",
+        "luxe-minimal",
+        "storybook-paper"
+      ]
     },
     {
       "id": "story-book",
       "name": "Story book",
       "about": "Picture-book narratives: cream paper, hand-drawn line, flat colour.",
       "uses": "children's story, picture book, fable, illustrated tale",
-      "defaultStyle": "storybook-paper"
+      "defaultStyle": "storybook-paper",
+      "shortlist": [
+        "storybook-paper",
+        "paper-craft",
+        "soft-pastel",
+        "heritage-ornate"
+      ]
     },
     {
       "id": "document",
       "name": "Document",
       "about": "Reports, recaps, briefings, brochures that are read.",
       "uses": "meeting recap, report, briefing, brochure",
-      "defaultStyle": "editorial-quiet"
+      "defaultStyle": "editorial-quiet",
+      "shortlist": [
+        "editorial-quiet",
+        "luxe-minimal",
+        "paper-craft"
+      ]
     },
     {
       "id": "identity",
       "name": "Identity",
       "about": "Talking resumes, portfolios, personal and brand showcases.",
       "uses": "talking resume, portfolio, personal brand, about me",
-      "defaultStyle": "luxe-minimal"
+      "defaultStyle": "luxe-minimal",
+      "shortlist": [
+        "luxe-minimal",
+        "editorial-quiet",
+        "cinematic-noir",
+        "glass-aurora"
+      ]
     },
     {
       "id": "kiosk",
       "name": "Kiosk",
       "about": "Unattended looping displays: high contrast, dark, huge type.",
       "uses": "lobby screen, stand display, signage, event loop",
-      "defaultStyle": "kiosk-bold"
+      "defaultStyle": "kiosk-bold",
+      "shortlist": [
+        "kiosk-bold",
+        "glass-aurora",
+        "kinetic-type",
+        "neon-terminal"
+      ]
     },
     {
       "id": "teach",
       "name": "Teach",
       "about": "Explainers and lessons: friendly, step by step.",
       "uses": "lesson, explainer, how it works, training",
-      "defaultStyle": "soft-pastel"
+      "defaultStyle": "soft-pastel",
+      "shortlist": [
+        "soft-pastel",
+        "paper-craft",
+        "blueprint-night",
+        "neon-terminal"
+      ]
     },
     {
       "id": "present",
       "name": "Present",
       "about": "Live talks, pitches and launches with a presenter.",
       "uses": "investor pitch, product launch, keynote, strategy talk",
-      "defaultStyle": "blueprint-night"
+      "defaultStyle": "blueprint-night",
+      "shortlist": [
+        "blueprint-night",
+        "cinematic-noir",
+        "kinetic-type",
+        "glass-aurora",
+        "neon-terminal",
+        "editorial-quiet"
+      ]
     }
   ]
 }
