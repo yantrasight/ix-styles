@@ -1,6 +1,10 @@
 {
   "id": "cinematic-noir",
   "name": "Cinematic Noir",
+  "aka": [
+    "noir",
+    "film-dark"
+  ],
   "category": "present",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

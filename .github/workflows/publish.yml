@@ -14,7 +14,7 @@ jobs:
       - name: Build and sign the index (only this job holds the key)
         env: { IX_STYLES_SIGNING_KEY: "${{ secrets.IX_STYLES_SIGNING_KEY }}" }
         run: node tools/build-index.mjs && node tools/verify-index.mjs . keys/ix-styles-1.pub.pem
-      - run: mkdir _site && cp -r index.json index.json.sig categories.json styles keys _site/ && touch _site/.nojekyll
+      - run: mkdir _site && node tools/build-gallery.mjs && cp -r index.json index.json.sig categories.json styles keys _site/ && cp gallery.html _site/index.html && touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
       - uses: actions/deploy-pages@v4

@@ -6,42 +6,49 @@
       "id": "occasion",
       "name": "Occasion",
       "about": "Weddings, invitations, certificates, cards, celebrations.",
+      "uses": "wedding invitation, birthday, certificate, greeting card",
       "defaultStyle": "heritage-ornate"
     },
     {
       "id": "story-book",
       "name": "Story book",
       "about": "Picture-book narratives: cream paper, hand-drawn line, flat colour.",
+      "uses": "children's story, picture book, fable, illustrated tale",
       "defaultStyle": "storybook-paper"
     },
     {
       "id": "document",
       "name": "Document",
       "about": "Reports, recaps, briefings, brochures that are read.",
+      "uses": "meeting recap, report, briefing, brochure",
       "defaultStyle": "editorial-quiet"
     },
     {
       "id": "identity",
       "name": "Identity",
       "about": "Talking resumes, portfolios, personal and brand showcases.",
+      "uses": "talking resume, portfolio, personal brand, about me",
       "defaultStyle": "luxe-minimal"
     },
     {
       "id": "kiosk",
       "name": "Kiosk",
       "about": "Unattended looping displays: high contrast, dark, huge type.",
+      "uses": "lobby screen, stand display, signage, event loop",
       "defaultStyle": "kiosk-bold"
     },
     {
       "id": "teach",
       "name": "Teach",
       "about": "Explainers and lessons: friendly, step by step.",
+      "uses": "lesson, explainer, how it works, training",
       "defaultStyle": "soft-pastel"
     },
     {
       "id": "present",
       "name": "Present",
       "about": "Live talks, pitches and launches with a presenter.",
+      "uses": "investor pitch, product launch, keynote, strategy talk",
       "defaultStyle": "blueprint-night"
     }
   ]

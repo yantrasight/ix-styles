@@ -1,6 +1,10 @@
 {
   "id": "glass-aurora",
   "name": "Glass Aurora",
+  "aka": [
+    "aurora",
+    "glassmorphism"
+  ],
   "category": "kiosk",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

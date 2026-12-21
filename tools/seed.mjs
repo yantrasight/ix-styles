@@ -9,7 +9,7 @@ const cats = [
   ['teach', 'Teach', 'Explainers and lessons: friendly, step by step.', 'soft-pastel'],
   ['present', 'Present', 'Live talks, pitches and launches with a presenter.', 'blueprint-night'],
 ];
-fs.writeFileSync('categories.json', JSON.stringify({ version: 1, note: 'Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Present).', categories: cats.map(([id, name, about, defaultStyle]) => ({ id, name, about, defaultStyle })) }, null, 2) + '\n');
+fs.writeFileSync('categories.json', JSON.stringify({ version: 1, note: 'Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Present).', categories: cats.map(([id, name, about, defaultStyle]) => ({ id, name, about, uses: {"occasion":"wedding invitation, birthday, certificate, greeting card","story-book":"children's story, picture book, fable, illustrated tale","document":"meeting recap, report, briefing, brochure","identity":"talking resume, portfolio, personal brand, about me","kiosk":"lobby screen, stand display, signage, event loop","teach":"lesson, explainer, how it works, training","present":"investor pitch, product launch, keynote, strategy talk"}[id], defaultStyle })) }, null, 2) + '\n');
 // id, name, category, ground, ink, accent, glow, display, text, ease, tempo, motion, avoid, tags
 const S = [
  ['blueprint-night','Blueprint Night','present','#0d1321','#f1ead8','#f2b84b','#5ec8c0','Poppins','Inter','.45,0,.25,1','calm','Lines draw, nodes pop, one pulse rides along.','Glow on everything; filled boxes.',['technical','dark','diagram','trust']],
@@ -28,7 +28,8 @@ const S = [
 for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,avoid,tags] of S) {
   const d = path.join('styles', id); fs.mkdirSync(d, { recursive: true });
   const scope = `.ix-style-${id}`;
-  const meta = { id, name, category, version: '1.0.0', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
+  const AKA = {"blueprint-night":["blueprint","technical-dark"],"editorial-quiet":["editorial","magazine"],"cinematic-noir":["noir","film-dark"],"kinetic-type":["kinetic","typographic"],"heritage-ornate":["ornate","royal"],"soft-pastel":["pastel","soft"],"glass-aurora":["aurora","glassmorphism"],"paper-craft":["papercraft","cutout"],"neon-terminal":["terminal","hacker"],"luxe-minimal":["luxe","luxury"],"storybook-paper":["storybook","picture-book"],"kiosk-bold":["kiosk","signage"]};
+  const meta = { id, name, aka: AKA[id], category, version: '1.0.0', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
     summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL (bundle the files in the deck media)' },
     motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
   fs.writeFileSync(path.join(d, 'style.json'), JSON.stringify(meta, null, 2) + '\n');

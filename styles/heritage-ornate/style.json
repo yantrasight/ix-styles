@@ -1,6 +1,10 @@
 {
   "id": "heritage-ornate",
   "name": "Heritage Ornate",
+  "aka": [
+    "ornate",
+    "royal"
+  ],
   "category": "occasion",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

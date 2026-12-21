@@ -95,6 +95,7 @@ export function validateStyle(root, id, categoryIds) {
   if (meta.license !== 'CC-BY-4.0') errs.push('style.json: license must be CC-BY-4.0');
   if (categoryIds && !categoryIds.includes(meta.category)) errs.push(`style.json: unknown category ${meta.category}`);
   if (!/^\d+\.\d+\.\d+$/.test(meta.version || '')) errs.push('style.json: version must be x.y.z');
+  if (meta.aka != null && !(Array.isArray(meta.aka) && meta.aka.length <= 8 && meta.aka.every(a => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(a)))) errs.push('style.json: aka must be up to 8 lowercase names');
   if (!Array.isArray(meta.tags) || meta.tags.length > 12) errs.push('style.json: tags must be a list of at most 12');
   errs.push(...validateCss(rd('tokens.css'), id).map(e => 'tokens.css: ' + e));
   errs.push(...validateNote(rd('art-direction.md')), ...validateSample(rd('sample.slide.html')));

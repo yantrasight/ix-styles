@@ -1,6 +1,10 @@
 {
   "id": "neon-terminal",
   "name": "Neon Terminal",
+  "aka": [
+    "terminal",
+    "hacker"
+  ],
   "category": "present",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

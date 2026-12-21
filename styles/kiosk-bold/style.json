@@ -1,6 +1,10 @@
 {
   "id": "kiosk-bold",
   "name": "Kiosk Bold",
+  "aka": [
+    "kiosk",
+    "signage"
+  ],
   "category": "kiosk",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

@@ -1,6 +1,10 @@
 {
   "id": "storybook-paper",
   "name": "Storybook Paper",
+  "aka": [
+    "storybook",
+    "picture-book"
+  ],
   "category": "story-book",
   "version": "1.0.0",
   "license": "CC-BY-4.0",
