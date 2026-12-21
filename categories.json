@@ -76,10 +76,10 @@
       "name": "Teach",
       "about": "Explainers and lessons: friendly, step by step.",
       "uses": "lesson, explainer, how it works, training",
-      "defaultStyle": "soft-pastel",
+      "defaultStyle": "whiteboard-marker",
       "shortlist": [
-        "soft-pastel",
         "whiteboard-marker",
+        "soft-pastel",
         "paper-craft",
         "blueprint-night",
         "neon-terminal"

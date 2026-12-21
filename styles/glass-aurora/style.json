@@ -12,9 +12,9 @@
   ],
   "fits": [
     "identity",
-    "present"
+    "kiosk"
   ],
-  "category": "kiosk",
+  "category": "present",
   "version": "1.0.0",
   "status": "verified",
   "license": "CC-BY-4.0",
