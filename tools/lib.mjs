@@ -89,7 +89,7 @@ export function validateSample(html) {
   return errs;
 }
 export function validateSvg(svg) {
-  const errs = []; if (/<\s*(script|foreignObject|iframe|image|use)\b/i.test(svg) || /\son[a-z]+\s*=/i.test(svg) || /(https?:)?\/\/(?!www\.w3\.org)/i.test(svg.replace(/xmlns(:\w+)?="[^"]*"/g, ''))) errs.push('preview.svg: script, image, use or external reference');
+  const errs = []; if (/<\s*(script|foreignObject|iframe|image|use)\b/i.test(svg) || /\son[a-z]+\s*=/i.test(svg) || /(https?:)?\/\/(?!www\.w3\.org)/i.test(svg.replace(/xmlns(:\w+)?="[^"]*"/g, ''))) errs.push('preview.svg: script, image, use or external reference'); if (/&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)/.test(svg)) errs.push('preview.svg: bare & (not well-formed XML; write &amp;)');
   return errs;
 }
 export function sha256(buf) { return crypto.createHash('sha256').update(buf).digest('hex'); }
