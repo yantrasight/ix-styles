@@ -1,0 +1,51 @@
+{
+  "id": "ma-minimal",
+  "name": "Ma Minimal",
+  "aka": [
+    "ma",
+    "japanese-minimal",
+    "zen"
+  ],
+  "uses": [
+    "Brand story",
+    "Personal intro",
+    "Mindful talk"
+  ],
+  "fits": [
+    "document"
+  ],
+  "category": "identity",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "japan",
+    "minimal",
+    "zen",
+    "space"
+  ],
+  "summary": "One element at a time: a red circle, a brush line, a single sentence, long holds.",
+  "palette": {
+    "ground": "#f5f2eb",
+    "ink": "#1a1a1a",
+    "accent": "#b0322a",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Noto Serif JP",
+    "text": "Noto Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Clutter; more than one accent.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

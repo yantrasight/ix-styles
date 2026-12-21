@@ -1,0 +1,51 @@
+{
+  "id": "jaali-lasercut",
+  "name": "Jaali Lasercut",
+  "aka": [
+    "jaali",
+    "laser-cut",
+    "lace"
+  ],
+  "uses": [
+    "Wedding card",
+    "Engagement",
+    "Reception"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "wedding",
+    "lattice",
+    "elegant",
+    "2026"
+  ],
+  "summary": "The lattice reveals from the centre like light through a screen, names fade in.",
+  "palette": {
+    "ground": "#f7efe8",
+    "ink": "#4a1426",
+    "accent": "#c09a4e",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Lattice behind text; more than two colours.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

@@ -23,6 +23,7 @@
 .ix-style-watercolor-dusk .ix-bleed{animation:ix-watercolor-dusk-bleed 3600ms cubic-bezier(.3,0,.2,1) both}
 .ix-style-watercolor-dusk .ix-shimmer{animation:ix-watercolor-dusk-shimmer 6000ms cubic-bezier(.3,0,.2,1) infinite}
 .ix-style-watercolor-dusk .ix-scan{animation:ix-watercolor-dusk-scan 9000ms linear infinite}
+.ix-style-watercolor-dusk .ix-flow{animation:ix-watercolor-dusk-flow 1800ms linear infinite}
 .ix-style-watercolor-dusk .ix-nudge{animation:ix-watercolor-dusk-nudge 2400ms ease-in-out infinite alternate}
 .ix-style-watercolor-dusk .ix-progress{transform-origin:left;animation:ix-watercolor-dusk-grow 12s linear infinite}
 @keyframes ix-watercolor-dusk-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-watercolor-dusk-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-watercolor-dusk-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-watercolor-dusk-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-watercolor-dusk-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-watercolor-dusk-nudge{to{transform:translateX(18px)}}
 @keyframes ix-watercolor-dusk-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-watercolor-dusk svg *{animation:none}}

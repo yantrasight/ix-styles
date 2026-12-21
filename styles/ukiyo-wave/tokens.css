@@ -1,0 +1,48 @@
+.ix-style-ukiyo-wave{--ix-ground:#efe4cc;--ix-ink:#1c2a44;--ix-accent:#b23a2e;--ix-glow:#3d6c8f;--ix-font-display:'Shippori Mincho','Yu Mincho',Georgia,serif;--ix-font-text:'Noto Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-ukiyo-wave h1,.ix-style-ukiyo-wave h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-ukiyo-wave .ix-accent{color:var(--ix-accent)}
+.ix-style-ukiyo-wave .ix-enter{animation:ix-ukiyo-wave-enter 700ms var(--ix-ease) both}
+@keyframes ix-ukiyo-wave-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-ukiyo-wave .ix-enter{animation:none}}
+.ix-style-ukiyo-wave .ix-enter,.ix-style-ukiyo-wave .ix-pop,.ix-style-ukiyo-wave .ix-stamp,.ix-style-ukiyo-wave .ix-slam,.ix-style-ukiyo-wave .ix-slide,.ix-style-ukiyo-wave .ix-flip,.ix-style-ukiyo-wave .ix-snap,.ix-style-ukiyo-wave .ix-breathe,.ix-style-ukiyo-wave .ix-swell,.ix-style-ukiyo-wave .ix-drift,.ix-style-ukiyo-wave .ix-bloom,.ix-style-ukiyo-wave .ix-sway,.ix-style-ukiyo-wave .ix-push,.ix-style-ukiyo-wave .ix-bleed,.ix-style-ukiyo-wave .ix-nudge,.ix-style-ukiyo-wave .ix-progress,.ix-style-ukiyo-wave .ix-travel,.ix-style-ukiyo-wave .ix-shimmer,.ix-style-ukiyo-wave .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-ukiyo-wave .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-ukiyo-wave-draw 1920ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-ukiyo-wave .ix-late{animation-delay:1080ms}
+.ix-style-ukiyo-wave .ix-pop,.ix-style-ukiyo-wave .ix-stamp{animation:ix-ukiyo-wave-pop 720ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-ukiyo-wave .ix-slam{animation:ix-ukiyo-wave-slam 420ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-ukiyo-wave .ix-slide{animation:ix-ukiyo-wave-slide 960ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-ukiyo-wave .ix-flip{animation:ix-ukiyo-wave-flip 600ms steps(4) both}
+.ix-style-ukiyo-wave .ix-type{animation:ix-ukiyo-wave-type 600ms steps(6) both}
+.ix-style-ukiyo-wave .ix-snap{animation:ix-ukiyo-wave-pop 360ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-ukiyo-wave .ix-travel{animation:ix-ukiyo-wave-travel 2880ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-ukiyo-wave .ix-pulse,.ix-style-ukiyo-wave .ix-flicker{animation:ix-ukiyo-wave-flicker 3600ms ease-in-out infinite}
+.ix-style-ukiyo-wave .ix-blink{animation:ix-ukiyo-wave-blink 1s steps(2) infinite}
+.ix-style-ukiyo-wave .ix-breathe,.ix-style-ukiyo-wave .ix-swell{animation:ix-ukiyo-wave-breathe 7200ms ease-in-out infinite}
+.ix-style-ukiyo-wave .ix-drift,.ix-style-ukiyo-wave .ix-bloom{animation:ix-ukiyo-wave-drift 16800ms ease-in-out infinite alternate}
+.ix-style-ukiyo-wave .ix-sway{animation:ix-ukiyo-wave-sway 6000ms ease-in-out infinite alternate}
+.ix-style-ukiyo-wave .ix-push{animation:ix-ukiyo-wave-push 14400ms linear both}
+.ix-style-ukiyo-wave .ix-bleed{animation:ix-ukiyo-wave-bleed 2880ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-ukiyo-wave .ix-shimmer{animation:ix-ukiyo-wave-shimmer 4800ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-ukiyo-wave .ix-scan{animation:ix-ukiyo-wave-scan 7200ms linear infinite}
+.ix-style-ukiyo-wave .ix-flow{animation:ix-ukiyo-wave-flow 1440ms linear infinite}
+.ix-style-ukiyo-wave .ix-nudge{animation:ix-ukiyo-wave-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-ukiyo-wave .ix-progress{transform-origin:left;animation:ix-ukiyo-wave-grow 12s linear infinite}
+@keyframes ix-ukiyo-wave-draw{to{stroke-dashoffset:0}}
+@keyframes ix-ukiyo-wave-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-ukiyo-wave-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-ukiyo-wave-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-ukiyo-wave-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-ukiyo-wave-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-ukiyo-wave-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-ukiyo-wave-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-ukiyo-wave-blink{50%{opacity:0}}
+@keyframes ix-ukiyo-wave-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-ukiyo-wave-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-ukiyo-wave-sway{to{transform:translateY(6px)}}
+@keyframes ix-ukiyo-wave-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-ukiyo-wave-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-ukiyo-wave-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-ukiyo-wave-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-ukiyo-wave-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-ukiyo-wave-nudge{to{transform:translateX(18px)}}
+@keyframes ix-ukiyo-wave-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-ukiyo-wave svg *{animation:none}}

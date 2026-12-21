@@ -23,6 +23,7 @@
 .ix-style-kiosk-bold .ix-bleed{animation:ix-kiosk-bold-bleed 2160ms cubic-bezier(.2,0,0,1) both}
 .ix-style-kiosk-bold .ix-shimmer{animation:ix-kiosk-bold-shimmer 3600ms cubic-bezier(.2,0,0,1) infinite}
 .ix-style-kiosk-bold .ix-scan{animation:ix-kiosk-bold-scan 5400ms linear infinite}
+.ix-style-kiosk-bold .ix-flow{animation:ix-kiosk-bold-flow 1080ms linear infinite}
 .ix-style-kiosk-bold .ix-nudge{animation:ix-kiosk-bold-nudge 1440ms ease-in-out infinite alternate}
 .ix-style-kiosk-bold .ix-progress{transform-origin:left;animation:ix-kiosk-bold-grow 12s linear infinite}
 @keyframes ix-kiosk-bold-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-kiosk-bold-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-kiosk-bold-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-kiosk-bold-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-kiosk-bold-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-kiosk-bold-nudge{to{transform:translateX(18px)}}
 @keyframes ix-kiosk-bold-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-kiosk-bold svg *{animation:none}}

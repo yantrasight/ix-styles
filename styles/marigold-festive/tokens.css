@@ -23,6 +23,7 @@
 .ix-style-marigold-festive .ix-bleed{animation:ix-marigold-festive-bleed 2400ms cubic-bezier(.4,0,.2,1) both}
 .ix-style-marigold-festive .ix-shimmer{animation:ix-marigold-festive-shimmer 4000ms cubic-bezier(.4,0,.2,1) infinite}
 .ix-style-marigold-festive .ix-scan{animation:ix-marigold-festive-scan 6000ms linear infinite}
+.ix-style-marigold-festive .ix-flow{animation:ix-marigold-festive-flow 1200ms linear infinite}
 .ix-style-marigold-festive .ix-nudge{animation:ix-marigold-festive-nudge 1600ms ease-in-out infinite alternate}
 .ix-style-marigold-festive .ix-progress{transform-origin:left;animation:ix-marigold-festive-grow 12s linear infinite}
 @keyframes ix-marigold-festive-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-marigold-festive-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-marigold-festive-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-marigold-festive-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-marigold-festive-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-marigold-festive-nudge{to{transform:translateX(18px)}}
 @keyframes ix-marigold-festive-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-marigold-festive svg *{animation:none}}

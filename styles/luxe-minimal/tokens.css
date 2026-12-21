@@ -23,6 +23,7 @@
 .ix-style-luxe-minimal .ix-bleed{animation:ix-luxe-minimal-bleed 4320ms cubic-bezier(.25,.1,.25,1) both}
 .ix-style-luxe-minimal .ix-shimmer{animation:ix-luxe-minimal-shimmer 7200ms cubic-bezier(.25,.1,.25,1) infinite}
 .ix-style-luxe-minimal .ix-scan{animation:ix-luxe-minimal-scan 10800ms linear infinite}
+.ix-style-luxe-minimal .ix-flow{animation:ix-luxe-minimal-flow 2160ms linear infinite}
 .ix-style-luxe-minimal .ix-nudge{animation:ix-luxe-minimal-nudge 2880ms ease-in-out infinite alternate}
 .ix-style-luxe-minimal .ix-progress{transform-origin:left;animation:ix-luxe-minimal-grow 12s linear infinite}
 @keyframes ix-luxe-minimal-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-luxe-minimal-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-luxe-minimal-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-luxe-minimal-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-luxe-minimal-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-luxe-minimal-nudge{to{transform:translateX(18px)}}
 @keyframes ix-luxe-minimal-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-luxe-minimal svg *{animation:none}}

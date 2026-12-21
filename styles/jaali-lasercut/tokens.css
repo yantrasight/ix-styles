@@ -1,0 +1,48 @@
+.ix-style-jaali-lasercut{--ix-ground:#f7efe8;--ix-ink:#4a1426;--ix-accent:#c09a4e;--ix-glow:transparent;--ix-font-display:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.25,.1,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-jaali-lasercut h1,.ix-style-jaali-lasercut h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-jaali-lasercut .ix-accent{color:var(--ix-accent)}
+.ix-style-jaali-lasercut .ix-enter{animation:ix-jaali-lasercut-enter 700ms var(--ix-ease) both}
+@keyframes ix-jaali-lasercut-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-jaali-lasercut .ix-enter{animation:none}}
+.ix-style-jaali-lasercut .ix-enter,.ix-style-jaali-lasercut .ix-pop,.ix-style-jaali-lasercut .ix-stamp,.ix-style-jaali-lasercut .ix-slam,.ix-style-jaali-lasercut .ix-slide,.ix-style-jaali-lasercut .ix-flip,.ix-style-jaali-lasercut .ix-snap,.ix-style-jaali-lasercut .ix-breathe,.ix-style-jaali-lasercut .ix-swell,.ix-style-jaali-lasercut .ix-drift,.ix-style-jaali-lasercut .ix-bloom,.ix-style-jaali-lasercut .ix-sway,.ix-style-jaali-lasercut .ix-push,.ix-style-jaali-lasercut .ix-bleed,.ix-style-jaali-lasercut .ix-nudge,.ix-style-jaali-lasercut .ix-progress,.ix-style-jaali-lasercut .ix-travel,.ix-style-jaali-lasercut .ix-shimmer,.ix-style-jaali-lasercut .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-jaali-lasercut .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-jaali-lasercut-draw 2400ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-jaali-lasercut .ix-late{animation-delay:1350ms}
+.ix-style-jaali-lasercut .ix-pop,.ix-style-jaali-lasercut .ix-stamp{animation:ix-jaali-lasercut-pop 900ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-jaali-lasercut .ix-slam{animation:ix-jaali-lasercut-slam 525ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-jaali-lasercut .ix-slide{animation:ix-jaali-lasercut-slide 1200ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-jaali-lasercut .ix-flip{animation:ix-jaali-lasercut-flip 750ms steps(4) both}
+.ix-style-jaali-lasercut .ix-type{animation:ix-jaali-lasercut-type 750ms steps(6) both}
+.ix-style-jaali-lasercut .ix-snap{animation:ix-jaali-lasercut-pop 450ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-jaali-lasercut .ix-travel{animation:ix-jaali-lasercut-travel 3600ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-jaali-lasercut .ix-pulse,.ix-style-jaali-lasercut .ix-flicker{animation:ix-jaali-lasercut-flicker 4500ms ease-in-out infinite}
+.ix-style-jaali-lasercut .ix-blink{animation:ix-jaali-lasercut-blink 1s steps(2) infinite}
+.ix-style-jaali-lasercut .ix-breathe,.ix-style-jaali-lasercut .ix-swell{animation:ix-jaali-lasercut-breathe 9000ms ease-in-out infinite}
+.ix-style-jaali-lasercut .ix-drift,.ix-style-jaali-lasercut .ix-bloom{animation:ix-jaali-lasercut-drift 21000ms ease-in-out infinite alternate}
+.ix-style-jaali-lasercut .ix-sway{animation:ix-jaali-lasercut-sway 7500ms ease-in-out infinite alternate}
+.ix-style-jaali-lasercut .ix-push{animation:ix-jaali-lasercut-push 18000ms linear both}
+.ix-style-jaali-lasercut .ix-bleed{animation:ix-jaali-lasercut-bleed 3600ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-jaali-lasercut .ix-shimmer{animation:ix-jaali-lasercut-shimmer 6000ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-jaali-lasercut .ix-scan{animation:ix-jaali-lasercut-scan 9000ms linear infinite}
+.ix-style-jaali-lasercut .ix-flow{animation:ix-jaali-lasercut-flow 1800ms linear infinite}
+.ix-style-jaali-lasercut .ix-nudge{animation:ix-jaali-lasercut-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-jaali-lasercut .ix-progress{transform-origin:left;animation:ix-jaali-lasercut-grow 12s linear infinite}
+@keyframes ix-jaali-lasercut-draw{to{stroke-dashoffset:0}}
+@keyframes ix-jaali-lasercut-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-jaali-lasercut-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-jaali-lasercut-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-jaali-lasercut-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-jaali-lasercut-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-jaali-lasercut-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-jaali-lasercut-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-jaali-lasercut-blink{50%{opacity:0}}
+@keyframes ix-jaali-lasercut-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-jaali-lasercut-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-jaali-lasercut-sway{to{transform:translateY(6px)}}
+@keyframes ix-jaali-lasercut-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-jaali-lasercut-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-jaali-lasercut-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-jaali-lasercut-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-jaali-lasercut-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-jaali-lasercut-nudge{to{transform:translateX(18px)}}
+@keyframes ix-jaali-lasercut-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-jaali-lasercut svg *{animation:none}}

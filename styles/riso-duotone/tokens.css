@@ -23,6 +23,7 @@
 .ix-style-riso-duotone .ix-bleed{animation:ix-riso-duotone-bleed 2400ms cubic-bezier(.3,1.2,.5,1) both}
 .ix-style-riso-duotone .ix-shimmer{animation:ix-riso-duotone-shimmer 4000ms cubic-bezier(.3,1.2,.5,1) infinite}
 .ix-style-riso-duotone .ix-scan{animation:ix-riso-duotone-scan 6000ms linear infinite}
+.ix-style-riso-duotone .ix-flow{animation:ix-riso-duotone-flow 1200ms linear infinite}
 .ix-style-riso-duotone .ix-nudge{animation:ix-riso-duotone-nudge 1600ms ease-in-out infinite alternate}
 .ix-style-riso-duotone .ix-progress{transform-origin:left;animation:ix-riso-duotone-grow 12s linear infinite}
 @keyframes ix-riso-duotone-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-riso-duotone-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-riso-duotone-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-riso-duotone-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-riso-duotone-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-riso-duotone-nudge{to{transform:translateX(18px)}}
 @keyframes ix-riso-duotone-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-riso-duotone svg *{animation:none}}

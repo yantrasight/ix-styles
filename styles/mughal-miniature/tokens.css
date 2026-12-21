@@ -1,0 +1,48 @@
+.ix-style-mughal-miniature{--ix-ground:#f3e6c4;--ix-ink:#2b1d10;--ix-accent:#2a6f5a;--ix-glow:#c9952b;--ix-font-display:Amiri,Georgia,serif;--ix-font-text:Lora,Georgia,serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-mughal-miniature h1,.ix-style-mughal-miniature h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-mughal-miniature .ix-accent{color:var(--ix-accent)}
+.ix-style-mughal-miniature .ix-enter{animation:ix-mughal-miniature-enter 700ms var(--ix-ease) both}
+@keyframes ix-mughal-miniature-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-mughal-miniature .ix-enter{animation:none}}
+.ix-style-mughal-miniature .ix-enter,.ix-style-mughal-miniature .ix-pop,.ix-style-mughal-miniature .ix-stamp,.ix-style-mughal-miniature .ix-slam,.ix-style-mughal-miniature .ix-slide,.ix-style-mughal-miniature .ix-flip,.ix-style-mughal-miniature .ix-snap,.ix-style-mughal-miniature .ix-breathe,.ix-style-mughal-miniature .ix-swell,.ix-style-mughal-miniature .ix-drift,.ix-style-mughal-miniature .ix-bloom,.ix-style-mughal-miniature .ix-sway,.ix-style-mughal-miniature .ix-push,.ix-style-mughal-miniature .ix-bleed,.ix-style-mughal-miniature .ix-nudge,.ix-style-mughal-miniature .ix-progress,.ix-style-mughal-miniature .ix-travel,.ix-style-mughal-miniature .ix-shimmer,.ix-style-mughal-miniature .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-mughal-miniature .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-mughal-miniature-draw 2400ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-late{animation-delay:1350ms}
+.ix-style-mughal-miniature .ix-pop,.ix-style-mughal-miniature .ix-stamp{animation:ix-mughal-miniature-pop 900ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-slam{animation:ix-mughal-miniature-slam 525ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-slide{animation:ix-mughal-miniature-slide 1200ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-flip{animation:ix-mughal-miniature-flip 750ms steps(4) both}
+.ix-style-mughal-miniature .ix-type{animation:ix-mughal-miniature-type 750ms steps(6) both}
+.ix-style-mughal-miniature .ix-snap{animation:ix-mughal-miniature-pop 450ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-travel{animation:ix-mughal-miniature-travel 3600ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-mughal-miniature .ix-pulse,.ix-style-mughal-miniature .ix-flicker{animation:ix-mughal-miniature-flicker 4500ms ease-in-out infinite}
+.ix-style-mughal-miniature .ix-blink{animation:ix-mughal-miniature-blink 1s steps(2) infinite}
+.ix-style-mughal-miniature .ix-breathe,.ix-style-mughal-miniature .ix-swell{animation:ix-mughal-miniature-breathe 9000ms ease-in-out infinite}
+.ix-style-mughal-miniature .ix-drift,.ix-style-mughal-miniature .ix-bloom{animation:ix-mughal-miniature-drift 21000ms ease-in-out infinite alternate}
+.ix-style-mughal-miniature .ix-sway{animation:ix-mughal-miniature-sway 7500ms ease-in-out infinite alternate}
+.ix-style-mughal-miniature .ix-push{animation:ix-mughal-miniature-push 18000ms linear both}
+.ix-style-mughal-miniature .ix-bleed{animation:ix-mughal-miniature-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-shimmer{animation:ix-mughal-miniature-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-mughal-miniature .ix-scan{animation:ix-mughal-miniature-scan 9000ms linear infinite}
+.ix-style-mughal-miniature .ix-flow{animation:ix-mughal-miniature-flow 1800ms linear infinite}
+.ix-style-mughal-miniature .ix-nudge{animation:ix-mughal-miniature-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-mughal-miniature .ix-progress{transform-origin:left;animation:ix-mughal-miniature-grow 12s linear infinite}
+@keyframes ix-mughal-miniature-draw{to{stroke-dashoffset:0}}
+@keyframes ix-mughal-miniature-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-mughal-miniature-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-mughal-miniature-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-mughal-miniature-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-mughal-miniature-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-mughal-miniature-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-mughal-miniature-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-mughal-miniature-blink{50%{opacity:0}}
+@keyframes ix-mughal-miniature-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-mughal-miniature-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-mughal-miniature-sway{to{transform:translateY(6px)}}
+@keyframes ix-mughal-miniature-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-mughal-miniature-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-mughal-miniature-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-mughal-miniature-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-mughal-miniature-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-mughal-miniature-nudge{to{transform:translateX(18px)}}
+@keyframes ix-mughal-miniature-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-mughal-miniature svg *{animation:none}}

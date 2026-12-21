@@ -1,0 +1,50 @@
+{
+  "id": "bollywood-poster",
+  "name": "Bollywood Poster",
+  "aka": [
+    "filmi",
+    "hand-painted-poster"
+  ],
+  "uses": [
+    "Event promo",
+    "Launch teaser",
+    "Birthday reel"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "film",
+    "retro",
+    "loud",
+    "poster"
+  ],
+  "summary": "The title zooms in with a hard shadow, rays spin behind, credits roll up in bands.",
+  "palette": {
+    "ground": "#1a0b05",
+    "ink": "#ffe9c2",
+    "accent": "#ff2d55",
+    "glow": "#ffb000"
+  },
+  "fonts": {
+    "display": "Abril Fatface",
+    "text": "Hind",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.2,.9,.3,1.2)",
+    "tempo": "dramatic"
+  },
+  "avoid": "Thin type; muted palette.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

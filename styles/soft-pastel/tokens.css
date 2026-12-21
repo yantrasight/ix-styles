@@ -23,6 +23,7 @@
 .ix-style-soft-pastel .ix-bleed{animation:ix-soft-pastel-bleed 3120ms cubic-bezier(.34,1.4,.64,1) both}
 .ix-style-soft-pastel .ix-shimmer{animation:ix-soft-pastel-shimmer 5200ms cubic-bezier(.34,1.4,.64,1) infinite}
 .ix-style-soft-pastel .ix-scan{animation:ix-soft-pastel-scan 7800ms linear infinite}
+.ix-style-soft-pastel .ix-flow{animation:ix-soft-pastel-flow 1560ms linear infinite}
 .ix-style-soft-pastel .ix-nudge{animation:ix-soft-pastel-nudge 2080ms ease-in-out infinite alternate}
 .ix-style-soft-pastel .ix-progress{transform-origin:left;animation:ix-soft-pastel-grow 12s linear infinite}
 @keyframes ix-soft-pastel-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-soft-pastel-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-soft-pastel-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-soft-pastel-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-soft-pastel-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-soft-pastel-nudge{to{transform:translateX(18px)}}
 @keyframes ix-soft-pastel-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-soft-pastel svg *{animation:none}}

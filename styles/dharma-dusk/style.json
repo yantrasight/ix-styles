@@ -1,0 +1,52 @@
+{
+  "id": "dharma-dusk",
+  "name": "Dharma Dusk",
+  "aka": [
+    "gita",
+    "devotional",
+    "sacred-dusk"
+  ],
+  "uses": [
+    "Scripture talk",
+    "Philosophy lesson",
+    "Festival story"
+  ],
+  "fits": [
+    "occasion",
+    "teach"
+  ],
+  "category": "story-book",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "devotional",
+    "scripture",
+    "dusk",
+    "mandala"
+  ],
+  "summary": "The sun glows up, a gold mandala turns slowly, dust drifts in warm light.",
+  "palette": {
+    "ground": "#120f2a",
+    "ink": "#fbeedb",
+    "accent": "#ffd98a",
+    "glow": "#f2a34a"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Mukta",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Heavy gold fills; text over the sun.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

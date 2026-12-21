@@ -1,0 +1,52 @@
+{
+  "id": "block-print",
+  "name": "Block Print",
+  "aka": [
+    "sanganeri",
+    "bagru",
+    "hand-block"
+  ],
+  "uses": [
+    "Craft brand",
+    "Boutique launch",
+    "Lookbook"
+  ],
+  "fits": [
+    "occasion",
+    "document"
+  ],
+  "category": "identity",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "textile",
+    "rajasthan",
+    "craft",
+    "handmade"
+  ],
+  "summary": "Motifs stamp row by row with a soft thud, the border prints last.",
+  "palette": {
+    "ground": "#f4ecdf",
+    "ink": "#2b2b4a",
+    "accent": "#b03a2e",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Bitter",
+    "text": "Karla",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "rhythmic"
+  },
+  "avoid": "Gradients; pattern behind text.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

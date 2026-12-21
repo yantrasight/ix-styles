@@ -1,0 +1,51 @@
+{
+  "id": "clay-3d",
+  "name": "Clay 3D",
+  "aka": [
+    "claymorphism",
+    "soft-3d",
+    "puffy"
+  ],
+  "uses": [
+    "App tour",
+    "Kids explainer",
+    "Onboarding"
+  ],
+  "fits": [
+    "social"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "trend-2026",
+    "3d",
+    "soft",
+    "friendly",
+    "app"
+  ],
+  "summary": "Puffy shapes squash and stretch in, float gently and settle.",
+  "palette": {
+    "ground": "#efeafb",
+    "ink": "#33204a",
+    "accent": "#e8645a",
+    "glow": "#79d2b6"
+  },
+  "fonts": {
+    "display": "Nunito",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.4,.5,1)",
+    "tempo": "bouncy"
+  },
+  "avoid": "Hard edges; dark grounds.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

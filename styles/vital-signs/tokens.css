@@ -1,0 +1,48 @@
+.ix-style-vital-signs{--ix-ground:#f7fafb;--ix-ink:#1e2d3a;--ix-accent:#e2574c;--ix-glow:#2a9d8f;--ix-font-display:'Nunito Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Nunito Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-vital-signs h1,.ix-style-vital-signs h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-vital-signs .ix-accent{color:var(--ix-accent)}
+.ix-style-vital-signs .ix-enter{animation:ix-vital-signs-enter 700ms var(--ix-ease) both}
+@keyframes ix-vital-signs-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-vital-signs .ix-enter{animation:none}}
+.ix-style-vital-signs .ix-enter,.ix-style-vital-signs .ix-pop,.ix-style-vital-signs .ix-stamp,.ix-style-vital-signs .ix-slam,.ix-style-vital-signs .ix-slide,.ix-style-vital-signs .ix-flip,.ix-style-vital-signs .ix-snap,.ix-style-vital-signs .ix-breathe,.ix-style-vital-signs .ix-swell,.ix-style-vital-signs .ix-drift,.ix-style-vital-signs .ix-bloom,.ix-style-vital-signs .ix-sway,.ix-style-vital-signs .ix-push,.ix-style-vital-signs .ix-bleed,.ix-style-vital-signs .ix-nudge,.ix-style-vital-signs .ix-progress,.ix-style-vital-signs .ix-travel,.ix-style-vital-signs .ix-shimmer,.ix-style-vital-signs .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-vital-signs .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-vital-signs-draw 1920ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-vital-signs .ix-late{animation-delay:1080ms}
+.ix-style-vital-signs .ix-pop,.ix-style-vital-signs .ix-stamp{animation:ix-vital-signs-pop 720ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-vital-signs .ix-slam{animation:ix-vital-signs-slam 420ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-vital-signs .ix-slide{animation:ix-vital-signs-slide 960ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-vital-signs .ix-flip{animation:ix-vital-signs-flip 600ms steps(4) both}
+.ix-style-vital-signs .ix-type{animation:ix-vital-signs-type 600ms steps(6) both}
+.ix-style-vital-signs .ix-snap{animation:ix-vital-signs-pop 360ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-vital-signs .ix-travel{animation:ix-vital-signs-travel 2880ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-vital-signs .ix-pulse,.ix-style-vital-signs .ix-flicker{animation:ix-vital-signs-flicker 3600ms ease-in-out infinite}
+.ix-style-vital-signs .ix-blink{animation:ix-vital-signs-blink 1s steps(2) infinite}
+.ix-style-vital-signs .ix-breathe,.ix-style-vital-signs .ix-swell{animation:ix-vital-signs-breathe 7200ms ease-in-out infinite}
+.ix-style-vital-signs .ix-drift,.ix-style-vital-signs .ix-bloom{animation:ix-vital-signs-drift 16800ms ease-in-out infinite alternate}
+.ix-style-vital-signs .ix-sway{animation:ix-vital-signs-sway 6000ms ease-in-out infinite alternate}
+.ix-style-vital-signs .ix-push{animation:ix-vital-signs-push 14400ms linear both}
+.ix-style-vital-signs .ix-bleed{animation:ix-vital-signs-bleed 2880ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-vital-signs .ix-shimmer{animation:ix-vital-signs-shimmer 4800ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-vital-signs .ix-scan{animation:ix-vital-signs-scan 7200ms linear infinite}
+.ix-style-vital-signs .ix-flow{animation:ix-vital-signs-flow 1440ms linear infinite}
+.ix-style-vital-signs .ix-nudge{animation:ix-vital-signs-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-vital-signs .ix-progress{transform-origin:left;animation:ix-vital-signs-grow 12s linear infinite}
+@keyframes ix-vital-signs-draw{to{stroke-dashoffset:0}}
+@keyframes ix-vital-signs-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-vital-signs-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-vital-signs-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-vital-signs-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-vital-signs-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-vital-signs-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-vital-signs-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-vital-signs-blink{50%{opacity:0}}
+@keyframes ix-vital-signs-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-vital-signs-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-vital-signs-sway{to{transform:translateY(6px)}}
+@keyframes ix-vital-signs-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-vital-signs-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-vital-signs-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-vital-signs-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-vital-signs-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-vital-signs-nudge{to{transform:translateX(18px)}}
+@keyframes ix-vital-signs-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-vital-signs svg *{animation:none}}

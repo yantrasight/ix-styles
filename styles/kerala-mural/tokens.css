@@ -1,0 +1,48 @@
+.ix-style-kerala-mural{--ix-ground:#e8b23a;--ix-ink:#1a1208;--ix-accent:#b5261e;--ix-glow:#1f5c3a;--ix-font-display:Gotu,Georgia,serif;--ix-font-text:'Mukta','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-kerala-mural h1,.ix-style-kerala-mural h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-kerala-mural .ix-accent{color:var(--ix-accent)}
+.ix-style-kerala-mural .ix-enter{animation:ix-kerala-mural-enter 700ms var(--ix-ease) both}
+@keyframes ix-kerala-mural-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-kerala-mural .ix-enter{animation:none}}
+.ix-style-kerala-mural .ix-enter,.ix-style-kerala-mural .ix-pop,.ix-style-kerala-mural .ix-stamp,.ix-style-kerala-mural .ix-slam,.ix-style-kerala-mural .ix-slide,.ix-style-kerala-mural .ix-flip,.ix-style-kerala-mural .ix-snap,.ix-style-kerala-mural .ix-breathe,.ix-style-kerala-mural .ix-swell,.ix-style-kerala-mural .ix-drift,.ix-style-kerala-mural .ix-bloom,.ix-style-kerala-mural .ix-sway,.ix-style-kerala-mural .ix-push,.ix-style-kerala-mural .ix-bleed,.ix-style-kerala-mural .ix-nudge,.ix-style-kerala-mural .ix-progress,.ix-style-kerala-mural .ix-travel,.ix-style-kerala-mural .ix-shimmer,.ix-style-kerala-mural .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-kerala-mural .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-kerala-mural-draw 1600ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-late{animation-delay:900ms}
+.ix-style-kerala-mural .ix-pop,.ix-style-kerala-mural .ix-stamp{animation:ix-kerala-mural-pop 600ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-slam{animation:ix-kerala-mural-slam 350ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-slide{animation:ix-kerala-mural-slide 800ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-flip{animation:ix-kerala-mural-flip 500ms steps(4) both}
+.ix-style-kerala-mural .ix-type{animation:ix-kerala-mural-type 500ms steps(6) both}
+.ix-style-kerala-mural .ix-snap{animation:ix-kerala-mural-pop 300ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-travel{animation:ix-kerala-mural-travel 2400ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-kerala-mural .ix-pulse,.ix-style-kerala-mural .ix-flicker{animation:ix-kerala-mural-flicker 3000ms ease-in-out infinite}
+.ix-style-kerala-mural .ix-blink{animation:ix-kerala-mural-blink 1s steps(2) infinite}
+.ix-style-kerala-mural .ix-breathe,.ix-style-kerala-mural .ix-swell{animation:ix-kerala-mural-breathe 6000ms ease-in-out infinite}
+.ix-style-kerala-mural .ix-drift,.ix-style-kerala-mural .ix-bloom{animation:ix-kerala-mural-drift 14000ms ease-in-out infinite alternate}
+.ix-style-kerala-mural .ix-sway{animation:ix-kerala-mural-sway 5000ms ease-in-out infinite alternate}
+.ix-style-kerala-mural .ix-push{animation:ix-kerala-mural-push 12000ms linear both}
+.ix-style-kerala-mural .ix-bleed{animation:ix-kerala-mural-bleed 2400ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-shimmer{animation:ix-kerala-mural-shimmer 4000ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-kerala-mural .ix-scan{animation:ix-kerala-mural-scan 6000ms linear infinite}
+.ix-style-kerala-mural .ix-flow{animation:ix-kerala-mural-flow 1200ms linear infinite}
+.ix-style-kerala-mural .ix-nudge{animation:ix-kerala-mural-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-kerala-mural .ix-progress{transform-origin:left;animation:ix-kerala-mural-grow 12s linear infinite}
+@keyframes ix-kerala-mural-draw{to{stroke-dashoffset:0}}
+@keyframes ix-kerala-mural-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-kerala-mural-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-kerala-mural-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-kerala-mural-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-kerala-mural-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-kerala-mural-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-kerala-mural-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-kerala-mural-blink{50%{opacity:0}}
+@keyframes ix-kerala-mural-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-kerala-mural-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-kerala-mural-sway{to{transform:translateY(6px)}}
+@keyframes ix-kerala-mural-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-kerala-mural-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-kerala-mural-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-kerala-mural-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-kerala-mural-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-kerala-mural-nudge{to{transform:translateX(18px)}}
+@keyframes ix-kerala-mural-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-kerala-mural svg *{animation:none}}

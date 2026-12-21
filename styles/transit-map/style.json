@@ -1,0 +1,52 @@
+{
+  "id": "transit-map",
+  "name": "Transit Map",
+  "aka": [
+    "metro-map",
+    "subway-map",
+    "tube-map"
+  ],
+  "uses": [
+    "Roadmap",
+    "Customer journey",
+    "Process explainer"
+  ],
+  "fits": [
+    "document",
+    "kiosk"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "diagram",
+    "journey",
+    "roadmap",
+    "process"
+  ],
+  "summary": "Lines draw station to station at 45 degrees, dots pop, labels slide in.",
+  "palette": {
+    "ground": "#ffffff",
+    "ink": "#1b1b1b",
+    "accent": "#e32017",
+    "glow": "#0098d4"
+  },
+  "fonts": {
+    "display": "Overpass",
+    "text": "Overpass",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.5,0,.1,1)",
+    "tempo": "exact"
+  },
+  "avoid": "Curvy lines; too many lines.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

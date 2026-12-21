@@ -1,0 +1,48 @@
+{
+  "id": "chalkboard",
+  "name": "Chalkboard",
+  "aka": [
+    "blackboard",
+    "chalk"
+  ],
+  "uses": [
+    "Lesson",
+    "Tutorial",
+    "Math explainer"
+  ],
+  "fits": [],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "classroom",
+    "chalk",
+    "lesson",
+    "hand-drawn"
+  ],
+  "summary": "Chalk lines draw as the voice explains, a duster wipe clears the board.",
+  "palette": {
+    "ground": "#23332b",
+    "ink": "#f4f1e6",
+    "accent": "#ffd166",
+    "glow": "#9ad1d4"
+  },
+  "fonts": {
+    "display": "Kalam",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "human"
+  },
+  "avoid": "Perfect vector lines; dense text.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

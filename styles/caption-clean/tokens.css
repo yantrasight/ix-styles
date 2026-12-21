@@ -23,6 +23,7 @@
 .ix-style-caption-clean .ix-bleed{animation:ix-caption-clean-bleed 1680ms cubic-bezier(.3,0,.2,1) both}
 .ix-style-caption-clean .ix-shimmer{animation:ix-caption-clean-shimmer 2800ms cubic-bezier(.3,0,.2,1) infinite}
 .ix-style-caption-clean .ix-scan{animation:ix-caption-clean-scan 4200ms linear infinite}
+.ix-style-caption-clean .ix-flow{animation:ix-caption-clean-flow 840ms linear infinite}
 .ix-style-caption-clean .ix-nudge{animation:ix-caption-clean-nudge 1120ms ease-in-out infinite alternate}
 .ix-style-caption-clean .ix-progress{transform-origin:left;animation:ix-caption-clean-grow 12s linear infinite}
 @keyframes ix-caption-clean-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-caption-clean-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-caption-clean-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-caption-clean-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-caption-clean-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-caption-clean-nudge{to{transform:translateX(18px)}}
 @keyframes ix-caption-clean-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-caption-clean svg *{animation:none}}

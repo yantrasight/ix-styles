@@ -1,0 +1,50 @@
+{
+  "id": "cutaway-lab",
+  "name": "Cutaway Lab",
+  "aka": [
+    "engineering-cutaway",
+    "machine-explainer"
+  ],
+  "uses": [
+    "How it works",
+    "Plant tour",
+    "Science lesson"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "science",
+    "engineering",
+    "cutaway",
+    "dark",
+    "how-it-works"
+  ],
+  "summary": "Flow lines dash along pipes, the active part glows, the view steps through numbered parts.",
+  "palette": {
+    "ground": "#060d16",
+    "ink": "#e9f1f8",
+    "accent": "#ffb347",
+    "glow": "#4db8ff"
+  },
+  "fonts": {
+    "display": "IBM Plex Sans",
+    "text": "Source Serif 4",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.45,0,.25,1)",
+    "tempo": "measured"
+  },
+  "avoid": "Labels in dense areas; realistic photos.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

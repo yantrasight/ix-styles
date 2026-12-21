@@ -1,0 +1,51 @@
+{
+  "id": "art-deco",
+  "name": "Art Deco",
+  "aka": [
+    "deco",
+    "gatsby",
+    "marine-drive"
+  ],
+  "uses": [
+    "Gala invite",
+    "Anniversary",
+    "Luxury launch"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "1920s",
+    "gold",
+    "gala",
+    "geometric"
+  ],
+  "summary": "Gold lines draw from the centre outward, fans open, the title rises.",
+  "palette": {
+    "ground": "#0d1b1e",
+    "ink": "#efe3c4",
+    "accent": "#c9a24a",
+    "glow": "#2f6b6a"
+  },
+  "fonts": {
+    "display": "Poiret One",
+    "text": "Josefin Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Script fonts; bright colours.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

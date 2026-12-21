@@ -1,0 +1,50 @@
+{
+  "id": "chettinad-tile",
+  "name": "Chettinad Tile",
+  "aka": [
+    "athangudi",
+    "tile-grid"
+  ],
+  "uses": [
+    "Heritage hotel",
+    "Restaurant menu",
+    "Home decor brand"
+  ],
+  "fits": [
+    "occasion"
+  ],
+  "category": "identity",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "heritage",
+    "tamil-nadu",
+    "tile",
+    "hospitality"
+  ],
+  "summary": "Tiles lay one by one in a grid, then the centre clears for the content.",
+  "palette": {
+    "ground": "#f1e8d8",
+    "ink": "#1d2a3a",
+    "accent": "#b3362b",
+    "glow": "#2f6e8f"
+  },
+  "fonts": {
+    "display": "Marcellus",
+    "text": "Mukta",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "calm"
+  },
+  "avoid": "Tiles behind body text; random tiles.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

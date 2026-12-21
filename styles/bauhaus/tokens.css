@@ -1,0 +1,48 @@
+.ix-style-bauhaus{--ix-ground:#f2ede3;--ix-ink:#111111;--ix-accent:#d9281b;--ix-glow:#1d4fa0;--ix-font-display:'Jost','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Jost','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.5,0,.1,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-bauhaus h1,.ix-style-bauhaus h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-bauhaus .ix-accent{color:var(--ix-accent)}
+.ix-style-bauhaus .ix-enter{animation:ix-bauhaus-enter 700ms var(--ix-ease) both}
+@keyframes ix-bauhaus-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-bauhaus .ix-enter{animation:none}}
+.ix-style-bauhaus .ix-enter,.ix-style-bauhaus .ix-pop,.ix-style-bauhaus .ix-stamp,.ix-style-bauhaus .ix-slam,.ix-style-bauhaus .ix-slide,.ix-style-bauhaus .ix-flip,.ix-style-bauhaus .ix-snap,.ix-style-bauhaus .ix-breathe,.ix-style-bauhaus .ix-swell,.ix-style-bauhaus .ix-drift,.ix-style-bauhaus .ix-bloom,.ix-style-bauhaus .ix-sway,.ix-style-bauhaus .ix-push,.ix-style-bauhaus .ix-bleed,.ix-style-bauhaus .ix-nudge,.ix-style-bauhaus .ix-progress,.ix-style-bauhaus .ix-travel,.ix-style-bauhaus .ix-shimmer,.ix-style-bauhaus .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-bauhaus .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-bauhaus-draw 1440ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-bauhaus .ix-late{animation-delay:810ms}
+.ix-style-bauhaus .ix-pop,.ix-style-bauhaus .ix-stamp{animation:ix-bauhaus-pop 540ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-bauhaus .ix-slam{animation:ix-bauhaus-slam 315ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-bauhaus .ix-slide{animation:ix-bauhaus-slide 720ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-bauhaus .ix-flip{animation:ix-bauhaus-flip 450ms steps(4) both}
+.ix-style-bauhaus .ix-type{animation:ix-bauhaus-type 450ms steps(6) both}
+.ix-style-bauhaus .ix-snap{animation:ix-bauhaus-pop 270ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-bauhaus .ix-travel{animation:ix-bauhaus-travel 2160ms cubic-bezier(.5,0,.1,1) infinite}
+.ix-style-bauhaus .ix-pulse,.ix-style-bauhaus .ix-flicker{animation:ix-bauhaus-flicker 2700ms ease-in-out infinite}
+.ix-style-bauhaus .ix-blink{animation:ix-bauhaus-blink 1s steps(2) infinite}
+.ix-style-bauhaus .ix-breathe,.ix-style-bauhaus .ix-swell{animation:ix-bauhaus-breathe 5400ms ease-in-out infinite}
+.ix-style-bauhaus .ix-drift,.ix-style-bauhaus .ix-bloom{animation:ix-bauhaus-drift 12600ms ease-in-out infinite alternate}
+.ix-style-bauhaus .ix-sway{animation:ix-bauhaus-sway 4500ms ease-in-out infinite alternate}
+.ix-style-bauhaus .ix-push{animation:ix-bauhaus-push 10800ms linear both}
+.ix-style-bauhaus .ix-bleed{animation:ix-bauhaus-bleed 2160ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-bauhaus .ix-shimmer{animation:ix-bauhaus-shimmer 3600ms cubic-bezier(.5,0,.1,1) infinite}
+.ix-style-bauhaus .ix-scan{animation:ix-bauhaus-scan 5400ms linear infinite}
+.ix-style-bauhaus .ix-flow{animation:ix-bauhaus-flow 1080ms linear infinite}
+.ix-style-bauhaus .ix-nudge{animation:ix-bauhaus-nudge 1440ms ease-in-out infinite alternate}
+.ix-style-bauhaus .ix-progress{transform-origin:left;animation:ix-bauhaus-grow 12s linear infinite}
+@keyframes ix-bauhaus-draw{to{stroke-dashoffset:0}}
+@keyframes ix-bauhaus-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-bauhaus-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-bauhaus-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-bauhaus-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-bauhaus-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-bauhaus-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-bauhaus-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-bauhaus-blink{50%{opacity:0}}
+@keyframes ix-bauhaus-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-bauhaus-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-bauhaus-sway{to{transform:translateY(6px)}}
+@keyframes ix-bauhaus-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-bauhaus-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-bauhaus-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-bauhaus-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-bauhaus-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-bauhaus-nudge{to{transform:translateX(18px)}}
+@keyframes ix-bauhaus-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-bauhaus svg *{animation:none}}

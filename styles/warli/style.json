@@ -1,0 +1,50 @@
+{
+  "id": "warli",
+  "name": "Warli",
+  "aka": [
+    "warli-art",
+    "tribal-art"
+  ],
+  "uses": [
+    "Community story",
+    "School lesson",
+    "CSR report"
+  ],
+  "fits": [
+    "teach"
+  ],
+  "category": "story-book",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "tribal",
+    "maharashtra",
+    "folk",
+    "community"
+  ],
+  "summary": "White stick figures join a circle dance one by one, the ring turns slowly.",
+  "palette": {
+    "ground": "#8a3b22",
+    "ink": "#fbf3e6",
+    "accent": "#f2c14e",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Kalam",
+    "text": "Hind",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.34,1.2,.64,1)",
+    "tempo": "rhythmic"
+  },
+  "avoid": "Dark text; identical figures.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

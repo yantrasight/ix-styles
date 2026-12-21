@@ -1,0 +1,50 @@
+{
+  "id": "truck-art",
+  "name": "Truck Art",
+  "aka": [
+    "horn-ok-please",
+    "lorry-art"
+  ],
+  "uses": [
+    "Street food promo",
+    "Festival reel",
+    "Fun announcement"
+  ],
+  "fits": [
+    "kiosk"
+  ],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "south-asian",
+    "folk",
+    "bold",
+    "street",
+    "pattern"
+  ],
+  "summary": "Framed panels flip in, mirror trims sparkle, the slogan stamps last.",
+  "palette": {
+    "ground": "#0e5c4a",
+    "ink": "#fff7e0",
+    "accent": "#ffcc00",
+    "glow": "#ff3b7f"
+  },
+  "fonts": {
+    "display": "Baloo 2",
+    "text": "Hind",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.3,.5,1)",
+    "tempo": "playful"
+  },
+  "avoid": "Empty space without frames; thin type.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

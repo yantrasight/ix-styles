@@ -1,0 +1,51 @@
+{
+  "id": "ukiyo-wave",
+  "name": "Ukiyo Wave",
+  "aka": [
+    "ukiyo-e",
+    "woodblock",
+    "hokusai-style"
+  ],
+  "uses": [
+    "Story",
+    "Travel talk",
+    "Culture event"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "story-book",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "japan",
+    "woodblock",
+    "wave",
+    "print"
+  ],
+  "summary": "A wave rises and holds, clouds drift in bands, a red seal stamps last.",
+  "palette": {
+    "ground": "#efe4cc",
+    "ink": "#1c2a44",
+    "accent": "#b23a2e",
+    "glow": "#3d6c8f"
+  },
+  "fonts": {
+    "display": "Shippori Mincho",
+    "text": "Noto Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "measured"
+  },
+  "avoid": "Too many colours; modern icons.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

@@ -1,0 +1,48 @@
+.ix-style-bollywood-poster{--ix-ground:#1a0b05;--ix-ink:#ffe9c2;--ix-accent:#ff2d55;--ix-glow:#ffb000;--ix-font-display:'Abril Fatface',Didot,Georgia,serif;--ix-font-text:'Hind','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.2,.9,.3,1.2);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-bollywood-poster h1,.ix-style-bollywood-poster h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-bollywood-poster .ix-accent{color:var(--ix-accent)}
+.ix-style-bollywood-poster .ix-enter{animation:ix-bollywood-poster-enter 700ms var(--ix-ease) both}
+@keyframes ix-bollywood-poster-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-bollywood-poster .ix-enter{animation:none}}
+.ix-style-bollywood-poster .ix-enter,.ix-style-bollywood-poster .ix-pop,.ix-style-bollywood-poster .ix-stamp,.ix-style-bollywood-poster .ix-slam,.ix-style-bollywood-poster .ix-slide,.ix-style-bollywood-poster .ix-flip,.ix-style-bollywood-poster .ix-snap,.ix-style-bollywood-poster .ix-breathe,.ix-style-bollywood-poster .ix-swell,.ix-style-bollywood-poster .ix-drift,.ix-style-bollywood-poster .ix-bloom,.ix-style-bollywood-poster .ix-sway,.ix-style-bollywood-poster .ix-push,.ix-style-bollywood-poster .ix-bleed,.ix-style-bollywood-poster .ix-nudge,.ix-style-bollywood-poster .ix-progress,.ix-style-bollywood-poster .ix-travel,.ix-style-bollywood-poster .ix-shimmer,.ix-style-bollywood-poster .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-bollywood-poster .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-bollywood-poster-draw 1600ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-late{animation-delay:900ms}
+.ix-style-bollywood-poster .ix-pop,.ix-style-bollywood-poster .ix-stamp{animation:ix-bollywood-poster-pop 600ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-slam{animation:ix-bollywood-poster-slam 350ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-slide{animation:ix-bollywood-poster-slide 800ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-flip{animation:ix-bollywood-poster-flip 500ms steps(4) both}
+.ix-style-bollywood-poster .ix-type{animation:ix-bollywood-poster-type 500ms steps(6) both}
+.ix-style-bollywood-poster .ix-snap{animation:ix-bollywood-poster-pop 300ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-travel{animation:ix-bollywood-poster-travel 2400ms cubic-bezier(.2,.9,.3,1.2) infinite}
+.ix-style-bollywood-poster .ix-pulse,.ix-style-bollywood-poster .ix-flicker{animation:ix-bollywood-poster-flicker 3000ms ease-in-out infinite}
+.ix-style-bollywood-poster .ix-blink{animation:ix-bollywood-poster-blink 1s steps(2) infinite}
+.ix-style-bollywood-poster .ix-breathe,.ix-style-bollywood-poster .ix-swell{animation:ix-bollywood-poster-breathe 6000ms ease-in-out infinite}
+.ix-style-bollywood-poster .ix-drift,.ix-style-bollywood-poster .ix-bloom{animation:ix-bollywood-poster-drift 14000ms ease-in-out infinite alternate}
+.ix-style-bollywood-poster .ix-sway{animation:ix-bollywood-poster-sway 5000ms ease-in-out infinite alternate}
+.ix-style-bollywood-poster .ix-push{animation:ix-bollywood-poster-push 12000ms linear both}
+.ix-style-bollywood-poster .ix-bleed{animation:ix-bollywood-poster-bleed 2400ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-shimmer{animation:ix-bollywood-poster-shimmer 4000ms cubic-bezier(.2,.9,.3,1.2) infinite}
+.ix-style-bollywood-poster .ix-scan{animation:ix-bollywood-poster-scan 6000ms linear infinite}
+.ix-style-bollywood-poster .ix-flow{animation:ix-bollywood-poster-flow 1200ms linear infinite}
+.ix-style-bollywood-poster .ix-nudge{animation:ix-bollywood-poster-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-bollywood-poster .ix-progress{transform-origin:left;animation:ix-bollywood-poster-grow 12s linear infinite}
+@keyframes ix-bollywood-poster-draw{to{stroke-dashoffset:0}}
+@keyframes ix-bollywood-poster-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-bollywood-poster-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-bollywood-poster-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-bollywood-poster-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-bollywood-poster-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-bollywood-poster-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-bollywood-poster-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-bollywood-poster-blink{50%{opacity:0}}
+@keyframes ix-bollywood-poster-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-bollywood-poster-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-bollywood-poster-sway{to{transform:translateY(6px)}}
+@keyframes ix-bollywood-poster-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-bollywood-poster-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-bollywood-poster-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-bollywood-poster-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-bollywood-poster-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-bollywood-poster-nudge{to{transform:translateX(18px)}}
+@keyframes ix-bollywood-poster-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-bollywood-poster svg *{animation:none}}

@@ -23,6 +23,7 @@
 .ix-style-data-ledger .ix-bleed{animation:ix-data-ledger-bleed 2880ms cubic-bezier(.3,0,.2,1) both}
 .ix-style-data-ledger .ix-shimmer{animation:ix-data-ledger-shimmer 4800ms cubic-bezier(.3,0,.2,1) infinite}
 .ix-style-data-ledger .ix-scan{animation:ix-data-ledger-scan 7200ms linear infinite}
+.ix-style-data-ledger .ix-flow{animation:ix-data-ledger-flow 1440ms linear infinite}
 .ix-style-data-ledger .ix-nudge{animation:ix-data-ledger-nudge 1920ms ease-in-out infinite alternate}
 .ix-style-data-ledger .ix-progress{transform-origin:left;animation:ix-data-ledger-grow 12s linear infinite}
 @keyframes ix-data-ledger-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-data-ledger-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-data-ledger-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-data-ledger-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-data-ledger-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-data-ledger-nudge{to{transform:translateX(18px)}}
 @keyframes ix-data-ledger-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-data-ledger svg *{animation:none}}

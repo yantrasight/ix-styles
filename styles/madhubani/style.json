@@ -1,0 +1,50 @@
+{
+  "id": "madhubani",
+  "name": "Madhubani",
+  "aka": [
+    "mithila",
+    "madhubani-art"
+  ],
+  "uses": [
+    "Wedding card",
+    "Festival greeting",
+    "Folk tale"
+  ],
+  "fits": [
+    "story-book"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "folk",
+    "bihar",
+    "wedding",
+    "pattern"
+  ],
+  "summary": "Double outlines draw, flat colour fills, a vine border grows around the frame.",
+  "palette": {
+    "ground": "#f6ead2",
+    "ink": "#2a1a12",
+    "accent": "#c8102e",
+    "glow": "#1f6f5c"
+  },
+  "fonts": {
+    "display": "Rozha One",
+    "text": "Hind",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "warm"
+  },
+  "avoid": "Gradients; text over the patterned field.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

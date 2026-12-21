@@ -1,0 +1,50 @@
+{
+  "id": "kantha-stitch",
+  "name": "Kantha Stitch",
+  "aka": [
+    "kantha",
+    "embroidery"
+  ],
+  "uses": [
+    "Baby shower",
+    "Craft brand",
+    "Gift card"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "embroidery",
+    "bengal",
+    "tactile",
+    "craft"
+  ],
+  "summary": "Running stitches sew themselves along paths, a flower fills row by row.",
+  "palette": {
+    "ground": "#f3ede2",
+    "ink": "#26305c",
+    "accent": "#e0644f",
+    "glow": "#d9a23a"
+  },
+  "fonts": {
+    "display": "Lora",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.34,1.2,.64,1)",
+    "tempo": "gentle"
+  },
+  "avoid": "Solid outlines; busy stitching behind text.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

@@ -23,6 +23,7 @@
 .ix-style-glass-aurora .ix-bleed{animation:ix-glass-aurora-bleed 3360ms cubic-bezier(.22,1,.36,1) both}
 .ix-style-glass-aurora .ix-shimmer{animation:ix-glass-aurora-shimmer 5600ms cubic-bezier(.22,1,.36,1) infinite}
 .ix-style-glass-aurora .ix-scan{animation:ix-glass-aurora-scan 8400ms linear infinite}
+.ix-style-glass-aurora .ix-flow{animation:ix-glass-aurora-flow 1680ms linear infinite}
 .ix-style-glass-aurora .ix-nudge{animation:ix-glass-aurora-nudge 2240ms ease-in-out infinite alternate}
 .ix-style-glass-aurora .ix-progress{transform-origin:left;animation:ix-glass-aurora-grow 12s linear infinite}
 @keyframes ix-glass-aurora-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-glass-aurora-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-glass-aurora-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-glass-aurora-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-glass-aurora-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-glass-aurora-nudge{to{transform:translateX(18px)}}
 @keyframes ix-glass-aurora-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-glass-aurora svg *{animation:none}}

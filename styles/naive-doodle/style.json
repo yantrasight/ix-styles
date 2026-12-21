@@ -1,0 +1,52 @@
+{
+  "id": "naive-doodle",
+  "name": "Naive Doodle",
+  "aka": [
+    "doodle",
+    "hand-drawn",
+    "naive-design"
+  ],
+  "uses": [
+    "Personal story",
+    "Founder note",
+    "Small brand"
+  ],
+  "fits": [
+    "story-book",
+    "social"
+  ],
+  "category": "identity",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "trend-2026",
+    "hand-drawn",
+    "human",
+    "anti-ai",
+    "friendly"
+  ],
+  "summary": "Wobbly lines draw with a slight jitter, doodles pop in, arrows point.",
+  "palette": {
+    "ground": "#fbf8f1",
+    "ink": "#1a1a1a",
+    "accent": "#e2462f",
+    "glow": "#3a8dde"
+  },
+  "fonts": {
+    "display": "Gochi Hand",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "human"
+  },
+  "avoid": "Perfect geometry; dense text.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

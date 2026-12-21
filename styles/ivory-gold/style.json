@@ -1,0 +1,51 @@
+{
+  "id": "ivory-gold",
+  "name": "Ivory Gold",
+  "aka": [
+    "foil",
+    "monogram",
+    "quiet-luxury"
+  ],
+  "uses": [
+    "Wedding card",
+    "Save the date",
+    "Anniversary"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "wedding",
+    "minimal",
+    "foil",
+    "luxury"
+  ],
+  "summary": "Foil shimmer passes once over the monogram, details fade in slowly.",
+  "palette": {
+    "ground": "#fbf6ec",
+    "ink": "#3b2a1a",
+    "accent": "#b8913a",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Many motifs; bright colour.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

@@ -1,0 +1,48 @@
+.ix-style-transit-map{--ix-ground:#ffffff;--ix-ink:#1b1b1b;--ix-accent:#e32017;--ix-glow:#0098d4;--ix-font-display:'Overpass','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Overpass','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.5,0,.1,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-transit-map h1,.ix-style-transit-map h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-transit-map .ix-accent{color:var(--ix-accent)}
+.ix-style-transit-map .ix-enter{animation:ix-transit-map-enter 700ms var(--ix-ease) both}
+@keyframes ix-transit-map-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-transit-map .ix-enter{animation:none}}
+.ix-style-transit-map .ix-enter,.ix-style-transit-map .ix-pop,.ix-style-transit-map .ix-stamp,.ix-style-transit-map .ix-slam,.ix-style-transit-map .ix-slide,.ix-style-transit-map .ix-flip,.ix-style-transit-map .ix-snap,.ix-style-transit-map .ix-breathe,.ix-style-transit-map .ix-swell,.ix-style-transit-map .ix-drift,.ix-style-transit-map .ix-bloom,.ix-style-transit-map .ix-sway,.ix-style-transit-map .ix-push,.ix-style-transit-map .ix-bleed,.ix-style-transit-map .ix-nudge,.ix-style-transit-map .ix-progress,.ix-style-transit-map .ix-travel,.ix-style-transit-map .ix-shimmer,.ix-style-transit-map .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-transit-map .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-transit-map-draw 1440ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-transit-map .ix-late{animation-delay:810ms}
+.ix-style-transit-map .ix-pop,.ix-style-transit-map .ix-stamp{animation:ix-transit-map-pop 540ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-transit-map .ix-slam{animation:ix-transit-map-slam 315ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-transit-map .ix-slide{animation:ix-transit-map-slide 720ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-transit-map .ix-flip{animation:ix-transit-map-flip 450ms steps(4) both}
+.ix-style-transit-map .ix-type{animation:ix-transit-map-type 450ms steps(6) both}
+.ix-style-transit-map .ix-snap{animation:ix-transit-map-pop 270ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-transit-map .ix-travel{animation:ix-transit-map-travel 2160ms cubic-bezier(.5,0,.1,1) infinite}
+.ix-style-transit-map .ix-pulse,.ix-style-transit-map .ix-flicker{animation:ix-transit-map-flicker 2700ms ease-in-out infinite}
+.ix-style-transit-map .ix-blink{animation:ix-transit-map-blink 1s steps(2) infinite}
+.ix-style-transit-map .ix-breathe,.ix-style-transit-map .ix-swell{animation:ix-transit-map-breathe 5400ms ease-in-out infinite}
+.ix-style-transit-map .ix-drift,.ix-style-transit-map .ix-bloom{animation:ix-transit-map-drift 12600ms ease-in-out infinite alternate}
+.ix-style-transit-map .ix-sway{animation:ix-transit-map-sway 4500ms ease-in-out infinite alternate}
+.ix-style-transit-map .ix-push{animation:ix-transit-map-push 10800ms linear both}
+.ix-style-transit-map .ix-bleed{animation:ix-transit-map-bleed 2160ms cubic-bezier(.5,0,.1,1) both}
+.ix-style-transit-map .ix-shimmer{animation:ix-transit-map-shimmer 3600ms cubic-bezier(.5,0,.1,1) infinite}
+.ix-style-transit-map .ix-scan{animation:ix-transit-map-scan 5400ms linear infinite}
+.ix-style-transit-map .ix-flow{animation:ix-transit-map-flow 1080ms linear infinite}
+.ix-style-transit-map .ix-nudge{animation:ix-transit-map-nudge 1440ms ease-in-out infinite alternate}
+.ix-style-transit-map .ix-progress{transform-origin:left;animation:ix-transit-map-grow 12s linear infinite}
+@keyframes ix-transit-map-draw{to{stroke-dashoffset:0}}
+@keyframes ix-transit-map-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-transit-map-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-transit-map-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-transit-map-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-transit-map-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-transit-map-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-transit-map-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-transit-map-blink{50%{opacity:0}}
+@keyframes ix-transit-map-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-transit-map-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-transit-map-sway{to{transform:translateY(6px)}}
+@keyframes ix-transit-map-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-transit-map-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-transit-map-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-transit-map-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-transit-map-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-transit-map-nudge{to{transform:translateX(18px)}}
+@keyframes ix-transit-map-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-transit-map svg *{animation:none}}
