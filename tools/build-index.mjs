@@ -8,7 +8,7 @@ const styles = listStyles(root).map(id => {
   return { id, name: meta.name, aka: meta.aka || [], uses: meta.uses || [], category: meta.category, fits: meta.fits || [], version: meta.version, tags: meta.tags, summary: meta.summary, palette: meta.palette, author: meta.author, status: meta.status || 'community',
     hash: sha256(files.map(f => `${f.path}:${f.sha256}`).join('\n')), files };
 });
-const index = { format: 'ix-styles-index/1', generated: new Date().toISOString(), keyId: 'ix-styles-1', categories: cats.categories, revoked: JSON.parse(fs.existsSync(path.join(root, 'revoked.json')) ? fs.readFileSync(path.join(root, 'revoked.json'), 'utf8') : '[]'), styles };
+const index = { format: 'ix-styles-index/1', generated: new Date().toISOString(), keyId: 'ix-styles-2', categories: cats.categories, revoked: JSON.parse(fs.existsSync(path.join(root, 'revoked.json')) ? fs.readFileSync(path.join(root, 'revoked.json'), 'utf8') : '[]'), styles };
 const out = JSON.stringify(index, null, 2) + '\n'; fs.writeFileSync(path.join(root, 'index.json'), out);
 const pem = process.env.IX_STYLES_SIGNING_KEY;
 if (pem) { fs.writeFileSync(path.join(root, 'index.json.sig'), crypto.sign(null, Buffer.from(out), pem).toString('base64') + '\n'); console.log('signed'); }

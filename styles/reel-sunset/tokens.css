@@ -1,0 +1,6 @@
+.ix-style-reel-sunset{--ix-ground:#2a0a3d;--ix-ink:#fff4ea;--ix-accent:#ff7a59;--ix-glow:#ff3d81;--ix-font-display:"Poppins",serif;--ix-font-text:"Inter",sans-serif;--ix-ease:cubic-bezier(.22,1,.36,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-reel-sunset h1,.ix-style-reel-sunset h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-reel-sunset .ix-accent{color:var(--ix-accent)}
+.ix-style-reel-sunset .ix-enter{animation:ix-reel-sunset-enter 700ms var(--ix-ease) both}
+@keyframes ix-reel-sunset-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-reel-sunset .ix-enter{animation:none}}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Present).",
+  "note": "Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Social, Present).",
   "categories": [
     {
       "id": "occasion",
@@ -83,6 +83,19 @@
         "paper-craft",
         "blueprint-night",
         "neon-terminal"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Social",
+      "about": "Vertical short video: YouTube Shorts, Reels, TikTok. Big captions, fast hooks, thumb-safe.",
+      "uses": "YouTube Shorts, Instagram Reels, TikTok, vertical promo, tip clip",
+      "defaultStyle": "shorts-punch",
+      "shortlist": [
+        "shorts-punch",
+        "reel-sunset",
+        "caption-clean",
+        "kinetic-type"
       ]
     },
     {

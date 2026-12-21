@@ -1,6 +1,6 @@
 # Contributing
 
-Anyone can propose a style. Maintainers review every pull request; nothing is published without CI green and one approval.
+Anyone can propose a style. Maintainers review every pull request; nothing is published until the reviewing agent has run the validator and merged it.
 
 1. Fork, copy `styles/soft-pastel` to `styles/<your-id>`, edit the files (fields in `AGENTS.md`).
 2. `node tools/validate.mjs` and `node tools/test.mjs` must pass.

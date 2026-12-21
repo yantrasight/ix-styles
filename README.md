@@ -8,7 +8,7 @@ Design styles for [ImpressDeck](https://github.com/yantrasight/ImpressDeck) deck
 
 ```
 categories.json          categories, each with a defaultStyle
-index.json(.sig)         generated and signed by CI, never edited by hand
+index.json(.sig)         generated and signed locally by tools/publish.ps1, never edited by hand
 styles/<id>/             style.json  tokens.css  art-direction.md  sample.slide.html  preview.svg
 tools/                   validate, build-index, verify-index, make-key, test (Node 22, no dependencies)
 keys/                    public verification key

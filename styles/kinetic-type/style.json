@@ -11,7 +11,8 @@
     "Event promo"
   ],
   "fits": [
-    "kiosk"
+    "kiosk",
+    "social"
   ],
   "category": "present",
   "version": "1.0.0",

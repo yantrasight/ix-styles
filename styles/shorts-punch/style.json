@@ -1,0 +1,49 @@
+{
+  "id": "shorts-punch",
+  "name": "Shorts Punch",
+  "aka": [
+    "shorts",
+    "punch",
+    "tiktok-caption"
+  ],
+  "uses": [
+    "Hook clip",
+    "Tip in 30 seconds",
+    "Promo teaser"
+  ],
+  "fits": [],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "dark",
+    "vertical",
+    "captions",
+    "shorts",
+    "high-contrast"
+  ],
+  "summary": "Huge captions snap in on the beat, one yellow word carries the point.",
+  "palette": {
+    "ground": "#101010",
+    "ink": "#ffffff",
+    "accent": "#ffdd00",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Anton",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.2,.9,.3,1.2)",
+    "tempo": "fast"
+  },
+  "avoid": "Small type; a second accent; captions in the app button zones.",
+  "requires": {
+    "ix": "0.3"
+  }
+}
