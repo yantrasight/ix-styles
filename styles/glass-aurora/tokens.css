@@ -1,6 +1,46 @@
-.ix-style-glass-aurora{--ix-ground:#0b1030;--ix-ink:#eef2ff;--ix-accent:#6ee7f9;--ix-glow:#c084fc;--ix-font-display:"Sora",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-font-text:"Inter",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.22,1,.36,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-glass-aurora{--ix-ground:#0b1030;--ix-ink:#eef2ff;--ix-accent:#6ee7f9;--ix-glow:#c084fc;--ix-font-display:'Sora','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.22,1,.36,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-glass-aurora h1,.ix-style-glass-aurora h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-glass-aurora .ix-accent{color:var(--ix-accent)}
 .ix-style-glass-aurora .ix-enter{animation:ix-glass-aurora-enter 700ms var(--ix-ease) both}
 @keyframes ix-glass-aurora-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.ix-style-glass-aurora .ix-enter{animation:none}}
+.ix-style-glass-aurora .ix-enter,.ix-style-glass-aurora .ix-pop,.ix-style-glass-aurora .ix-stamp,.ix-style-glass-aurora .ix-slam,.ix-style-glass-aurora .ix-slide,.ix-style-glass-aurora .ix-flip,.ix-style-glass-aurora .ix-snap,.ix-style-glass-aurora .ix-breathe,.ix-style-glass-aurora .ix-swell,.ix-style-glass-aurora .ix-drift,.ix-style-glass-aurora .ix-bloom,.ix-style-glass-aurora .ix-sway,.ix-style-glass-aurora .ix-push,.ix-style-glass-aurora .ix-bleed,.ix-style-glass-aurora .ix-nudge,.ix-style-glass-aurora .ix-progress,.ix-style-glass-aurora .ix-travel,.ix-style-glass-aurora .ix-shimmer,.ix-style-glass-aurora .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-glass-aurora .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-glass-aurora-draw 2240ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-glass-aurora .ix-late{animation-delay:1260ms}
+.ix-style-glass-aurora .ix-pop,.ix-style-glass-aurora .ix-stamp{animation:ix-glass-aurora-pop 840ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-glass-aurora .ix-slam{animation:ix-glass-aurora-slam 490ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-glass-aurora .ix-slide{animation:ix-glass-aurora-slide 1120ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-glass-aurora .ix-flip{animation:ix-glass-aurora-flip 700ms steps(4) both}
+.ix-style-glass-aurora .ix-type{animation:ix-glass-aurora-type 700ms steps(6) both}
+.ix-style-glass-aurora .ix-snap{animation:ix-glass-aurora-pop 420ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-glass-aurora .ix-travel{animation:ix-glass-aurora-travel 3360ms cubic-bezier(.22,1,.36,1) infinite}
+.ix-style-glass-aurora .ix-pulse,.ix-style-glass-aurora .ix-flicker{animation:ix-glass-aurora-flicker 4200ms ease-in-out infinite}
+.ix-style-glass-aurora .ix-blink{animation:ix-glass-aurora-blink 1s steps(2) infinite}
+.ix-style-glass-aurora .ix-breathe,.ix-style-glass-aurora .ix-swell{animation:ix-glass-aurora-breathe 8400ms ease-in-out infinite}
+.ix-style-glass-aurora .ix-drift,.ix-style-glass-aurora .ix-bloom{animation:ix-glass-aurora-drift 19600ms ease-in-out infinite alternate}
+.ix-style-glass-aurora .ix-sway{animation:ix-glass-aurora-sway 7000ms ease-in-out infinite alternate}
+.ix-style-glass-aurora .ix-push{animation:ix-glass-aurora-push 16800ms linear both}
+.ix-style-glass-aurora .ix-bleed{animation:ix-glass-aurora-bleed 3360ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-glass-aurora .ix-shimmer{animation:ix-glass-aurora-shimmer 5600ms cubic-bezier(.22,1,.36,1) infinite}
+.ix-style-glass-aurora .ix-scan{animation:ix-glass-aurora-scan 8400ms linear infinite}
+.ix-style-glass-aurora .ix-nudge{animation:ix-glass-aurora-nudge 2240ms ease-in-out infinite alternate}
+.ix-style-glass-aurora .ix-progress{transform-origin:left;animation:ix-glass-aurora-grow 12s linear infinite}
+@keyframes ix-glass-aurora-draw{to{stroke-dashoffset:0}}
+@keyframes ix-glass-aurora-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-glass-aurora-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-glass-aurora-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-glass-aurora-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-glass-aurora-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-glass-aurora-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-glass-aurora-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-glass-aurora-blink{50%{opacity:0}}
+@keyframes ix-glass-aurora-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-glass-aurora-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-glass-aurora-sway{to{transform:translateY(6px)}}
+@keyframes ix-glass-aurora-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-glass-aurora-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-glass-aurora-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-glass-aurora-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-glass-aurora-nudge{to{transform:translateX(18px)}}
+@keyframes ix-glass-aurora-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-glass-aurora svg *{animation:none}}

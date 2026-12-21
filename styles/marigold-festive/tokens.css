@@ -1,6 +1,46 @@
-.ix-style-marigold-festive{--ix-ground:#fff3d6;--ix-ink:#4a1d0a;--ix-accent:#e8590c;--ix-glow:#f2a900;--ix-font-display:"Yatra One",Georgia,"Times New Roman",serif;--ix-font-text:"Mukta",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-marigold-festive{--ix-ground:#fff3d6;--ix-ink:#4a1d0a;--ix-accent:#e8590c;--ix-glow:#f2a900;--ix-font-display:'Yatra One',Georgia,serif;--ix-font-text:'Mukta','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-marigold-festive h1,.ix-style-marigold-festive h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-marigold-festive .ix-accent{color:var(--ix-accent)}
 .ix-style-marigold-festive .ix-enter{animation:ix-marigold-festive-enter 700ms var(--ix-ease) both}
 @keyframes ix-marigold-festive-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.ix-style-marigold-festive .ix-enter{animation:none}}
+.ix-style-marigold-festive .ix-enter,.ix-style-marigold-festive .ix-pop,.ix-style-marigold-festive .ix-stamp,.ix-style-marigold-festive .ix-slam,.ix-style-marigold-festive .ix-slide,.ix-style-marigold-festive .ix-flip,.ix-style-marigold-festive .ix-snap,.ix-style-marigold-festive .ix-breathe,.ix-style-marigold-festive .ix-swell,.ix-style-marigold-festive .ix-drift,.ix-style-marigold-festive .ix-bloom,.ix-style-marigold-festive .ix-sway,.ix-style-marigold-festive .ix-push,.ix-style-marigold-festive .ix-bleed,.ix-style-marigold-festive .ix-nudge,.ix-style-marigold-festive .ix-progress,.ix-style-marigold-festive .ix-travel,.ix-style-marigold-festive .ix-shimmer,.ix-style-marigold-festive .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-marigold-festive .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-marigold-festive-draw 1600ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-marigold-festive .ix-late{animation-delay:900ms}
+.ix-style-marigold-festive .ix-pop,.ix-style-marigold-festive .ix-stamp{animation:ix-marigold-festive-pop 600ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-marigold-festive .ix-slam{animation:ix-marigold-festive-slam 350ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-marigold-festive .ix-slide{animation:ix-marigold-festive-slide 800ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-marigold-festive .ix-flip{animation:ix-marigold-festive-flip 500ms steps(4) both}
+.ix-style-marigold-festive .ix-type{animation:ix-marigold-festive-type 500ms steps(6) both}
+.ix-style-marigold-festive .ix-snap{animation:ix-marigold-festive-pop 300ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-marigold-festive .ix-travel{animation:ix-marigold-festive-travel 2400ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-marigold-festive .ix-pulse,.ix-style-marigold-festive .ix-flicker{animation:ix-marigold-festive-flicker 3000ms ease-in-out infinite}
+.ix-style-marigold-festive .ix-blink{animation:ix-marigold-festive-blink 1s steps(2) infinite}
+.ix-style-marigold-festive .ix-breathe,.ix-style-marigold-festive .ix-swell{animation:ix-marigold-festive-breathe 6000ms ease-in-out infinite}
+.ix-style-marigold-festive .ix-drift,.ix-style-marigold-festive .ix-bloom{animation:ix-marigold-festive-drift 14000ms ease-in-out infinite alternate}
+.ix-style-marigold-festive .ix-sway{animation:ix-marigold-festive-sway 5000ms ease-in-out infinite alternate}
+.ix-style-marigold-festive .ix-push{animation:ix-marigold-festive-push 12000ms linear both}
+.ix-style-marigold-festive .ix-bleed{animation:ix-marigold-festive-bleed 2400ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-marigold-festive .ix-shimmer{animation:ix-marigold-festive-shimmer 4000ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-marigold-festive .ix-scan{animation:ix-marigold-festive-scan 6000ms linear infinite}
+.ix-style-marigold-festive .ix-nudge{animation:ix-marigold-festive-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-marigold-festive .ix-progress{transform-origin:left;animation:ix-marigold-festive-grow 12s linear infinite}
+@keyframes ix-marigold-festive-draw{to{stroke-dashoffset:0}}
+@keyframes ix-marigold-festive-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-marigold-festive-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-marigold-festive-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-marigold-festive-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-marigold-festive-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-marigold-festive-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-marigold-festive-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-marigold-festive-blink{50%{opacity:0}}
+@keyframes ix-marigold-festive-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-marigold-festive-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-marigold-festive-sway{to{transform:translateY(6px)}}
+@keyframes ix-marigold-festive-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-marigold-festive-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-marigold-festive-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-marigold-festive-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-marigold-festive-nudge{to{transform:translateX(18px)}}
+@keyframes ix-marigold-festive-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-marigold-festive svg *{animation:none}}

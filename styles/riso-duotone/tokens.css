@@ -1,6 +1,46 @@
-.ix-style-riso-duotone{--ix-ground:#f5efe3;--ix-ink:#1f2a7a;--ix-accent:#ff4f64;--ix-glow:transparent;--ix-font-display:"Bricolage Grotesque",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-font-text:"DM Sans",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,1.2,.5,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-riso-duotone{--ix-ground:#f5efe3;--ix-ink:#1f2a7a;--ix-accent:#ff4f64;--ix-glow:transparent;--ix-font-display:'Bricolage Grotesque','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'DM Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,1.2,.5,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-riso-duotone h1,.ix-style-riso-duotone h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-riso-duotone .ix-accent{color:var(--ix-accent)}
 .ix-style-riso-duotone .ix-enter{animation:ix-riso-duotone-enter 700ms var(--ix-ease) both}
 @keyframes ix-riso-duotone-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.ix-style-riso-duotone .ix-enter{animation:none}}
+.ix-style-riso-duotone .ix-enter,.ix-style-riso-duotone .ix-pop,.ix-style-riso-duotone .ix-stamp,.ix-style-riso-duotone .ix-slam,.ix-style-riso-duotone .ix-slide,.ix-style-riso-duotone .ix-flip,.ix-style-riso-duotone .ix-snap,.ix-style-riso-duotone .ix-breathe,.ix-style-riso-duotone .ix-swell,.ix-style-riso-duotone .ix-drift,.ix-style-riso-duotone .ix-bloom,.ix-style-riso-duotone .ix-sway,.ix-style-riso-duotone .ix-push,.ix-style-riso-duotone .ix-bleed,.ix-style-riso-duotone .ix-nudge,.ix-style-riso-duotone .ix-progress,.ix-style-riso-duotone .ix-travel,.ix-style-riso-duotone .ix-shimmer,.ix-style-riso-duotone .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-riso-duotone .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-riso-duotone-draw 1600ms cubic-bezier(.3,1.2,.5,1) both}
+.ix-style-riso-duotone .ix-late{animation-delay:900ms}
+.ix-style-riso-duotone .ix-pop,.ix-style-riso-duotone .ix-stamp{animation:ix-riso-duotone-pop 600ms cubic-bezier(.3,1.2,.5,1) both}
+.ix-style-riso-duotone .ix-slam{animation:ix-riso-duotone-slam 350ms cubic-bezier(.3,1.2,.5,1) both}
+.ix-style-riso-duotone .ix-slide{animation:ix-riso-duotone-slide 800ms cubic-bezier(.3,1.2,.5,1) both}
+.ix-style-riso-duotone .ix-flip{animation:ix-riso-duotone-flip 500ms steps(4) both}
+.ix-style-riso-duotone .ix-type{animation:ix-riso-duotone-type 500ms steps(6) both}
+.ix-style-riso-duotone .ix-snap{animation:ix-riso-duotone-pop 300ms cubic-bezier(.3,1.2,.5,1) both}
+.ix-style-riso-duotone .ix-travel{animation:ix-riso-duotone-travel 2400ms cubic-bezier(.3,1.2,.5,1) infinite}
+.ix-style-riso-duotone .ix-pulse,.ix-style-riso-duotone .ix-flicker{animation:ix-riso-duotone-flicker 3000ms ease-in-out infinite}
+.ix-style-riso-duotone .ix-blink{animation:ix-riso-duotone-blink 1s steps(2) infinite}
+.ix-style-riso-duotone .ix-breathe,.ix-style-riso-duotone .ix-swell{animation:ix-riso-duotone-breathe 6000ms ease-in-out infinite}
+.ix-style-riso-duotone .ix-drift,.ix-style-riso-duotone .ix-bloom{animation:ix-riso-duotone-drift 14000ms ease-in-out infinite alternate}
+.ix-style-riso-duotone .ix-sway{animation:ix-riso-duotone-sway 5000ms ease-in-out infinite alternate}
+.ix-style-riso-duotone .ix-push{animation:ix-riso-duotone-push 12000ms linear both}
+.ix-style-riso-duotone .ix-bleed{animation:ix-riso-duotone-bleed 2400ms cubic-bezier(.3,1.2,.5,1) both}
+.ix-style-riso-duotone .ix-shimmer{animation:ix-riso-duotone-shimmer 4000ms cubic-bezier(.3,1.2,.5,1) infinite}
+.ix-style-riso-duotone .ix-scan{animation:ix-riso-duotone-scan 6000ms linear infinite}
+.ix-style-riso-duotone .ix-nudge{animation:ix-riso-duotone-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-riso-duotone .ix-progress{transform-origin:left;animation:ix-riso-duotone-grow 12s linear infinite}
+@keyframes ix-riso-duotone-draw{to{stroke-dashoffset:0}}
+@keyframes ix-riso-duotone-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-riso-duotone-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-riso-duotone-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-riso-duotone-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-riso-duotone-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-riso-duotone-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-riso-duotone-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-riso-duotone-blink{50%{opacity:0}}
+@keyframes ix-riso-duotone-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-riso-duotone-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-riso-duotone-sway{to{transform:translateY(6px)}}
+@keyframes ix-riso-duotone-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-riso-duotone-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-riso-duotone-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-riso-duotone-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-riso-duotone-nudge{to{transform:translateX(18px)}}
+@keyframes ix-riso-duotone-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-riso-duotone svg *{animation:none}}

@@ -1,6 +1,46 @@
-.ix-style-storybook-paper{--ix-ground:#f7efdc;--ix-ink:#3b2f2a;--ix-accent:#d9623b;--ix-glow:#7fb7a4;--ix-font-display:"Patrick Hand","Segoe Print","Bradley Hand",cursive;--ix-font-text:"Nunito",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.34,1.3,.64,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-storybook-paper{--ix-ground:#f7efdc;--ix-ink:#3b2f2a;--ix-accent:#d9623b;--ix-glow:#7fb7a4;--ix-font-display:'Patrick Hand','Segoe Print','Comic Sans MS',cursive;--ix-font-text:'Nunito','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.34,1.3,.64,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-storybook-paper h1,.ix-style-storybook-paper h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-storybook-paper .ix-accent{color:var(--ix-accent)}
 .ix-style-storybook-paper .ix-enter{animation:ix-storybook-paper-enter 700ms var(--ix-ease) both}
 @keyframes ix-storybook-paper-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.ix-style-storybook-paper .ix-enter{animation:none}}
+.ix-style-storybook-paper .ix-enter,.ix-style-storybook-paper .ix-pop,.ix-style-storybook-paper .ix-stamp,.ix-style-storybook-paper .ix-slam,.ix-style-storybook-paper .ix-slide,.ix-style-storybook-paper .ix-flip,.ix-style-storybook-paper .ix-snap,.ix-style-storybook-paper .ix-breathe,.ix-style-storybook-paper .ix-swell,.ix-style-storybook-paper .ix-drift,.ix-style-storybook-paper .ix-bloom,.ix-style-storybook-paper .ix-sway,.ix-style-storybook-paper .ix-push,.ix-style-storybook-paper .ix-bleed,.ix-style-storybook-paper .ix-nudge,.ix-style-storybook-paper .ix-progress,.ix-style-storybook-paper .ix-travel,.ix-style-storybook-paper .ix-shimmer,.ix-style-storybook-paper .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-storybook-paper .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-storybook-paper-draw 1760ms cubic-bezier(.34,1.3,.64,1) both}
+.ix-style-storybook-paper .ix-late{animation-delay:990ms}
+.ix-style-storybook-paper .ix-pop,.ix-style-storybook-paper .ix-stamp{animation:ix-storybook-paper-pop 660ms cubic-bezier(.34,1.3,.64,1) both}
+.ix-style-storybook-paper .ix-slam{animation:ix-storybook-paper-slam 385ms cubic-bezier(.34,1.3,.64,1) both}
+.ix-style-storybook-paper .ix-slide{animation:ix-storybook-paper-slide 880ms cubic-bezier(.34,1.3,.64,1) both}
+.ix-style-storybook-paper .ix-flip{animation:ix-storybook-paper-flip 550ms steps(4) both}
+.ix-style-storybook-paper .ix-type{animation:ix-storybook-paper-type 550ms steps(6) both}
+.ix-style-storybook-paper .ix-snap{animation:ix-storybook-paper-pop 330ms cubic-bezier(.34,1.3,.64,1) both}
+.ix-style-storybook-paper .ix-travel{animation:ix-storybook-paper-travel 2640ms cubic-bezier(.34,1.3,.64,1) infinite}
+.ix-style-storybook-paper .ix-pulse,.ix-style-storybook-paper .ix-flicker{animation:ix-storybook-paper-flicker 3300ms ease-in-out infinite}
+.ix-style-storybook-paper .ix-blink{animation:ix-storybook-paper-blink 1s steps(2) infinite}
+.ix-style-storybook-paper .ix-breathe,.ix-style-storybook-paper .ix-swell{animation:ix-storybook-paper-breathe 6600ms ease-in-out infinite}
+.ix-style-storybook-paper .ix-drift,.ix-style-storybook-paper .ix-bloom{animation:ix-storybook-paper-drift 15400ms ease-in-out infinite alternate}
+.ix-style-storybook-paper .ix-sway{animation:ix-storybook-paper-sway 5500ms ease-in-out infinite alternate}
+.ix-style-storybook-paper .ix-push{animation:ix-storybook-paper-push 13200ms linear both}
+.ix-style-storybook-paper .ix-bleed{animation:ix-storybook-paper-bleed 2640ms cubic-bezier(.34,1.3,.64,1) both}
+.ix-style-storybook-paper .ix-shimmer{animation:ix-storybook-paper-shimmer 4400ms cubic-bezier(.34,1.3,.64,1) infinite}
+.ix-style-storybook-paper .ix-scan{animation:ix-storybook-paper-scan 6600ms linear infinite}
+.ix-style-storybook-paper .ix-nudge{animation:ix-storybook-paper-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-storybook-paper .ix-progress{transform-origin:left;animation:ix-storybook-paper-grow 12s linear infinite}
+@keyframes ix-storybook-paper-draw{to{stroke-dashoffset:0}}
+@keyframes ix-storybook-paper-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-storybook-paper-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-storybook-paper-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-storybook-paper-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-storybook-paper-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-storybook-paper-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-storybook-paper-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-storybook-paper-blink{50%{opacity:0}}
+@keyframes ix-storybook-paper-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-storybook-paper-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-storybook-paper-sway{to{transform:translateY(6px)}}
+@keyframes ix-storybook-paper-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-storybook-paper-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-storybook-paper-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-storybook-paper-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-storybook-paper-nudge{to{transform:translateX(18px)}}
+@keyframes ix-storybook-paper-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-storybook-paper svg *{animation:none}}

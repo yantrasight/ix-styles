@@ -1,6 +1,46 @@
-.ix-style-departure-board{--ix-ground:#0b0d10;--ix-ink:#ffb000;--ix-accent:#ffffff;--ix-glow:transparent;--ix-font-display:"Share Tech Mono",ui-monospace,Consolas,monospace;--ix-font-text:"Share Tech Mono",ui-monospace,Consolas,monospace;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-departure-board{--ix-ground:#0b0d10;--ix-ink:#ffb000;--ix-accent:#ffffff;--ix-glow:transparent;--ix-font-display:'Share Tech Mono',Consolas,'Lucida Console',monospace;--ix-font-text:'Share Tech Mono',Consolas,'Lucida Console',monospace;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-departure-board h1,.ix-style-departure-board h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-departure-board .ix-accent{color:var(--ix-accent)}
 .ix-style-departure-board .ix-enter{animation:ix-departure-board-enter 700ms var(--ix-ease) both}
 @keyframes ix-departure-board-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.ix-style-departure-board .ix-enter{animation:none}}
+.ix-style-departure-board .ix-enter,.ix-style-departure-board .ix-pop,.ix-style-departure-board .ix-stamp,.ix-style-departure-board .ix-slam,.ix-style-departure-board .ix-slide,.ix-style-departure-board .ix-flip,.ix-style-departure-board .ix-snap,.ix-style-departure-board .ix-breathe,.ix-style-departure-board .ix-swell,.ix-style-departure-board .ix-drift,.ix-style-departure-board .ix-bloom,.ix-style-departure-board .ix-sway,.ix-style-departure-board .ix-push,.ix-style-departure-board .ix-bleed,.ix-style-departure-board .ix-nudge,.ix-style-departure-board .ix-progress,.ix-style-departure-board .ix-travel,.ix-style-departure-board .ix-shimmer,.ix-style-departure-board .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-departure-board .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-departure-board-draw 1280ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-departure-board .ix-late{animation-delay:720ms}
+.ix-style-departure-board .ix-pop,.ix-style-departure-board .ix-stamp{animation:ix-departure-board-pop 480ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-departure-board .ix-slam{animation:ix-departure-board-slam 280ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-departure-board .ix-slide{animation:ix-departure-board-slide 640ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-departure-board .ix-flip{animation:ix-departure-board-flip 400ms steps(4) both}
+.ix-style-departure-board .ix-type{animation:ix-departure-board-type 400ms steps(6) both}
+.ix-style-departure-board .ix-snap{animation:ix-departure-board-pop 240ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-departure-board .ix-travel{animation:ix-departure-board-travel 1920ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-departure-board .ix-pulse,.ix-style-departure-board .ix-flicker{animation:ix-departure-board-flicker 2400ms ease-in-out infinite}
+.ix-style-departure-board .ix-blink{animation:ix-departure-board-blink 1s steps(2) infinite}
+.ix-style-departure-board .ix-breathe,.ix-style-departure-board .ix-swell{animation:ix-departure-board-breathe 4800ms ease-in-out infinite}
+.ix-style-departure-board .ix-drift,.ix-style-departure-board .ix-bloom{animation:ix-departure-board-drift 11200ms ease-in-out infinite alternate}
+.ix-style-departure-board .ix-sway{animation:ix-departure-board-sway 4000ms ease-in-out infinite alternate}
+.ix-style-departure-board .ix-push{animation:ix-departure-board-push 9600ms linear both}
+.ix-style-departure-board .ix-bleed{animation:ix-departure-board-bleed 1920ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-departure-board .ix-shimmer{animation:ix-departure-board-shimmer 3200ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-departure-board .ix-scan{animation:ix-departure-board-scan 4800ms linear infinite}
+.ix-style-departure-board .ix-nudge{animation:ix-departure-board-nudge 1280ms ease-in-out infinite alternate}
+.ix-style-departure-board .ix-progress{transform-origin:left;animation:ix-departure-board-grow 12s linear infinite}
+@keyframes ix-departure-board-draw{to{stroke-dashoffset:0}}
+@keyframes ix-departure-board-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-departure-board-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-departure-board-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-departure-board-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-departure-board-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-departure-board-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-departure-board-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-departure-board-blink{50%{opacity:0}}
+@keyframes ix-departure-board-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-departure-board-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-departure-board-sway{to{transform:translateY(6px)}}
+@keyframes ix-departure-board-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-departure-board-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-departure-board-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-departure-board-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-departure-board-nudge{to{transform:translateX(18px)}}
+@keyframes ix-departure-board-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-departure-board svg *{animation:none}}
