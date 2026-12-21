@@ -45,5 +45,21 @@
   "avoid": "Neon; sans display faces.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "story-book": {
+      "kind": "spread",
+      "label": "Picture-book spread, two 8 x 8 in pages",
+      "width": 2400,
+      "height": 1200,
+      "orientation": "landscape"
+    }
   }
 }

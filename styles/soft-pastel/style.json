@@ -11,7 +11,6 @@
     "Onboarding"
   ],
   "fits": [
-    "occasion",
     "story-book"
   ],
   "category": "teach",
@@ -46,5 +45,21 @@
   "avoid": "Hard black; sharp angles.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "story-book": {
+      "kind": "spread",
+      "label": "Picture-book spread, two 8 x 8 in pages",
+      "width": 2400,
+      "height": 1200,
+      "orientation": "landscape"
+    }
   }
 }

@@ -45,5 +45,12 @@
   "avoid": "Random clip-art motifs; cold blues.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
   }
 }

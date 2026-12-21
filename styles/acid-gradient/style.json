@@ -10,9 +10,7 @@
     "Night event",
     "Product teaser"
   ],
-  "fits": [
-    "present"
-  ],
+  "fits": [],
   "category": "social",
   "version": "1.0.0",
   "status": "verified",
@@ -46,5 +44,12 @@
   "avoid": "Text on the brightest colour; a third colour.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "vertical-video",
+    "label": "Vertical video 9:16",
+    "width": 1080,
+    "height": 1920,
+    "orientation": "portrait"
   }
 }

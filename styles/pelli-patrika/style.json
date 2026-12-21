@@ -47,5 +47,21 @@
   "avoid": "Landscape layout; neon.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Phone card 9:16",
+    "width": 1080,
+    "height": 1920,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "social": {
+      "kind": "vertical-video",
+      "label": "Vertical video 9:16",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "portrait"
+    }
   }
 }

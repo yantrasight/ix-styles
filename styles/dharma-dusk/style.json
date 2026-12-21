@@ -12,7 +12,6 @@
     "Festival story"
   ],
   "fits": [
-    "occasion",
     "teach"
   ],
   "category": "story-book",
@@ -48,5 +47,21 @@
   "avoid": "Heavy gold fills; text over the sun.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "spread",
+    "label": "Picture-book spread, two 8 x 8 in pages",
+    "width": 2400,
+    "height": 1200,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "teach": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
   }
 }

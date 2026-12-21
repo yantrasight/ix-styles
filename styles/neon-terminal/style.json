@@ -46,5 +46,28 @@
   "avoid": "Glitch longer than 3 s; gradients.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "kiosk": {
+      "kind": "signage",
+      "label": "Signage 1080p landscape",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    },
+    "teach": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
   }
 }

@@ -1,0 +1,67 @@
+{
+  "id": "colour-pencil",
+  "name": "Colour Pencil",
+  "aka": [
+    "colored-pencil",
+    "color-pencil",
+    "hatching"
+  ],
+  "uses": [
+    "Biology lesson",
+    "Nature explainer",
+    "Field notes"
+  ],
+  "fits": [
+    "story-book"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "pencil",
+    "hatching",
+    "nature",
+    "science",
+    "light"
+  ],
+  "summary": "Hatching fills shapes, labels appear one by one, flows move along dashed lines.",
+  "palette": {
+    "ground": "#f7f3ea",
+    "ink": "#2d3142",
+    "accent": "#d1495b",
+    "glow": "#00798c"
+  },
+  "fonts": {
+    "display": "Kalam",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "gentle"
+  },
+  "avoid": "Solid flat fills; neon.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "story-book": {
+      "kind": "spread",
+      "label": "Picture-book spread, two 8 x 8 in pages",
+      "width": 2400,
+      "height": 1200,
+      "orientation": "landscape"
+    }
+  }
+}

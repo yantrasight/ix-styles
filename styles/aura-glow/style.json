@@ -1,0 +1,67 @@
+{
+  "id": "aura-glow",
+  "name": "Aura Glow",
+  "aka": [
+    "aura",
+    "gradient-aura",
+    "mesh-glow"
+  ],
+  "uses": [
+    "Personal intro",
+    "Creative portfolio",
+    "Music profile"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "identity",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "aura",
+    "gradient",
+    "soft",
+    "personal",
+    "dark"
+  ],
+  "summary": "Soft blurred colour fields breathe behind a big name; grain keeps it warm.",
+  "palette": {
+    "ground": "#120d1f",
+    "ink": "#f7f2ff",
+    "accent": "#ff8fb1",
+    "glow": "#7c6cff"
+  },
+  "fonts": {
+    "display": "Fraunces",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Hard edges; more than three glow colours.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "business-card",
+    "label": "Business card 3.5 x 2 in",
+    "width": 1050,
+    "height": 600,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "present": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+.ix-style-pongal-kolam{--ix-ground:#fdf3e1;--ix-ink:#3b1f0e;--ix-accent:#d94a1e;--ix-glow:#2e7d32;--ix-font-display:Gotu,Georgia,serif;--ix-font-text:'Mukta','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-pongal-kolam h1,.ix-style-pongal-kolam h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-pongal-kolam .ix-accent{color:var(--ix-accent)}
+.ix-style-pongal-kolam .ix-enter{animation:ix-pongal-kolam-enter 700ms var(--ix-ease) both}
+@keyframes ix-pongal-kolam-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-pongal-kolam .ix-enter{animation:none}}
+.ix-style-pongal-kolam .ix-enter,.ix-style-pongal-kolam .ix-pop,.ix-style-pongal-kolam .ix-stamp,.ix-style-pongal-kolam .ix-slam,.ix-style-pongal-kolam .ix-slide,.ix-style-pongal-kolam .ix-flip,.ix-style-pongal-kolam .ix-snap,.ix-style-pongal-kolam .ix-breathe,.ix-style-pongal-kolam .ix-swell,.ix-style-pongal-kolam .ix-drift,.ix-style-pongal-kolam .ix-bloom,.ix-style-pongal-kolam .ix-sway,.ix-style-pongal-kolam .ix-push,.ix-style-pongal-kolam .ix-bleed,.ix-style-pongal-kolam .ix-nudge,.ix-style-pongal-kolam .ix-progress,.ix-style-pongal-kolam .ix-travel,.ix-style-pongal-kolam .ix-shimmer,.ix-style-pongal-kolam .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-pongal-kolam .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-pongal-kolam-draw 1600ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-pongal-kolam .ix-late{animation-delay:900ms}
+.ix-style-pongal-kolam .ix-pop,.ix-style-pongal-kolam .ix-stamp{animation:ix-pongal-kolam-pop 600ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-pongal-kolam .ix-slam{animation:ix-pongal-kolam-slam 350ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-pongal-kolam .ix-slide{animation:ix-pongal-kolam-slide 800ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-pongal-kolam .ix-flip{animation:ix-pongal-kolam-flip 500ms steps(4) both}
+.ix-style-pongal-kolam .ix-type{animation:ix-pongal-kolam-type 500ms steps(6) both}
+.ix-style-pongal-kolam .ix-snap{animation:ix-pongal-kolam-pop 300ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-pongal-kolam .ix-travel{animation:ix-pongal-kolam-travel 2400ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-pongal-kolam .ix-pulse,.ix-style-pongal-kolam .ix-flicker{animation:ix-pongal-kolam-flicker 3000ms ease-in-out infinite}
+.ix-style-pongal-kolam .ix-blink{animation:ix-pongal-kolam-blink 1s steps(2) infinite}
+.ix-style-pongal-kolam .ix-breathe,.ix-style-pongal-kolam .ix-swell{animation:ix-pongal-kolam-breathe 6000ms ease-in-out infinite}
+.ix-style-pongal-kolam .ix-drift,.ix-style-pongal-kolam .ix-bloom{animation:ix-pongal-kolam-drift 14000ms ease-in-out infinite alternate}
+.ix-style-pongal-kolam .ix-sway{animation:ix-pongal-kolam-sway 5000ms ease-in-out infinite alternate}
+.ix-style-pongal-kolam .ix-push{animation:ix-pongal-kolam-push 12000ms linear both}
+.ix-style-pongal-kolam .ix-bleed{animation:ix-pongal-kolam-bleed 2400ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-pongal-kolam .ix-shimmer{animation:ix-pongal-kolam-shimmer 4000ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-pongal-kolam .ix-scan{animation:ix-pongal-kolam-scan 6000ms linear infinite}
+.ix-style-pongal-kolam .ix-flow{animation:ix-pongal-kolam-flow 1200ms linear infinite}
+.ix-style-pongal-kolam .ix-nudge{animation:ix-pongal-kolam-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-pongal-kolam .ix-progress{transform-origin:left;animation:ix-pongal-kolam-grow 12s linear infinite}
+@keyframes ix-pongal-kolam-draw{to{stroke-dashoffset:0}}
+@keyframes ix-pongal-kolam-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-pongal-kolam-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-pongal-kolam-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-pongal-kolam-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-pongal-kolam-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-pongal-kolam-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-pongal-kolam-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-pongal-kolam-blink{50%{opacity:0}}
+@keyframes ix-pongal-kolam-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-pongal-kolam-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-pongal-kolam-sway{to{transform:translateY(6px)}}
+@keyframes ix-pongal-kolam-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-pongal-kolam-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-pongal-kolam-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-pongal-kolam-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-pongal-kolam-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-pongal-kolam-nudge{to{transform:translateX(18px)}}
+@keyframes ix-pongal-kolam-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-pongal-kolam svg *{animation:none}}

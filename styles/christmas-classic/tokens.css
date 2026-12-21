@@ -1,0 +1,48 @@
+.ix-style-christmas-classic{--ix-ground:#133a2b;--ix-ink:#f8f1e4;--ix-accent:#c8102e;--ix-glow:#e3b04b;--ix-font-display:'Playfair Display',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:Lora,Georgia,serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-christmas-classic h1,.ix-style-christmas-classic h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-christmas-classic .ix-accent{color:var(--ix-accent)}
+.ix-style-christmas-classic .ix-enter{animation:ix-christmas-classic-enter 700ms var(--ix-ease) both}
+@keyframes ix-christmas-classic-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-christmas-classic .ix-enter{animation:none}}
+.ix-style-christmas-classic .ix-enter,.ix-style-christmas-classic .ix-pop,.ix-style-christmas-classic .ix-stamp,.ix-style-christmas-classic .ix-slam,.ix-style-christmas-classic .ix-slide,.ix-style-christmas-classic .ix-flip,.ix-style-christmas-classic .ix-snap,.ix-style-christmas-classic .ix-breathe,.ix-style-christmas-classic .ix-swell,.ix-style-christmas-classic .ix-drift,.ix-style-christmas-classic .ix-bloom,.ix-style-christmas-classic .ix-sway,.ix-style-christmas-classic .ix-push,.ix-style-christmas-classic .ix-bleed,.ix-style-christmas-classic .ix-nudge,.ix-style-christmas-classic .ix-progress,.ix-style-christmas-classic .ix-travel,.ix-style-christmas-classic .ix-shimmer,.ix-style-christmas-classic .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-christmas-classic .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-christmas-classic-draw 2400ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-christmas-classic .ix-late{animation-delay:1350ms}
+.ix-style-christmas-classic .ix-pop,.ix-style-christmas-classic .ix-stamp{animation:ix-christmas-classic-pop 900ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-christmas-classic .ix-slam{animation:ix-christmas-classic-slam 525ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-christmas-classic .ix-slide{animation:ix-christmas-classic-slide 1200ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-christmas-classic .ix-flip{animation:ix-christmas-classic-flip 750ms steps(4) both}
+.ix-style-christmas-classic .ix-type{animation:ix-christmas-classic-type 750ms steps(6) both}
+.ix-style-christmas-classic .ix-snap{animation:ix-christmas-classic-pop 450ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-christmas-classic .ix-travel{animation:ix-christmas-classic-travel 3600ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-christmas-classic .ix-pulse,.ix-style-christmas-classic .ix-flicker{animation:ix-christmas-classic-flicker 4500ms ease-in-out infinite}
+.ix-style-christmas-classic .ix-blink{animation:ix-christmas-classic-blink 1s steps(2) infinite}
+.ix-style-christmas-classic .ix-breathe,.ix-style-christmas-classic .ix-swell{animation:ix-christmas-classic-breathe 9000ms ease-in-out infinite}
+.ix-style-christmas-classic .ix-drift,.ix-style-christmas-classic .ix-bloom{animation:ix-christmas-classic-drift 21000ms ease-in-out infinite alternate}
+.ix-style-christmas-classic .ix-sway{animation:ix-christmas-classic-sway 7500ms ease-in-out infinite alternate}
+.ix-style-christmas-classic .ix-push{animation:ix-christmas-classic-push 18000ms linear both}
+.ix-style-christmas-classic .ix-bleed{animation:ix-christmas-classic-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-christmas-classic .ix-shimmer{animation:ix-christmas-classic-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-christmas-classic .ix-scan{animation:ix-christmas-classic-scan 9000ms linear infinite}
+.ix-style-christmas-classic .ix-flow{animation:ix-christmas-classic-flow 1800ms linear infinite}
+.ix-style-christmas-classic .ix-nudge{animation:ix-christmas-classic-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-christmas-classic .ix-progress{transform-origin:left;animation:ix-christmas-classic-grow 12s linear infinite}
+@keyframes ix-christmas-classic-draw{to{stroke-dashoffset:0}}
+@keyframes ix-christmas-classic-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-christmas-classic-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-christmas-classic-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-christmas-classic-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-christmas-classic-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-christmas-classic-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-christmas-classic-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-christmas-classic-blink{50%{opacity:0}}
+@keyframes ix-christmas-classic-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-christmas-classic-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-christmas-classic-sway{to{transform:translateY(6px)}}
+@keyframes ix-christmas-classic-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-christmas-classic-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-christmas-classic-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-christmas-classic-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-christmas-classic-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-christmas-classic-nudge{to{transform:translateX(18px)}}
+@keyframes ix-christmas-classic-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-christmas-classic svg *{animation:none}}

@@ -1,0 +1,67 @@
+{
+  "id": "sketch-note",
+  "name": "Sketch Note",
+  "aka": [
+    "sketchnotes",
+    "visual-notes",
+    "doodle-notes"
+  ],
+  "uses": [
+    "Meeting recap",
+    "Workshop notes",
+    "Book summary"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "sketchnote",
+    "notes",
+    "hand-drawn",
+    "meeting",
+    "light"
+  ],
+  "summary": "Boxes draw by hand, arrows link ideas, a banner pops in, doodles wobble.",
+  "palette": {
+    "ground": "#fbfaf6",
+    "ink": "#1f2430",
+    "accent": "#ff7a00",
+    "glow": "#3b82f6"
+  },
+  "fonts": {
+    "display": "Caveat",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "human"
+  },
+  "avoid": "Stock icons; more than two marker colours.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "present": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

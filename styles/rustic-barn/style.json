@@ -1,0 +1,56 @@
+{
+  "id": "rustic-barn",
+  "name": "Rustic Barn",
+  "aka": [
+    "rustic",
+    "kraft",
+    "country"
+  ],
+  "uses": [
+    "Barn wedding",
+    "Country party",
+    "Engagement party"
+  ],
+  "fits": [],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "western",
+    "rustic",
+    "barn",
+    "kraft",
+    "wedding"
+  ],
+  "summary": "String lights twinkle, the wooden sign swings in, leaves settle.",
+  "palette": {
+    "ground": "#efe4d2",
+    "ink": "#3a2a1e",
+    "accent": "#8b5a2b",
+    "glow": "#6b7f4e"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "text": "Karla",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "warm"
+  },
+  "avoid": "Neon; glossy gradients.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  }
+}

@@ -1,0 +1,48 @@
+.ix-style-sage-wedding{--ix-ground:#f7f6f1;--ix-ink:#2f3a33;--ix-accent:#7d957c;--ix-glow:#c9b79c;--ix-font-display:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.25,.1,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-sage-wedding h1,.ix-style-sage-wedding h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-sage-wedding .ix-accent{color:var(--ix-accent)}
+.ix-style-sage-wedding .ix-enter{animation:ix-sage-wedding-enter 700ms var(--ix-ease) both}
+@keyframes ix-sage-wedding-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-sage-wedding .ix-enter{animation:none}}
+.ix-style-sage-wedding .ix-enter,.ix-style-sage-wedding .ix-pop,.ix-style-sage-wedding .ix-stamp,.ix-style-sage-wedding .ix-slam,.ix-style-sage-wedding .ix-slide,.ix-style-sage-wedding .ix-flip,.ix-style-sage-wedding .ix-snap,.ix-style-sage-wedding .ix-breathe,.ix-style-sage-wedding .ix-swell,.ix-style-sage-wedding .ix-drift,.ix-style-sage-wedding .ix-bloom,.ix-style-sage-wedding .ix-sway,.ix-style-sage-wedding .ix-push,.ix-style-sage-wedding .ix-bleed,.ix-style-sage-wedding .ix-nudge,.ix-style-sage-wedding .ix-progress,.ix-style-sage-wedding .ix-travel,.ix-style-sage-wedding .ix-shimmer,.ix-style-sage-wedding .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-sage-wedding .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-sage-wedding-draw 2880ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-sage-wedding .ix-late{animation-delay:1620ms}
+.ix-style-sage-wedding .ix-pop,.ix-style-sage-wedding .ix-stamp{animation:ix-sage-wedding-pop 1080ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-sage-wedding .ix-slam{animation:ix-sage-wedding-slam 630ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-sage-wedding .ix-slide{animation:ix-sage-wedding-slide 1440ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-sage-wedding .ix-flip{animation:ix-sage-wedding-flip 900ms steps(4) both}
+.ix-style-sage-wedding .ix-type{animation:ix-sage-wedding-type 900ms steps(6) both}
+.ix-style-sage-wedding .ix-snap{animation:ix-sage-wedding-pop 540ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-sage-wedding .ix-travel{animation:ix-sage-wedding-travel 4320ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-sage-wedding .ix-pulse,.ix-style-sage-wedding .ix-flicker{animation:ix-sage-wedding-flicker 5400ms ease-in-out infinite}
+.ix-style-sage-wedding .ix-blink{animation:ix-sage-wedding-blink 1s steps(2) infinite}
+.ix-style-sage-wedding .ix-breathe,.ix-style-sage-wedding .ix-swell{animation:ix-sage-wedding-breathe 10800ms ease-in-out infinite}
+.ix-style-sage-wedding .ix-drift,.ix-style-sage-wedding .ix-bloom{animation:ix-sage-wedding-drift 25200ms ease-in-out infinite alternate}
+.ix-style-sage-wedding .ix-sway{animation:ix-sage-wedding-sway 9000ms ease-in-out infinite alternate}
+.ix-style-sage-wedding .ix-push{animation:ix-sage-wedding-push 21600ms linear both}
+.ix-style-sage-wedding .ix-bleed{animation:ix-sage-wedding-bleed 4320ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-sage-wedding .ix-shimmer{animation:ix-sage-wedding-shimmer 7200ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-sage-wedding .ix-scan{animation:ix-sage-wedding-scan 10800ms linear infinite}
+.ix-style-sage-wedding .ix-flow{animation:ix-sage-wedding-flow 2160ms linear infinite}
+.ix-style-sage-wedding .ix-nudge{animation:ix-sage-wedding-nudge 2880ms ease-in-out infinite alternate}
+.ix-style-sage-wedding .ix-progress{transform-origin:left;animation:ix-sage-wedding-grow 12s linear infinite}
+@keyframes ix-sage-wedding-draw{to{stroke-dashoffset:0}}
+@keyframes ix-sage-wedding-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-sage-wedding-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-sage-wedding-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-sage-wedding-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-sage-wedding-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-sage-wedding-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-sage-wedding-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-sage-wedding-blink{50%{opacity:0}}
+@keyframes ix-sage-wedding-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-sage-wedding-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-sage-wedding-sway{to{transform:translateY(6px)}}
+@keyframes ix-sage-wedding-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-sage-wedding-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-sage-wedding-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-sage-wedding-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-sage-wedding-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-sage-wedding-nudge{to{transform:translateX(18px)}}
+@keyframes ix-sage-wedding-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-sage-wedding svg *{animation:none}}

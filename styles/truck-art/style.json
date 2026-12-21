@@ -10,9 +10,7 @@
     "Festival reel",
     "Fun announcement"
   ],
-  "fits": [
-    "kiosk"
-  ],
+  "fits": [],
   "category": "social",
   "version": "1.0.0",
   "status": "verified",
@@ -46,5 +44,12 @@
   "avoid": "Empty space without frames; thin type.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "vertical-video",
+    "label": "Vertical video 9:16",
+    "width": 1080,
+    "height": 1920,
+    "orientation": "portrait"
   }
 }

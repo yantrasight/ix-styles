@@ -1,4 +1,4 @@
-.ix-style-truck-art{--ix-ground:#0e5c4a;--ix-ink:#fff7e0;--ix-accent:#ffcc00;--ix-glow:#ff3b7f;--ix-font-display:'Baloo 2','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Hind','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,1.3,.5,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-truck-art{--ix-ground:#0e5c4a;--ix-ink:#fff7e0;--ix-accent:#ffcc00;--ix-glow:#ff3b7f;--ix-font-display:'Baloo 2','Arial Rounded MT Bold',sans-serif;--ix-font-text:'Hind','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,1.3,.5,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-truck-art h1,.ix-style-truck-art h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-truck-art .ix-accent{color:var(--ix-accent)}
 .ix-style-truck-art .ix-enter{animation:ix-truck-art-enter 700ms var(--ix-ease) both}

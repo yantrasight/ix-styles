@@ -1,0 +1,48 @@
+.ix-style-mechanism-coded{--ix-ground:#101418;--ix-ink:#eef1f4;--ix-accent:#ffb000;--ix-glow:#22c3a6;--ix-font-display:'IBM Plex Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'IBM Plex Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.45,0,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-mechanism-coded h1,.ix-style-mechanism-coded h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-mechanism-coded .ix-accent{color:var(--ix-accent)}
+.ix-style-mechanism-coded .ix-enter{animation:ix-mechanism-coded-enter 700ms var(--ix-ease) both}
+@keyframes ix-mechanism-coded-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-mechanism-coded .ix-enter{animation:none}}
+.ix-style-mechanism-coded .ix-enter,.ix-style-mechanism-coded .ix-pop,.ix-style-mechanism-coded .ix-stamp,.ix-style-mechanism-coded .ix-slam,.ix-style-mechanism-coded .ix-slide,.ix-style-mechanism-coded .ix-flip,.ix-style-mechanism-coded .ix-snap,.ix-style-mechanism-coded .ix-breathe,.ix-style-mechanism-coded .ix-swell,.ix-style-mechanism-coded .ix-drift,.ix-style-mechanism-coded .ix-bloom,.ix-style-mechanism-coded .ix-sway,.ix-style-mechanism-coded .ix-push,.ix-style-mechanism-coded .ix-bleed,.ix-style-mechanism-coded .ix-nudge,.ix-style-mechanism-coded .ix-progress,.ix-style-mechanism-coded .ix-travel,.ix-style-mechanism-coded .ix-shimmer,.ix-style-mechanism-coded .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-mechanism-coded .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-mechanism-coded-draw 1440ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-mechanism-coded .ix-late{animation-delay:810ms}
+.ix-style-mechanism-coded .ix-pop,.ix-style-mechanism-coded .ix-stamp{animation:ix-mechanism-coded-pop 540ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-mechanism-coded .ix-slam{animation:ix-mechanism-coded-slam 315ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-mechanism-coded .ix-slide{animation:ix-mechanism-coded-slide 720ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-mechanism-coded .ix-flip{animation:ix-mechanism-coded-flip 450ms steps(4) both}
+.ix-style-mechanism-coded .ix-type{animation:ix-mechanism-coded-type 450ms steps(6) both}
+.ix-style-mechanism-coded .ix-snap{animation:ix-mechanism-coded-pop 270ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-mechanism-coded .ix-travel{animation:ix-mechanism-coded-travel 2160ms cubic-bezier(.45,0,.25,1) infinite}
+.ix-style-mechanism-coded .ix-pulse,.ix-style-mechanism-coded .ix-flicker{animation:ix-mechanism-coded-flicker 2700ms ease-in-out infinite}
+.ix-style-mechanism-coded .ix-blink{animation:ix-mechanism-coded-blink 1s steps(2) infinite}
+.ix-style-mechanism-coded .ix-breathe,.ix-style-mechanism-coded .ix-swell{animation:ix-mechanism-coded-breathe 5400ms ease-in-out infinite}
+.ix-style-mechanism-coded .ix-drift,.ix-style-mechanism-coded .ix-bloom{animation:ix-mechanism-coded-drift 12600ms ease-in-out infinite alternate}
+.ix-style-mechanism-coded .ix-sway{animation:ix-mechanism-coded-sway 4500ms ease-in-out infinite alternate}
+.ix-style-mechanism-coded .ix-push{animation:ix-mechanism-coded-push 10800ms linear both}
+.ix-style-mechanism-coded .ix-bleed{animation:ix-mechanism-coded-bleed 2160ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-mechanism-coded .ix-shimmer{animation:ix-mechanism-coded-shimmer 3600ms cubic-bezier(.45,0,.25,1) infinite}
+.ix-style-mechanism-coded .ix-scan{animation:ix-mechanism-coded-scan 5400ms linear infinite}
+.ix-style-mechanism-coded .ix-flow{animation:ix-mechanism-coded-flow 1080ms linear infinite}
+.ix-style-mechanism-coded .ix-nudge{animation:ix-mechanism-coded-nudge 1440ms ease-in-out infinite alternate}
+.ix-style-mechanism-coded .ix-progress{transform-origin:left;animation:ix-mechanism-coded-grow 12s linear infinite}
+@keyframes ix-mechanism-coded-draw{to{stroke-dashoffset:0}}
+@keyframes ix-mechanism-coded-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-mechanism-coded-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-mechanism-coded-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-mechanism-coded-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-mechanism-coded-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-mechanism-coded-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-mechanism-coded-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-mechanism-coded-blink{50%{opacity:0}}
+@keyframes ix-mechanism-coded-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-mechanism-coded-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-mechanism-coded-sway{to{transform:translateY(6px)}}
+@keyframes ix-mechanism-coded-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-mechanism-coded-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-mechanism-coded-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-mechanism-coded-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-mechanism-coded-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-mechanism-coded-nudge{to{transform:translateX(18px)}}
+@keyframes ix-mechanism-coded-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-mechanism-coded svg *{animation:none}}

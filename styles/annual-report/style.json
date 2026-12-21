@@ -1,0 +1,66 @@
+{
+  "id": "annual-report",
+  "name": "Annual Report",
+  "aka": [
+    "year-review",
+    "impact-report"
+  ],
+  "uses": [
+    "Annual report",
+    "Impact report",
+    "Board pack"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "document",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "report",
+    "data",
+    "serif",
+    "board",
+    "impact"
+  ],
+  "summary": "Numbers count up, grey context draws, the green finding grows last.",
+  "palette": {
+    "ground": "#fbfaf7",
+    "ink": "#16202c",
+    "accent": "#0a7c66",
+    "glow": "#b8c2c0"
+  },
+  "fonts": {
+    "display": "Source Serif 4",
+    "text": "IBM Plex Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "measured"
+  },
+  "avoid": "More than one highlight; three charts on a page.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "page",
+    "label": "A4 page",
+    "width": 2480,
+    "height": 3508,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "present": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

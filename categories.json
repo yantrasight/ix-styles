@@ -1,40 +1,91 @@
 {
   "version": 1,
-  "note": "Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Social, Present).",
+  "note": "Category ids match the skill rework (Greetings, Occasion, Story book, Document, Identity, Kiosk, Teach, Social, Present).",
   "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings",
+      "about": "Cards to send: birthdays, festivals, thank-you, get-well, congratulations.",
+      "frame": {
+        "kind": "greeting-card",
+        "label": "Greeting card 5 x 7 in",
+        "width": 1500,
+        "height": 2100,
+        "orientation": "portrait"
+      },
+      "frames": [
+        "greeting-card",
+        "card"
+      ],
+      "uses": "birthday card, Diwali, Eid, Christmas, Pongal, thank-you, get-well, congratulations",
+      "defaultStyle": "birthday-confetti",
+      "shortlist": [
+        "birthday-confetti",
+        "diwali-diya",
+        "eid-lantern",
+        "christmas-classic",
+        "pongal-kolam",
+        "thank-you-botanical",
+        "get-well-sunshine",
+        "congrats-burst",
+        "thanksgiving-harvest",
+        "new-year-sparkle",
+        "valentine-blush"
+      ]
+    },
     {
       "id": "occasion",
       "name": "Occasion",
-      "about": "Weddings, invitations, certificates, cards, celebrations.",
-      "uses": "wedding invitation, birthday, certificate, greeting card",
+      "about": "Weddings, invitations, parties, certificates, celebrations.",
+      "frame": {
+        "kind": "card",
+        "label": "Card 4:5",
+        "width": 1080,
+        "height": 1350,
+        "orientation": "portrait"
+      },
+      "frames": [
+        "card"
+      ],
+      "uses": "wedding invitation, party invite, certificate, save the date",
       "defaultStyle": "heritage-ornate",
       "shortlist": [
         "heritage-ornate",
         "marigold-festive",
-        "soft-pastel",
-        "luxe-minimal",
-        "storybook-paper",
         "madhubani",
-        "kalamkari",
         "pichwai",
-        "mughal-miniature",
         "kerala-mural",
-        "block-print",
-        "chettinad-tile",
         "kantha-stitch",
         "jaali-lasercut",
         "ivory-gold",
         "pelli-patrika",
-        "dharma-dusk",
         "art-deco",
         "azulejo",
-        "groovy-70s"
+        "groovy-70s",
+        "estate-brochure",
+        "sage-wedding",
+        "rustic-barn",
+        "garden-floral",
+        "halloween-night",
+        "thanksgiving-harvest",
+        "new-year-sparkle",
+        "valentine-blush"
       ]
     },
     {
       "id": "story-book",
       "name": "Story book",
       "about": "Picture-book narratives: cream paper, hand-drawn line, flat colour.",
+      "frame": {
+        "kind": "spread",
+        "label": "Picture-book spread, two 8 x 8 in pages",
+        "width": 2400,
+        "height": 1200,
+        "orientation": "landscape"
+      },
+      "frames": [
+        "spread"
+      ],
       "uses": "children's story, picture book, fable, illustrated tale",
       "defaultStyle": "storybook-paper",
       "shortlist": [
@@ -51,35 +102,59 @@
         "dharma-dusk",
         "ukiyo-wave",
         "silent-film",
-        "naive-doodle"
+        "naive-doodle",
+        "magazine-spread",
+        "museum-label",
+        "oil-impasto",
+        "crayon-box",
+        "colour-pencil"
       ]
     },
     {
       "id": "document",
       "name": "Document",
       "about": "Reports, recaps, briefings, brochures that are read.",
+      "frame": {
+        "kind": "page",
+        "label": "A4 page",
+        "width": 2480,
+        "height": 3508,
+        "orientation": "portrait"
+      },
+      "frames": [
+        "page"
+      ],
       "uses": "meeting recap, report, briefing, brochure",
       "defaultStyle": "editorial-quiet",
       "shortlist": [
         "editorial-quiet",
         "swiss-grid",
-        "luxe-minimal",
-        "paper-craft",
-        "mughal-miniature",
-        "block-print",
-        "ma-minimal",
         "nordic-calm",
-        "transit-map",
-        "vital-signs"
+        "annual-report",
+        "magazine-spread",
+        "whitepaper",
+        "estate-brochure"
       ]
     },
     {
       "id": "identity",
       "name": "Identity",
       "about": "Talking resumes, portfolios, personal and brand showcases.",
+      "frame": {
+        "kind": "page",
+        "label": "A4 resume page",
+        "width": 2480,
+        "height": 3508,
+        "orientation": "portrait"
+      },
+      "frames": [
+        "page",
+        "business-card"
+      ],
       "uses": "talking resume, portfolio, personal brand, about me",
-      "defaultStyle": "luxe-minimal",
+      "defaultStyle": "talking-resume",
       "shortlist": [
+        "talking-resume",
         "luxe-minimal",
         "riso-duotone",
         "editorial-quiet",
@@ -96,14 +171,28 @@
         "ma-minimal",
         "brutalist-raw",
         "azulejo",
-        "zine-collage",
-        "naive-doodle"
+        "naive-doodle",
+        "magazine-spread",
+        "estate-brochure",
+        "lobby-welcome",
+        "guided-light",
+        "aura-glow"
       ]
     },
     {
       "id": "kiosk",
       "name": "Kiosk",
       "about": "Unattended looping displays: high contrast, dark, huge type.",
+      "frame": {
+        "kind": "signage",
+        "label": "Signage 1080p landscape",
+        "width": 1920,
+        "height": 1080,
+        "orientation": "landscape"
+      },
+      "frames": [
+        "signage"
+      ],
       "uses": "lobby screen, stand display, signage, event loop",
       "defaultStyle": "kiosk-bold",
       "shortlist": [
@@ -112,14 +201,31 @@
         "glass-aurora",
         "kinetic-type",
         "neon-terminal",
-        "truck-art",
-        "transit-map"
+        "transit-map",
+        "lobby-welcome",
+        "retail-promo",
+        "museum-label",
+        "wayfinding",
+        "city-symphony",
+        "pictogram-motion",
+        "hologram-hud",
+        "swiss-motion"
       ]
     },
     {
       "id": "teach",
       "name": "Teach",
       "about": "Explainers and lessons: friendly, step by step.",
+      "frame": {
+        "kind": "slide",
+        "label": "Slide 16:9",
+        "width": 1920,
+        "height": 1080,
+        "orientation": "landscape"
+      },
+      "frames": [
+        "slide"
+      ],
       "uses": "lesson, explainer, how it works, training",
       "defaultStyle": "whiteboard-marker",
       "shortlist": [
@@ -132,41 +238,63 @@
         "dharma-dusk",
         "bauhaus",
         "nordic-calm",
-        "memphis-pop",
         "midcentury-modern",
         "transit-map",
         "chalkboard",
         "clay-3d",
         "cutaway-lab",
-        "vital-signs"
+        "vital-signs",
+        "whitepaper",
+        "crayon-box",
+        "colour-pencil",
+        "sketch-note",
+        "pictogram-motion",
+        "mechanism-coded"
       ]
     },
     {
       "id": "social",
       "name": "Social",
       "about": "Vertical short video: YouTube Shorts, Reels, TikTok. Big captions, fast hooks, thumb-safe.",
+      "frame": {
+        "kind": "vertical-video",
+        "label": "Vertical video 9:16",
+        "width": 1080,
+        "height": 1920,
+        "orientation": "portrait"
+      },
+      "frames": [
+        "vertical-video"
+      ],
       "uses": "YouTube Shorts, Instagram Reels, TikTok, vertical promo, tip clip",
       "defaultStyle": "shorts-punch",
       "shortlist": [
         "shorts-punch",
         "reel-sunset",
         "caption-clean",
-        "kinetic-type",
         "bollywood-poster",
         "truck-art",
         "pelli-patrika",
         "memphis-pop",
         "acid-gradient",
         "zine-collage",
-        "groovy-70s",
-        "clay-3d",
-        "naive-doodle"
+        "groovy-70s"
       ]
     },
     {
       "id": "present",
       "name": "Present",
       "about": "Live talks, pitches and launches with a presenter.",
+      "frame": {
+        "kind": "slide",
+        "label": "Slide 16:9",
+        "width": 1920,
+        "height": 1080,
+        "orientation": "landscape"
+      },
+      "frames": [
+        "slide"
+      ],
       "uses": "investor pitch, product launch, keynote, strategy talk",
       "defaultStyle": "blueprint-night",
       "shortlist": [
@@ -182,8 +310,17 @@
         "midcentury-modern",
         "brutalist-raw",
         "silent-film",
-        "acid-gradient",
-        "cutaway-lab"
+        "cutaway-lab",
+        "annual-report",
+        "oil-impasto",
+        "city-symphony",
+        "sketch-note",
+        "guided-light",
+        "pictogram-motion",
+        "mechanism-coded",
+        "hologram-hud",
+        "aura-glow",
+        "swiss-motion"
       ]
     }
   ]

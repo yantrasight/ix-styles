@@ -1,0 +1,48 @@
+.ix-style-thanksgiving-harvest{--ix-ground:#f6ead7;--ix-ink:#3d2314;--ix-accent:#c4561d;--ix-glow:#d99a2b;--ix-font-display:Fraunces,Georgia,'Times New Roman',serif;--ix-font-text:'Karla','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-thanksgiving-harvest h1,.ix-style-thanksgiving-harvest h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-thanksgiving-harvest .ix-accent{color:var(--ix-accent)}
+.ix-style-thanksgiving-harvest .ix-enter{animation:ix-thanksgiving-harvest-enter 700ms var(--ix-ease) both}
+@keyframes ix-thanksgiving-harvest-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-thanksgiving-harvest .ix-enter{animation:none}}
+.ix-style-thanksgiving-harvest .ix-enter,.ix-style-thanksgiving-harvest .ix-pop,.ix-style-thanksgiving-harvest .ix-stamp,.ix-style-thanksgiving-harvest .ix-slam,.ix-style-thanksgiving-harvest .ix-slide,.ix-style-thanksgiving-harvest .ix-flip,.ix-style-thanksgiving-harvest .ix-snap,.ix-style-thanksgiving-harvest .ix-breathe,.ix-style-thanksgiving-harvest .ix-swell,.ix-style-thanksgiving-harvest .ix-drift,.ix-style-thanksgiving-harvest .ix-bloom,.ix-style-thanksgiving-harvest .ix-sway,.ix-style-thanksgiving-harvest .ix-push,.ix-style-thanksgiving-harvest .ix-bleed,.ix-style-thanksgiving-harvest .ix-nudge,.ix-style-thanksgiving-harvest .ix-progress,.ix-style-thanksgiving-harvest .ix-travel,.ix-style-thanksgiving-harvest .ix-shimmer,.ix-style-thanksgiving-harvest .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-thanksgiving-harvest .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-thanksgiving-harvest-draw 1600ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-thanksgiving-harvest .ix-late{animation-delay:900ms}
+.ix-style-thanksgiving-harvest .ix-pop,.ix-style-thanksgiving-harvest .ix-stamp{animation:ix-thanksgiving-harvest-pop 600ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-thanksgiving-harvest .ix-slam{animation:ix-thanksgiving-harvest-slam 350ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-thanksgiving-harvest .ix-slide{animation:ix-thanksgiving-harvest-slide 800ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-thanksgiving-harvest .ix-flip{animation:ix-thanksgiving-harvest-flip 500ms steps(4) both}
+.ix-style-thanksgiving-harvest .ix-type{animation:ix-thanksgiving-harvest-type 500ms steps(6) both}
+.ix-style-thanksgiving-harvest .ix-snap{animation:ix-thanksgiving-harvest-pop 300ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-thanksgiving-harvest .ix-travel{animation:ix-thanksgiving-harvest-travel 2400ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-thanksgiving-harvest .ix-pulse,.ix-style-thanksgiving-harvest .ix-flicker{animation:ix-thanksgiving-harvest-flicker 3000ms ease-in-out infinite}
+.ix-style-thanksgiving-harvest .ix-blink{animation:ix-thanksgiving-harvest-blink 1s steps(2) infinite}
+.ix-style-thanksgiving-harvest .ix-breathe,.ix-style-thanksgiving-harvest .ix-swell{animation:ix-thanksgiving-harvest-breathe 6000ms ease-in-out infinite}
+.ix-style-thanksgiving-harvest .ix-drift,.ix-style-thanksgiving-harvest .ix-bloom{animation:ix-thanksgiving-harvest-drift 14000ms ease-in-out infinite alternate}
+.ix-style-thanksgiving-harvest .ix-sway{animation:ix-thanksgiving-harvest-sway 5000ms ease-in-out infinite alternate}
+.ix-style-thanksgiving-harvest .ix-push{animation:ix-thanksgiving-harvest-push 12000ms linear both}
+.ix-style-thanksgiving-harvest .ix-bleed{animation:ix-thanksgiving-harvest-bleed 2400ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-thanksgiving-harvest .ix-shimmer{animation:ix-thanksgiving-harvest-shimmer 4000ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-thanksgiving-harvest .ix-scan{animation:ix-thanksgiving-harvest-scan 6000ms linear infinite}
+.ix-style-thanksgiving-harvest .ix-flow{animation:ix-thanksgiving-harvest-flow 1200ms linear infinite}
+.ix-style-thanksgiving-harvest .ix-nudge{animation:ix-thanksgiving-harvest-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-thanksgiving-harvest .ix-progress{transform-origin:left;animation:ix-thanksgiving-harvest-grow 12s linear infinite}
+@keyframes ix-thanksgiving-harvest-draw{to{stroke-dashoffset:0}}
+@keyframes ix-thanksgiving-harvest-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-thanksgiving-harvest-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-thanksgiving-harvest-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-thanksgiving-harvest-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-thanksgiving-harvest-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-thanksgiving-harvest-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-thanksgiving-harvest-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-thanksgiving-harvest-blink{50%{opacity:0}}
+@keyframes ix-thanksgiving-harvest-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-thanksgiving-harvest-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-thanksgiving-harvest-sway{to{transform:translateY(6px)}}
+@keyframes ix-thanksgiving-harvest-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-thanksgiving-harvest-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-thanksgiving-harvest-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-thanksgiving-harvest-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-thanksgiving-harvest-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-thanksgiving-harvest-nudge{to{transform:translateX(18px)}}
+@keyframes ix-thanksgiving-harvest-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-thanksgiving-harvest svg *{animation:none}}

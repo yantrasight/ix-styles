@@ -46,5 +46,21 @@
   "avoid": "Soft shadows; rounded corners.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "business-card",
+    "label": "Business card 3.5 x 2 in",
+    "width": 1050,
+    "height": 600,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "present": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
   }
 }

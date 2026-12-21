@@ -47,5 +47,21 @@
   "avoid": "Too many colours; modern icons.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "spread",
+    "label": "Picture-book spread, two 8 x 8 in pages",
+    "width": 2400,
+    "height": 1200,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "identity": {
+      "kind": "business-card",
+      "label": "Business card 3.5 x 2 in",
+      "width": 1050,
+      "height": 600,
+      "orientation": "landscape"
+    }
   }
 }

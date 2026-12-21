@@ -1,0 +1,55 @@
+{
+  "id": "halloween-night",
+  "name": "Halloween Night",
+  "aka": [
+    "halloween",
+    "spooky"
+  ],
+  "uses": [
+    "Halloween party",
+    "Costume party",
+    "Trick or treat"
+  ],
+  "fits": [],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "western",
+    "halloween",
+    "party",
+    "night",
+    "spooky"
+  ],
+  "summary": "The moon rises, bats flutter across, the pumpkin glows.",
+  "palette": {
+    "ground": "#160f1f",
+    "ink": "#f6eedd",
+    "accent": "#ff7a1a",
+    "glow": "#8a5cf6"
+  },
+  "fonts": {
+    "display": "Cinzel",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "measured"
+  },
+  "avoid": "Gore; unreadable horror fonts.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "sage-wedding",
+  "name": "Sage Wedding",
+  "aka": [
+    "white-wedding",
+    "eucalyptus",
+    "greenery"
+  ],
+  "uses": [
+    "Wedding invitation",
+    "Save the date",
+    "Rehearsal dinner"
+  ],
+  "fits": [],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "western",
+    "wedding",
+    "botanical",
+    "minimal",
+    "white"
+  ],
+  "summary": "Eucalyptus sprigs grow in, names fade up slowly, long holds.",
+  "palette": {
+    "ground": "#f7f6f1",
+    "ink": "#2f3a33",
+    "accent": "#7d957c",
+    "glow": "#c9b79c"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Heavy borders; hard-to-read scripts.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  }
+}

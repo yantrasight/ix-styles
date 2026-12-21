@@ -1,0 +1,56 @@
+{
+  "id": "garden-floral",
+  "name": "Garden Floral",
+  "aka": [
+    "floral",
+    "spring",
+    "watercolour-flowers"
+  ],
+  "uses": [
+    "Garden wedding",
+    "Bridal shower",
+    "Spring party"
+  ],
+  "fits": [],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "western",
+    "floral",
+    "garden",
+    "spring",
+    "wedding"
+  ],
+  "summary": "Blooms open one by one, petals drift, the names fade up.",
+  "palette": {
+    "ground": "#fdf7f4",
+    "ink": "#3c2a34",
+    "accent": "#d9708e",
+    "glow": "#6f9a6b"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "gentle"
+  },
+  "avoid": "Flowers under text.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  }
+}

@@ -1,18 +1,26 @@
 // One-off: writes the first ten styles (ported from the ImpressDeck skill's craft/styles.md, our own text).
-import C1 from './content.mjs'; import C2 from './content2.mjs'; import C3 from './content3.mjs'; import C4 from './content4.mjs'; const C = { ...C1, ...C2, ...C3, ...C4 }; import { ART as ART1, fam, motionCss } from './art.mjs'; import { ART2 } from './art2.mjs'; import B5 from './batch5.mjs'; const ART = { ...ART1, ...ART2 }; import fs from 'node:fs'; import path from 'node:path';
-const SHORT = {"occasion":["heritage-ornate","marigold-festive","soft-pastel","luxe-minimal","storybook-paper"],"story-book":["storybook-paper","watercolor-dusk","paper-craft","soft-pastel","heritage-ornate"],"document":["editorial-quiet","swiss-grid","luxe-minimal","paper-craft"],"identity":["luxe-minimal","riso-duotone","editorial-quiet","cinematic-noir","glass-aurora"],"kiosk":["kiosk-bold","departure-board","glass-aurora","kinetic-type","neon-terminal"],"teach":["whiteboard-marker","soft-pastel","paper-craft","blueprint-night","neon-terminal"],"social":["shorts-punch","reel-sunset","caption-clean","kinetic-type"],"present":["blueprint-night","data-ledger","cinematic-noir","kinetic-type","glass-aurora","neon-terminal","editorial-quiet"]};
+import C1 from './content.mjs'; import C2 from './content2.mjs'; import C3 from './content3.mjs'; import C4 from './content4.mjs'; import C5 from './content5.mjs'; import C6 from './content6.mjs'; import C7 from './content7.mjs'; const C = { ...C1, ...C2, ...C3, ...C4, ...C5, ...C6, ...C7 }; import { ART6 } from './art6.mjs'; import { GREET, OCC5, RESUME } from './art5.mjs'; import * as A1 from './art.mjs'; const { fam, motionCss } = A1; import { ART2 } from './art2.mjs'; import { ART3 } from './art3.mjs'; import { ART4 } from './art4.mjs'; import B5a from './batch5.mjs'; import B6 from './batch6.mjs'; import B7 from './batch7.mjs'; import B8 from './batch8.mjs'; const B5 = [...B5a, ...B6, ...B7, ...B8]; const ART = { ...A1.ART, ...ART2, ...ART3, ...ART6 }; import fs from 'node:fs'; import path from 'node:path';
+const SHORT = {"greetings":[],"occasion":["heritage-ornate","marigold-festive","soft-pastel","luxe-minimal","storybook-paper"],"story-book":["storybook-paper","watercolor-dusk","paper-craft","soft-pastel","heritage-ornate"],"document":["editorial-quiet","swiss-grid","luxe-minimal","paper-craft"],"identity":["luxe-minimal","riso-duotone","editorial-quiet","cinematic-noir","glass-aurora"],"kiosk":["kiosk-bold","departure-board","glass-aurora","kinetic-type","neon-terminal"],"teach":["whiteboard-marker","soft-pastel","paper-craft","blueprint-night","neon-terminal"],"social":["shorts-punch","reel-sunset","caption-clean","kinetic-type"],"present":["blueprint-night","data-ledger","cinematic-noir","kinetic-type","glass-aurora","neon-terminal","editorial-quiet"]};
 for (const [id, , cat, fits] of B5) for (const k of [cat, ...fits]) SHORT[k].push(id);
+for (const [k, id] of [['identity', 'talking-resume'], ['greetings', 'birthday-confetti']]) SHORT[k] = [id, ...SHORT[k].filter(x => x !== id)];
+// The real shape each category is made in. kinds lists the frames a style in that category may use; the first is the default.
+const FR = { card45: { kind: 'card', label: 'Card 4:5', width: 1080, height: 1350, orientation: 'portrait' }, card916: { kind: 'card', label: 'Phone card 9:16', width: 1080, height: 1920, orientation: 'portrait' },
+  spread: { kind: 'spread', label: 'Picture-book spread, two 8 x 8 in pages', width: 2400, height: 1200, orientation: 'landscape' }, a4: { kind: 'page', label: 'A4 page', width: 2480, height: 3508, orientation: 'portrait' },
+  bcard: { kind: 'business-card', label: 'Business card 3.5 x 2 in', width: 1050, height: 600, orientation: 'landscape' }, sign: { kind: 'signage', label: 'Signage 1080p landscape', width: 1920, height: 1080, orientation: 'landscape' },
+  slide: { kind: 'slide', label: 'Slide 16:9', width: 1920, height: 1080, orientation: 'landscape' }, greet: { kind: 'greeting-card', label: 'Greeting card 5 x 7 in', width: 1500, height: 2100, orientation: 'portrait' }, resume: { kind: 'page', label: 'A4 resume page', width: 2480, height: 3508, orientation: 'portrait' },
+  v916: { kind: 'vertical-video', label: 'Vertical video 9:16', width: 1080, height: 1920, orientation: 'portrait' } };
+const CATFRAME = { greetings: ['greet', 'card45'], occasion: ['card45', 'card916'], 'story-book': ['spread'], document: ['a4'], identity: ['resume', 'bcard'], kiosk: ['sign'], teach: ['slide'], social: ['v916'], present: ['slide'] };
 const cats = [
-  ['occasion', 'Occasion', 'Weddings, invitations, certificates, cards, celebrations.', 'heritage-ornate'],
+  ['greetings', 'Greetings', 'Cards to send: birthdays, festivals, thank-you, get-well, congratulations.', 'birthday-confetti'],
+  ['occasion', 'Occasion', 'Weddings, invitations, parties, certificates, celebrations.', 'heritage-ornate'],
   ['story-book', 'Story book', 'Picture-book narratives: cream paper, hand-drawn line, flat colour.', 'storybook-paper'],
   ['document', 'Document', 'Reports, recaps, briefings, brochures that are read.', 'editorial-quiet'],
-  ['identity', 'Identity', 'Talking resumes, portfolios, personal and brand showcases.', 'luxe-minimal'],
+  ['identity', 'Identity', 'Talking resumes, portfolios, personal and brand showcases.', 'talking-resume'],
   ['kiosk', 'Kiosk', 'Unattended looping displays: high contrast, dark, huge type.', 'kiosk-bold'],
   ['teach', 'Teach', 'Explainers and lessons: friendly, step by step.', 'whiteboard-marker'],
   ['social', 'Social', 'Vertical short video: YouTube Shorts, Reels, TikTok. Big captions, fast hooks, thumb-safe.', 'shorts-punch'],
   ['present', 'Present', 'Live talks, pitches and launches with a presenter.', 'blueprint-night'],
 ];
-fs.writeFileSync('categories.json', JSON.stringify({ version: 1, note: 'Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Social, Present).', categories: cats.map(([id, name, about, defaultStyle]) => ({ id, name, about, uses: {"occasion":"wedding invitation, birthday, certificate, greeting card","story-book":"children's story, picture book, fable, illustrated tale","document":"meeting recap, report, briefing, brochure","identity":"talking resume, portfolio, personal brand, about me","kiosk":"lobby screen, stand display, signage, event loop","teach":"lesson, explainer, how it works, training","social":"YouTube Shorts, Instagram Reels, TikTok, vertical promo, tip clip","present":"investor pitch, product launch, keynote, strategy talk"}[id], defaultStyle, shortlist: SHORT[id] })) }, null, 2) + '\n');
 // id, name, category, ground, ink, accent, glow, display, text, ease, tempo, motion, avoid, tags
 const S = [
  ['shorts-punch','Shorts Punch','social','#101010','#ffffff','#ffdd00',null,'Anton','Inter','.2,.9,.3,1.2','fast','Huge captions snap in on the beat, one yellow word carries the point.','Small type; a second accent; captions in the app button zones.',['dark','vertical','captions','shorts','high-contrast']],
@@ -39,6 +47,29 @@ const S = [
  ['luxe-minimal','Luxe Minimal','identity','#0c0b0a','#efe7d8','#c9a96a',null,'Cormorant Garamond','Inter','.25,.1,.25,1','very slow','One shimmer sweeps once, long holds, nothing busy.','Extra colour; busy motion.',['dark','serif','luxury','minimal']],
 ];
 const X = {}; for (const r of B5) { const [id,name,category,,ground,ink,accent,glow,disp,text,ease,tempo,summary,avoid,tags,uses,aka] = r; S.push([id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,summary,avoid,tags]); X[id] = { uses, aka }; }
+// Draw a style in a category's frame. Returns null when there is no honest drawing for that shape.
+function render(id, cat, col, F) {
+  const kinds = CATFRAME[cat], out = (fk, vb, svg) => ({ frame: FR[fk], vb, svg });
+  if (GREET[id]) return cat === 'greetings' ? out('greet', [0, 0, 1000, 1400], GREET[id](col, F)) : null;
+  if (OCC5[id]) return cat === 'occasion' || cat === 'greetings' ? out('card45', [0, 0, 1080, 1350], OCC5[id](col, F)) : null;
+  if (RESUME[id]) return cat === 'identity' ? out('resume', [0, 0, 840, 1188], RESUME[id](col, F)) : null;
+  if (cat === 'greetings') return null;
+  if (cat === 'occasion' || cat === 'document') {
+    if (ART4[id]) return out(cat === 'occasion' ? 'card45' : 'a4', cat === 'occasion' ? [0, 0, 1080, 1350] : [0, 0, 840, 1188], ART4[id](col, F));
+    if (cat === 'occasion' && ART[id]) { A1.setMode('portrait'); const svg = ART[id](col, F); const used = A1.phoneUsed; A1.setMode('landscape'); if (used) return out('card916', [0, 0, 405, 720], svg); }
+    return null;
+  }
+  if (cat === 'social') {
+    if (ART4[id]) return out('v916', [0, 0, 405, 720], ART4[id](col, F));
+    A1.setMode('portrait'); const svg = ART[id](col, F); const used = A1.phoneUsed; A1.setMode('landscape');
+    return used ? out('v916', [0, 0, 405, 720], svg) : null;
+  }
+  A1.setMode('landscape'); const svg = ART[id](col, F); if (A1.phoneUsed) return null; // a phone drawing has no honest landscape form
+  if (cat === 'story-book') return out('spread', [-80, 0, 1440, 720], `<rect x="-80" y="0" width="1440" height="720" fill="${col.g}"/>${svg}<defs><linearGradient id="gut" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#000" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs><rect x="610" y="0" width="60" height="720" fill="url(#gut)"/>`);
+  if (cat === 'identity') return out('bcard', [10, 0, 1260, 720], svg);
+  return out(kinds[0], [0, 0, 1280, 720], svg);
+}
+const svgFile = r => { const [, , w, h] = r.vb, sc = Math.min(640 / w, 640 / h); return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${r.vb.join(' ')}" width="${Math.round(w * sc)}" height="${Math.round(h * sc)}">${r.svg}</svg>\n`; };
 for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,avoid,tags] of S) {
   const d = path.join('styles', id); fs.mkdirSync(d, { recursive: true });
   const scope = `.ix-style-${id}`;
@@ -48,7 +79,6 @@ for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,
   const meta = { id, name, aka: AKA[id], uses: USES[id], fits: Object.keys(SHORT).filter(k => k !== category && SHORT[k].includes(id)), category, version: '1.0.0', status: 'verified', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
     summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL (bundle the files in the deck media)' },
     motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
-  fs.writeFileSync(path.join(d, 'style.json'), JSON.stringify(meta, null, 2) + '\n');
   fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:${fam(disp)};--ix-font-text:${fam(text)};--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 ${scope} h1,${scope} h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 ${scope} .ix-accent{color:var(--ix-accent)}
@@ -69,8 +99,17 @@ ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
     `## Pitfalls\n${list(c.pitfalls)}`,
     `## Variation\n${c.variation}`,
   ].join('\n\n') + '\n');
-  const F = { d: fam(disp).replace(/"/g, "'"), t: fam(text).replace(/"/g, "'") };
-  const art = ART[id]({ g: ground, i: ink, a: accent, w: glow || accent }, F);
-  fs.writeFileSync(path.join(d, 'sample.slide.html'), `<section class="ix-style-${id}" style="width:1280px;height:720px;margin:0;overflow:hidden"><svg viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="${name}: ${category} sample">${art}</svg></section>\n`);
-  fs.writeFileSync(path.join(d, 'preview.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="640" height="360">${art}</svg>\n`);
+  const F = { d: fam(disp).replace(/"/g, "'"), t: fam(text).replace(/"/g, "'") }, col = { g: ground, i: ink, a: accent, w: glow || accent };
+  const prim = render(id, category, col, F);
+  if (!prim) throw new Error(`${id}: no drawing in the ${category} frame`);
+  const variants = {};
+  for (const k of meta.fits) { const v = render(id, k, col, F); if (v) { variants[k] = v.frame; fs.writeFileSync(path.join(d, `preview.${k}.svg`), svgFile(v)); } else SHORT[k] = SHORT[k].filter(x => x !== id); }
+  meta.fits = meta.fits.filter(k => variants[k]);
+  for (const f of fs.readdirSync(d)) if (/^preview\..+\.svg$/.test(f) && !variants[f.slice(8, -4)]) fs.rmSync(path.join(d, f));
+  meta.frame = prim.frame; if (Object.keys(variants).length) meta.variants = variants;
+  fs.writeFileSync(path.join(d, 'style.json'), JSON.stringify(meta, null, 2) + '\n');
+  const [, , vw, vh] = prim.vb, sc = Math.min(1280 / vw, 1280 / vh), W = Math.round(vw * sc), H = Math.round(vh * sc);
+  fs.writeFileSync(path.join(d, 'sample.slide.html'), `<section class="ix-style-${id}" style="width:${W}px;height:${H}px;margin:0;overflow:hidden"><svg viewBox="${prim.vb.join(' ')}" width="${W}" height="${H}" role="img" aria-label="${name}: ${category} sample, ${prim.frame.label}">${prim.svg}</svg></section>\n`);
+  fs.writeFileSync(path.join(d, 'preview.svg'), svgFile(prim));
 }
+fs.writeFileSync('categories.json', JSON.stringify({ version: 1, note: 'Category ids match the skill rework (Greetings, Occasion, Story book, Document, Identity, Kiosk, Teach, Social, Present).', categories: cats.map(([id, name, about, defaultStyle]) => ({ id, name, about, frame: FR[CATFRAME[id][0]], frames: [...new Set(CATFRAME[id].map(k => FR[k].kind))], uses: {"greetings":"birthday card, Diwali, Eid, Christmas, Pongal, thank-you, get-well, congratulations","occasion":"wedding invitation, party invite, certificate, save the date","story-book":"children's story, picture book, fable, illustrated tale","document":"meeting recap, report, briefing, brochure","identity":"talking resume, portfolio, personal brand, about me","kiosk":"lobby screen, stand display, signage, event loop","teach":"lesson, explainer, how it works, training","social":"YouTube Shorts, Instagram Reels, TikTok, vertical promo, tip clip","present":"investor pitch, product launch, keynote, strategy talk"}[id], defaultStyle, shortlist: SHORT[id] })) }, null, 2) + '\n');

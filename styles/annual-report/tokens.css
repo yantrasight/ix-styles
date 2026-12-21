@@ -1,0 +1,48 @@
+.ix-style-annual-report{--ix-ground:#fbfaf7;--ix-ink:#16202c;--ix-accent:#0a7c66;--ix-glow:#b8c2c0;--ix-font-display:'Source Serif 4',Georgia,serif;--ix-font-text:'IBM Plex Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-annual-report h1,.ix-style-annual-report h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-annual-report .ix-accent{color:var(--ix-accent)}
+.ix-style-annual-report .ix-enter{animation:ix-annual-report-enter 700ms var(--ix-ease) both}
+@keyframes ix-annual-report-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-annual-report .ix-enter{animation:none}}
+.ix-style-annual-report .ix-enter,.ix-style-annual-report .ix-pop,.ix-style-annual-report .ix-stamp,.ix-style-annual-report .ix-slam,.ix-style-annual-report .ix-slide,.ix-style-annual-report .ix-flip,.ix-style-annual-report .ix-snap,.ix-style-annual-report .ix-breathe,.ix-style-annual-report .ix-swell,.ix-style-annual-report .ix-drift,.ix-style-annual-report .ix-bloom,.ix-style-annual-report .ix-sway,.ix-style-annual-report .ix-push,.ix-style-annual-report .ix-bleed,.ix-style-annual-report .ix-nudge,.ix-style-annual-report .ix-progress,.ix-style-annual-report .ix-travel,.ix-style-annual-report .ix-shimmer,.ix-style-annual-report .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-annual-report .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-annual-report-draw 1920ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-annual-report .ix-late{animation-delay:1080ms}
+.ix-style-annual-report .ix-pop,.ix-style-annual-report .ix-stamp{animation:ix-annual-report-pop 720ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-annual-report .ix-slam{animation:ix-annual-report-slam 420ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-annual-report .ix-slide{animation:ix-annual-report-slide 960ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-annual-report .ix-flip{animation:ix-annual-report-flip 600ms steps(4) both}
+.ix-style-annual-report .ix-type{animation:ix-annual-report-type 600ms steps(6) both}
+.ix-style-annual-report .ix-snap{animation:ix-annual-report-pop 360ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-annual-report .ix-travel{animation:ix-annual-report-travel 2880ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-annual-report .ix-pulse,.ix-style-annual-report .ix-flicker{animation:ix-annual-report-flicker 3600ms ease-in-out infinite}
+.ix-style-annual-report .ix-blink{animation:ix-annual-report-blink 1s steps(2) infinite}
+.ix-style-annual-report .ix-breathe,.ix-style-annual-report .ix-swell{animation:ix-annual-report-breathe 7200ms ease-in-out infinite}
+.ix-style-annual-report .ix-drift,.ix-style-annual-report .ix-bloom{animation:ix-annual-report-drift 16800ms ease-in-out infinite alternate}
+.ix-style-annual-report .ix-sway{animation:ix-annual-report-sway 6000ms ease-in-out infinite alternate}
+.ix-style-annual-report .ix-push{animation:ix-annual-report-push 14400ms linear both}
+.ix-style-annual-report .ix-bleed{animation:ix-annual-report-bleed 2880ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-annual-report .ix-shimmer{animation:ix-annual-report-shimmer 4800ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-annual-report .ix-scan{animation:ix-annual-report-scan 7200ms linear infinite}
+.ix-style-annual-report .ix-flow{animation:ix-annual-report-flow 1440ms linear infinite}
+.ix-style-annual-report .ix-nudge{animation:ix-annual-report-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-annual-report .ix-progress{transform-origin:left;animation:ix-annual-report-grow 12s linear infinite}
+@keyframes ix-annual-report-draw{to{stroke-dashoffset:0}}
+@keyframes ix-annual-report-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-annual-report-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-annual-report-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-annual-report-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-annual-report-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-annual-report-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-annual-report-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-annual-report-blink{50%{opacity:0}}
+@keyframes ix-annual-report-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-annual-report-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-annual-report-sway{to{transform:translateY(6px)}}
+@keyframes ix-annual-report-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-annual-report-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-annual-report-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-annual-report-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-annual-report-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-annual-report-nudge{to{transform:translateX(18px)}}
+@keyframes ix-annual-report-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-annual-report svg *{animation:none}}

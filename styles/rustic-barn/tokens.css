@@ -1,0 +1,48 @@
+.ix-style-rustic-barn{--ix-ground:#efe4d2;--ix-ink:#3a2a1e;--ix-accent:#8b5a2b;--ix-glow:#6b7f4e;--ix-font-display:'Playfair Display',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Karla','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-rustic-barn h1,.ix-style-rustic-barn h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-rustic-barn .ix-accent{color:var(--ix-accent)}
+.ix-style-rustic-barn .ix-enter{animation:ix-rustic-barn-enter 700ms var(--ix-ease) both}
+@keyframes ix-rustic-barn-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-rustic-barn .ix-enter{animation:none}}
+.ix-style-rustic-barn .ix-enter,.ix-style-rustic-barn .ix-pop,.ix-style-rustic-barn .ix-stamp,.ix-style-rustic-barn .ix-slam,.ix-style-rustic-barn .ix-slide,.ix-style-rustic-barn .ix-flip,.ix-style-rustic-barn .ix-snap,.ix-style-rustic-barn .ix-breathe,.ix-style-rustic-barn .ix-swell,.ix-style-rustic-barn .ix-drift,.ix-style-rustic-barn .ix-bloom,.ix-style-rustic-barn .ix-sway,.ix-style-rustic-barn .ix-push,.ix-style-rustic-barn .ix-bleed,.ix-style-rustic-barn .ix-nudge,.ix-style-rustic-barn .ix-progress,.ix-style-rustic-barn .ix-travel,.ix-style-rustic-barn .ix-shimmer,.ix-style-rustic-barn .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-rustic-barn .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-rustic-barn-draw 1600ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-rustic-barn .ix-late{animation-delay:900ms}
+.ix-style-rustic-barn .ix-pop,.ix-style-rustic-barn .ix-stamp{animation:ix-rustic-barn-pop 600ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-rustic-barn .ix-slam{animation:ix-rustic-barn-slam 350ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-rustic-barn .ix-slide{animation:ix-rustic-barn-slide 800ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-rustic-barn .ix-flip{animation:ix-rustic-barn-flip 500ms steps(4) both}
+.ix-style-rustic-barn .ix-type{animation:ix-rustic-barn-type 500ms steps(6) both}
+.ix-style-rustic-barn .ix-snap{animation:ix-rustic-barn-pop 300ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-rustic-barn .ix-travel{animation:ix-rustic-barn-travel 2400ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-rustic-barn .ix-pulse,.ix-style-rustic-barn .ix-flicker{animation:ix-rustic-barn-flicker 3000ms ease-in-out infinite}
+.ix-style-rustic-barn .ix-blink{animation:ix-rustic-barn-blink 1s steps(2) infinite}
+.ix-style-rustic-barn .ix-breathe,.ix-style-rustic-barn .ix-swell{animation:ix-rustic-barn-breathe 6000ms ease-in-out infinite}
+.ix-style-rustic-barn .ix-drift,.ix-style-rustic-barn .ix-bloom{animation:ix-rustic-barn-drift 14000ms ease-in-out infinite alternate}
+.ix-style-rustic-barn .ix-sway{animation:ix-rustic-barn-sway 5000ms ease-in-out infinite alternate}
+.ix-style-rustic-barn .ix-push{animation:ix-rustic-barn-push 12000ms linear both}
+.ix-style-rustic-barn .ix-bleed{animation:ix-rustic-barn-bleed 2400ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-rustic-barn .ix-shimmer{animation:ix-rustic-barn-shimmer 4000ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-rustic-barn .ix-scan{animation:ix-rustic-barn-scan 6000ms linear infinite}
+.ix-style-rustic-barn .ix-flow{animation:ix-rustic-barn-flow 1200ms linear infinite}
+.ix-style-rustic-barn .ix-nudge{animation:ix-rustic-barn-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-rustic-barn .ix-progress{transform-origin:left;animation:ix-rustic-barn-grow 12s linear infinite}
+@keyframes ix-rustic-barn-draw{to{stroke-dashoffset:0}}
+@keyframes ix-rustic-barn-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-rustic-barn-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-rustic-barn-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-rustic-barn-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-rustic-barn-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-rustic-barn-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-rustic-barn-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-rustic-barn-blink{50%{opacity:0}}
+@keyframes ix-rustic-barn-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-rustic-barn-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-rustic-barn-sway{to{transform:translateY(6px)}}
+@keyframes ix-rustic-barn-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-rustic-barn-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-rustic-barn-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-rustic-barn-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-rustic-barn-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-rustic-barn-nudge{to{transform:translateX(18px)}}
+@keyframes ix-rustic-barn-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-rustic-barn svg *{animation:none}}
