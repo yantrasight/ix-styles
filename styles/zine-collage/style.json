@@ -1,0 +1,51 @@
+{
+  "id": "zine-collage",
+  "name": "Zine Collage",
+  "aka": [
+    "collage",
+    "cut-paper",
+    "ransom-type"
+  ],
+  "uses": [
+    "Social carousel",
+    "Youth brand",
+    "Event recap"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "trend-2026",
+    "collage",
+    "zine",
+    "youth",
+    "editorial"
+  ],
+  "summary": "Paper pieces slap on with a small tilt, tape stretches, a highlighter swipes.",
+  "palette": {
+    "ground": "#efece4",
+    "ink": "#111111",
+    "accent": "#e63b2e",
+    "glow": "#ffe14d"
+  },
+  "fonts": {
+    "display": "Anton",
+    "text": "Courier Prime",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.3,.5,1)",
+    "tempo": "punchy"
+  },
+  "avoid": "Too many fonts; clean vectors.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

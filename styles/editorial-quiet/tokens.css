@@ -23,6 +23,7 @@
 .ix-style-editorial-quiet .ix-bleed{animation:ix-editorial-quiet-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
 .ix-style-editorial-quiet .ix-shimmer{animation:ix-editorial-quiet-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
 .ix-style-editorial-quiet .ix-scan{animation:ix-editorial-quiet-scan 9000ms linear infinite}
+.ix-style-editorial-quiet .ix-flow{animation:ix-editorial-quiet-flow 1800ms linear infinite}
 .ix-style-editorial-quiet .ix-nudge{animation:ix-editorial-quiet-nudge 2400ms ease-in-out infinite alternate}
 .ix-style-editorial-quiet .ix-progress{transform-origin:left;animation:ix-editorial-quiet-grow 12s linear infinite}
 @keyframes ix-editorial-quiet-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-editorial-quiet-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-editorial-quiet-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-editorial-quiet-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-editorial-quiet-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-editorial-quiet-nudge{to{transform:translateX(18px)}}
 @keyframes ix-editorial-quiet-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-editorial-quiet svg *{animation:none}}

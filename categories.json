@@ -13,7 +13,22 @@
         "marigold-festive",
         "soft-pastel",
         "luxe-minimal",
-        "storybook-paper"
+        "storybook-paper",
+        "madhubani",
+        "kalamkari",
+        "pichwai",
+        "mughal-miniature",
+        "kerala-mural",
+        "block-print",
+        "chettinad-tile",
+        "kantha-stitch",
+        "jaali-lasercut",
+        "ivory-gold",
+        "pelli-patrika",
+        "dharma-dusk",
+        "art-deco",
+        "azulejo",
+        "groovy-70s"
       ]
     },
     {
@@ -27,7 +42,16 @@
         "watercolor-dusk",
         "paper-craft",
         "soft-pastel",
-        "heritage-ornate"
+        "heritage-ornate",
+        "madhubani",
+        "kalamkari",
+        "warli",
+        "mughal-miniature",
+        "kerala-mural",
+        "dharma-dusk",
+        "ukiyo-wave",
+        "silent-film",
+        "naive-doodle"
       ]
     },
     {
@@ -40,7 +64,13 @@
         "editorial-quiet",
         "swiss-grid",
         "luxe-minimal",
-        "paper-craft"
+        "paper-craft",
+        "mughal-miniature",
+        "block-print",
+        "ma-minimal",
+        "nordic-calm",
+        "transit-map",
+        "vital-signs"
       ]
     },
     {
@@ -54,7 +84,20 @@
         "riso-duotone",
         "editorial-quiet",
         "cinematic-noir",
-        "glass-aurora"
+        "glass-aurora",
+        "pichwai",
+        "block-print",
+        "chettinad-tile",
+        "kantha-stitch",
+        "jaali-lasercut",
+        "ivory-gold",
+        "art-deco",
+        "ukiyo-wave",
+        "ma-minimal",
+        "brutalist-raw",
+        "azulejo",
+        "zine-collage",
+        "naive-doodle"
       ]
     },
     {
@@ -68,7 +111,9 @@
         "departure-board",
         "glass-aurora",
         "kinetic-type",
-        "neon-terminal"
+        "neon-terminal",
+        "truck-art",
+        "transit-map"
       ]
     },
     {
@@ -82,7 +127,18 @@
         "soft-pastel",
         "paper-craft",
         "blueprint-night",
-        "neon-terminal"
+        "neon-terminal",
+        "warli",
+        "dharma-dusk",
+        "bauhaus",
+        "nordic-calm",
+        "memphis-pop",
+        "midcentury-modern",
+        "transit-map",
+        "chalkboard",
+        "clay-3d",
+        "cutaway-lab",
+        "vital-signs"
       ]
     },
     {
@@ -95,7 +151,16 @@
         "shorts-punch",
         "reel-sunset",
         "caption-clean",
-        "kinetic-type"
+        "kinetic-type",
+        "bollywood-poster",
+        "truck-art",
+        "pelli-patrika",
+        "memphis-pop",
+        "acid-gradient",
+        "zine-collage",
+        "groovy-70s",
+        "clay-3d",
+        "naive-doodle"
       ]
     },
     {
@@ -111,7 +176,14 @@
         "kinetic-type",
         "glass-aurora",
         "neon-terminal",
-        "editorial-quiet"
+        "editorial-quiet",
+        "bollywood-poster",
+        "bauhaus",
+        "midcentury-modern",
+        "brutalist-raw",
+        "silent-film",
+        "acid-gradient",
+        "cutaway-lab"
       ]
     }
   ]

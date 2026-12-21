@@ -23,6 +23,7 @@
 .ix-style-storybook-paper .ix-bleed{animation:ix-storybook-paper-bleed 2640ms cubic-bezier(.34,1.3,.64,1) both}
 .ix-style-storybook-paper .ix-shimmer{animation:ix-storybook-paper-shimmer 4400ms cubic-bezier(.34,1.3,.64,1) infinite}
 .ix-style-storybook-paper .ix-scan{animation:ix-storybook-paper-scan 6600ms linear infinite}
+.ix-style-storybook-paper .ix-flow{animation:ix-storybook-paper-flow 1320ms linear infinite}
 .ix-style-storybook-paper .ix-nudge{animation:ix-storybook-paper-nudge 1760ms ease-in-out infinite alternate}
 .ix-style-storybook-paper .ix-progress{transform-origin:left;animation:ix-storybook-paper-grow 12s linear infinite}
 @keyframes ix-storybook-paper-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-storybook-paper-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-storybook-paper-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-storybook-paper-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-storybook-paper-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-storybook-paper-nudge{to{transform:translateX(18px)}}
 @keyframes ix-storybook-paper-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-storybook-paper svg *{animation:none}}

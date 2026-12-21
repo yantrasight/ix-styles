@@ -1,0 +1,50 @@
+{
+  "id": "bauhaus",
+  "name": "Bauhaus",
+  "aka": [
+    "bauhaus-shapes",
+    "primary-geometry"
+  ],
+  "uses": [
+    "Design talk",
+    "Product principles",
+    "Workshop"
+  ],
+  "fits": [
+    "teach"
+  ],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "modernism",
+    "geometric",
+    "primary",
+    "germany"
+  ],
+  "summary": "Circle, square and triangle slide in on straight paths and snap into place.",
+  "palette": {
+    "ground": "#f2ede3",
+    "ink": "#111111",
+    "accent": "#d9281b",
+    "glow": "#1d4fa0"
+  },
+  "fonts": {
+    "display": "Jost",
+    "text": "Jost",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.5,0,.1,1)",
+    "tempo": "exact"
+  },
+  "avoid": "Gradients; centred everything.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

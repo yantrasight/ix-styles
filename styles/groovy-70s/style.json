@@ -1,0 +1,51 @@
+{
+  "id": "groovy-70s",
+  "name": "Groovy 70s",
+  "aka": [
+    "70s",
+    "groovy",
+    "retro-funk"
+  ],
+  "uses": [
+    "Birthday",
+    "Cafe promo",
+    "Retro party"
+  ],
+  "fits": [
+    "occasion"
+  ],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "trend-2026",
+    "retro",
+    "1970s",
+    "warm",
+    "nostalgia"
+  ],
+  "summary": "Stripes slide in, the title wobbles once, a sun badge rises.",
+  "palette": {
+    "ground": "#f7ead3",
+    "ink": "#3b2314",
+    "accent": "#e0601f",
+    "glow": "#e9a62b"
+  },
+  "fonts": {
+    "display": "Shrikhand",
+    "text": "Karla",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.3,.5,1)",
+    "tempo": "bouncy"
+  },
+  "avoid": "Neon; thin type.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

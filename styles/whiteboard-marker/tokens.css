@@ -23,6 +23,7 @@
 .ix-style-whiteboard-marker .ix-bleed{animation:ix-whiteboard-marker-bleed 2400ms cubic-bezier(.4,0,.2,1) both}
 .ix-style-whiteboard-marker .ix-shimmer{animation:ix-whiteboard-marker-shimmer 4000ms cubic-bezier(.4,0,.2,1) infinite}
 .ix-style-whiteboard-marker .ix-scan{animation:ix-whiteboard-marker-scan 6000ms linear infinite}
+.ix-style-whiteboard-marker .ix-flow{animation:ix-whiteboard-marker-flow 1200ms linear infinite}
 .ix-style-whiteboard-marker .ix-nudge{animation:ix-whiteboard-marker-nudge 1600ms ease-in-out infinite alternate}
 .ix-style-whiteboard-marker .ix-progress{transform-origin:left;animation:ix-whiteboard-marker-grow 12s linear infinite}
 @keyframes ix-whiteboard-marker-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-whiteboard-marker-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-whiteboard-marker-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-whiteboard-marker-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-whiteboard-marker-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-whiteboard-marker-nudge{to{transform:translateX(18px)}}
 @keyframes ix-whiteboard-marker-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-whiteboard-marker svg *{animation:none}}

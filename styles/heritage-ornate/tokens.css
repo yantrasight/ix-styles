@@ -23,6 +23,7 @@
 .ix-style-heritage-ornate .ix-bleed{animation:ix-heritage-ornate-bleed 3600ms cubic-bezier(.4,0,.2,1) both}
 .ix-style-heritage-ornate .ix-shimmer{animation:ix-heritage-ornate-shimmer 6000ms cubic-bezier(.4,0,.2,1) infinite}
 .ix-style-heritage-ornate .ix-scan{animation:ix-heritage-ornate-scan 9000ms linear infinite}
+.ix-style-heritage-ornate .ix-flow{animation:ix-heritage-ornate-flow 1800ms linear infinite}
 .ix-style-heritage-ornate .ix-nudge{animation:ix-heritage-ornate-nudge 2400ms ease-in-out infinite alternate}
 .ix-style-heritage-ornate .ix-progress{transform-origin:left;animation:ix-heritage-ornate-grow 12s linear infinite}
 @keyframes ix-heritage-ornate-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-heritage-ornate-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-heritage-ornate-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-heritage-ornate-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-heritage-ornate-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-heritage-ornate-nudge{to{transform:translateX(18px)}}
 @keyframes ix-heritage-ornate-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-heritage-ornate svg *{animation:none}}

@@ -1,0 +1,50 @@
+{
+  "id": "pichwai",
+  "name": "Pichwai",
+  "aka": [
+    "nathdwara",
+    "lotus-pond"
+  ],
+  "uses": [
+    "Wedding card",
+    "Puja invitation",
+    "Luxury brand"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "devotional",
+    "nathdwara",
+    "lotus",
+    "luxury"
+  ],
+  "summary": "Lotus buds open in a row, cows walk in, a gold border shimmers once.",
+  "palette": {
+    "ground": "#10203a",
+    "ink": "#f6eddc",
+    "accent": "#e98aa0",
+    "glow": "#e2b33c"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Mukta",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Bright grounds; gold used for text.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

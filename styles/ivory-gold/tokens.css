@@ -1,0 +1,48 @@
+.ix-style-ivory-gold{--ix-ground:#fbf6ec;--ix-ink:#3b2a1a;--ix-accent:#b8913a;--ix-glow:transparent;--ix-font-display:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.25,.1,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-ivory-gold h1,.ix-style-ivory-gold h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-ivory-gold .ix-accent{color:var(--ix-accent)}
+.ix-style-ivory-gold .ix-enter{animation:ix-ivory-gold-enter 700ms var(--ix-ease) both}
+@keyframes ix-ivory-gold-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-ivory-gold .ix-enter{animation:none}}
+.ix-style-ivory-gold .ix-enter,.ix-style-ivory-gold .ix-pop,.ix-style-ivory-gold .ix-stamp,.ix-style-ivory-gold .ix-slam,.ix-style-ivory-gold .ix-slide,.ix-style-ivory-gold .ix-flip,.ix-style-ivory-gold .ix-snap,.ix-style-ivory-gold .ix-breathe,.ix-style-ivory-gold .ix-swell,.ix-style-ivory-gold .ix-drift,.ix-style-ivory-gold .ix-bloom,.ix-style-ivory-gold .ix-sway,.ix-style-ivory-gold .ix-push,.ix-style-ivory-gold .ix-bleed,.ix-style-ivory-gold .ix-nudge,.ix-style-ivory-gold .ix-progress,.ix-style-ivory-gold .ix-travel,.ix-style-ivory-gold .ix-shimmer,.ix-style-ivory-gold .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-ivory-gold .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-ivory-gold-draw 2880ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-ivory-gold .ix-late{animation-delay:1620ms}
+.ix-style-ivory-gold .ix-pop,.ix-style-ivory-gold .ix-stamp{animation:ix-ivory-gold-pop 1080ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-ivory-gold .ix-slam{animation:ix-ivory-gold-slam 630ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-ivory-gold .ix-slide{animation:ix-ivory-gold-slide 1440ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-ivory-gold .ix-flip{animation:ix-ivory-gold-flip 900ms steps(4) both}
+.ix-style-ivory-gold .ix-type{animation:ix-ivory-gold-type 900ms steps(6) both}
+.ix-style-ivory-gold .ix-snap{animation:ix-ivory-gold-pop 540ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-ivory-gold .ix-travel{animation:ix-ivory-gold-travel 4320ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-ivory-gold .ix-pulse,.ix-style-ivory-gold .ix-flicker{animation:ix-ivory-gold-flicker 5400ms ease-in-out infinite}
+.ix-style-ivory-gold .ix-blink{animation:ix-ivory-gold-blink 1s steps(2) infinite}
+.ix-style-ivory-gold .ix-breathe,.ix-style-ivory-gold .ix-swell{animation:ix-ivory-gold-breathe 10800ms ease-in-out infinite}
+.ix-style-ivory-gold .ix-drift,.ix-style-ivory-gold .ix-bloom{animation:ix-ivory-gold-drift 25200ms ease-in-out infinite alternate}
+.ix-style-ivory-gold .ix-sway{animation:ix-ivory-gold-sway 9000ms ease-in-out infinite alternate}
+.ix-style-ivory-gold .ix-push{animation:ix-ivory-gold-push 21600ms linear both}
+.ix-style-ivory-gold .ix-bleed{animation:ix-ivory-gold-bleed 4320ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-ivory-gold .ix-shimmer{animation:ix-ivory-gold-shimmer 7200ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-ivory-gold .ix-scan{animation:ix-ivory-gold-scan 10800ms linear infinite}
+.ix-style-ivory-gold .ix-flow{animation:ix-ivory-gold-flow 2160ms linear infinite}
+.ix-style-ivory-gold .ix-nudge{animation:ix-ivory-gold-nudge 2880ms ease-in-out infinite alternate}
+.ix-style-ivory-gold .ix-progress{transform-origin:left;animation:ix-ivory-gold-grow 12s linear infinite}
+@keyframes ix-ivory-gold-draw{to{stroke-dashoffset:0}}
+@keyframes ix-ivory-gold-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-ivory-gold-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-ivory-gold-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-ivory-gold-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-ivory-gold-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-ivory-gold-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-ivory-gold-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-ivory-gold-blink{50%{opacity:0}}
+@keyframes ix-ivory-gold-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-ivory-gold-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-ivory-gold-sway{to{transform:translateY(6px)}}
+@keyframes ix-ivory-gold-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-ivory-gold-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-ivory-gold-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-ivory-gold-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-ivory-gold-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-ivory-gold-nudge{to{transform:translateX(18px)}}
+@keyframes ix-ivory-gold-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-ivory-gold svg *{animation:none}}

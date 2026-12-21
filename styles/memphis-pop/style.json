@@ -1,0 +1,50 @@
+{
+  "id": "memphis-pop",
+  "name": "Memphis Pop",
+  "aka": [
+    "memphis",
+    "80s-pop"
+  ],
+  "uses": [
+    "Event promo",
+    "Kids class",
+    "Fun reel"
+  ],
+  "fits": [
+    "teach"
+  ],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "1980s",
+    "pop",
+    "playful",
+    "shapes"
+  ],
+  "summary": "Shapes bounce in from the edges, squiggles wiggle, the title pops.",
+  "palette": {
+    "ground": "#fff6e9",
+    "ink": "#1b1b1b",
+    "accent": "#e8467f",
+    "glow": "#2ec4b6"
+  },
+  "fonts": {
+    "display": "Righteous",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.4,.5,1)",
+    "tempo": "bouncy"
+  },
+  "avoid": "Shapes behind text; muted colours.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

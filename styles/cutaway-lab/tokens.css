@@ -1,0 +1,48 @@
+.ix-style-cutaway-lab{--ix-ground:#060d16;--ix-ink:#e9f1f8;--ix-accent:#ffb347;--ix-glow:#4db8ff;--ix-font-display:'IBM Plex Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Source Serif 4',Georgia,serif;--ix-ease:cubic-bezier(.45,0,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-cutaway-lab h1,.ix-style-cutaway-lab h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-cutaway-lab .ix-accent{color:var(--ix-accent)}
+.ix-style-cutaway-lab .ix-enter{animation:ix-cutaway-lab-enter 700ms var(--ix-ease) both}
+@keyframes ix-cutaway-lab-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-cutaway-lab .ix-enter{animation:none}}
+.ix-style-cutaway-lab .ix-enter,.ix-style-cutaway-lab .ix-pop,.ix-style-cutaway-lab .ix-stamp,.ix-style-cutaway-lab .ix-slam,.ix-style-cutaway-lab .ix-slide,.ix-style-cutaway-lab .ix-flip,.ix-style-cutaway-lab .ix-snap,.ix-style-cutaway-lab .ix-breathe,.ix-style-cutaway-lab .ix-swell,.ix-style-cutaway-lab .ix-drift,.ix-style-cutaway-lab .ix-bloom,.ix-style-cutaway-lab .ix-sway,.ix-style-cutaway-lab .ix-push,.ix-style-cutaway-lab .ix-bleed,.ix-style-cutaway-lab .ix-nudge,.ix-style-cutaway-lab .ix-progress,.ix-style-cutaway-lab .ix-travel,.ix-style-cutaway-lab .ix-shimmer,.ix-style-cutaway-lab .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-cutaway-lab .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-cutaway-lab-draw 1920ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-cutaway-lab .ix-late{animation-delay:1080ms}
+.ix-style-cutaway-lab .ix-pop,.ix-style-cutaway-lab .ix-stamp{animation:ix-cutaway-lab-pop 720ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-cutaway-lab .ix-slam{animation:ix-cutaway-lab-slam 420ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-cutaway-lab .ix-slide{animation:ix-cutaway-lab-slide 960ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-cutaway-lab .ix-flip{animation:ix-cutaway-lab-flip 600ms steps(4) both}
+.ix-style-cutaway-lab .ix-type{animation:ix-cutaway-lab-type 600ms steps(6) both}
+.ix-style-cutaway-lab .ix-snap{animation:ix-cutaway-lab-pop 360ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-cutaway-lab .ix-travel{animation:ix-cutaway-lab-travel 2880ms cubic-bezier(.45,0,.25,1) infinite}
+.ix-style-cutaway-lab .ix-pulse,.ix-style-cutaway-lab .ix-flicker{animation:ix-cutaway-lab-flicker 3600ms ease-in-out infinite}
+.ix-style-cutaway-lab .ix-blink{animation:ix-cutaway-lab-blink 1s steps(2) infinite}
+.ix-style-cutaway-lab .ix-breathe,.ix-style-cutaway-lab .ix-swell{animation:ix-cutaway-lab-breathe 7200ms ease-in-out infinite}
+.ix-style-cutaway-lab .ix-drift,.ix-style-cutaway-lab .ix-bloom{animation:ix-cutaway-lab-drift 16800ms ease-in-out infinite alternate}
+.ix-style-cutaway-lab .ix-sway{animation:ix-cutaway-lab-sway 6000ms ease-in-out infinite alternate}
+.ix-style-cutaway-lab .ix-push{animation:ix-cutaway-lab-push 14400ms linear both}
+.ix-style-cutaway-lab .ix-bleed{animation:ix-cutaway-lab-bleed 2880ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-cutaway-lab .ix-shimmer{animation:ix-cutaway-lab-shimmer 4800ms cubic-bezier(.45,0,.25,1) infinite}
+.ix-style-cutaway-lab .ix-scan{animation:ix-cutaway-lab-scan 7200ms linear infinite}
+.ix-style-cutaway-lab .ix-flow{animation:ix-cutaway-lab-flow 1440ms linear infinite}
+.ix-style-cutaway-lab .ix-nudge{animation:ix-cutaway-lab-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-cutaway-lab .ix-progress{transform-origin:left;animation:ix-cutaway-lab-grow 12s linear infinite}
+@keyframes ix-cutaway-lab-draw{to{stroke-dashoffset:0}}
+@keyframes ix-cutaway-lab-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-cutaway-lab-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-cutaway-lab-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-cutaway-lab-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-cutaway-lab-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-cutaway-lab-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-cutaway-lab-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-cutaway-lab-blink{50%{opacity:0}}
+@keyframes ix-cutaway-lab-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-cutaway-lab-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-cutaway-lab-sway{to{transform:translateY(6px)}}
+@keyframes ix-cutaway-lab-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-cutaway-lab-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-cutaway-lab-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-cutaway-lab-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-cutaway-lab-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-cutaway-lab-nudge{to{transform:translateX(18px)}}
+@keyframes ix-cutaway-lab-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-cutaway-lab svg *{animation:none}}

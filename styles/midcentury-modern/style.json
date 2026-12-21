@@ -1,0 +1,50 @@
+{
+  "id": "midcentury-modern",
+  "name": "Midcentury Modern",
+  "aka": [
+    "mid-century",
+    "atomic-age"
+  ],
+  "uses": [
+    "Explainer",
+    "Product how-to",
+    "Onboarding"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "1950s",
+    "atomic",
+    "explainer",
+    "retro"
+  ],
+  "summary": "Shapes swing in on arcs, a starburst twinkles, two-tone panels slide.",
+  "palette": {
+    "ground": "#f1e6cf",
+    "ink": "#2b2a26",
+    "accent": "#c9561f",
+    "glow": "#2b7a78"
+  },
+  "fonts": {
+    "display": "Josefin Sans",
+    "text": "Karla",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.1,.5,1)",
+    "tempo": "swing"
+  },
+  "avoid": "Distressed textures; neon.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

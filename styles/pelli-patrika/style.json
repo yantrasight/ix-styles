@@ -1,0 +1,51 @@
+{
+  "id": "pelli-patrika",
+  "name": "Pelli Patrika",
+  "aka": [
+    "wedding-card-south",
+    "patrika",
+    "kalyanam"
+  ],
+  "uses": [
+    "Wedding invitation",
+    "Save the date",
+    "Muhurtham reel"
+  ],
+  "fits": [
+    "social"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "telugu",
+    "wedding",
+    "vertical",
+    "caricature"
+  ],
+  "summary": "Names rise under an arch, petals fall slowly, the couple sways a little.",
+  "palette": {
+    "ground": "#3a0a14",
+    "ink": "#fbeedd",
+    "accent": "#e3b04b",
+    "glow": "#f5a623"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "warm"
+  },
+  "avoid": "Landscape layout; neon.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

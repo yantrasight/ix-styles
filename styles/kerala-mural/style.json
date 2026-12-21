@@ -1,0 +1,50 @@
+{
+  "id": "kerala-mural",
+  "name": "Kerala Mural",
+  "aka": [
+    "kerala",
+    "temple-mural"
+  ],
+  "uses": [
+    "Temple festival",
+    "Onam greeting",
+    "Dance recital"
+  ],
+  "fits": [
+    "story-book"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "temple",
+    "kerala",
+    "mural",
+    "festival"
+  ],
+  "summary": "Outlines draw in black, five pigments fill, a lamp glow pulses on the hero.",
+  "palette": {
+    "ground": "#e8b23a",
+    "ink": "#1a1208",
+    "accent": "#b5261e",
+    "glow": "#1f5c3a"
+  },
+  "fonts": {
+    "display": "Gotu",
+    "text": "Mukta",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "grand"
+  },
+  "avoid": "Pastels; thin outlines.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

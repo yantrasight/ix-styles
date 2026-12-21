@@ -1,0 +1,50 @@
+{
+  "id": "vital-signs",
+  "name": "Vital Signs",
+  "aka": [
+    "health-explainer",
+    "medical-calm"
+  ],
+  "uses": [
+    "Patient explainer",
+    "Wellness talk",
+    "Clinic screen"
+  ],
+  "fits": [
+    "document"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "health",
+    "medical",
+    "explainer",
+    "calm",
+    "data"
+  ],
+  "summary": "A pulse line traces, a gauge needle settles, ranges fill from left to right.",
+  "palette": {
+    "ground": "#f7fafb",
+    "ink": "#1e2d3a",
+    "accent": "#e2574c",
+    "glow": "#2a9d8f"
+  },
+  "fonts": {
+    "display": "Nunito Sans",
+    "text": "Nunito Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "calm"
+  },
+  "avoid": "Red everywhere; dense charts.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

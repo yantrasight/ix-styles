@@ -1,0 +1,50 @@
+{
+  "id": "acid-gradient",
+  "name": "Acid Gradient",
+  "aka": [
+    "electric-gradient",
+    "mesh-gradient"
+  ],
+  "uses": [
+    "Music drop",
+    "Night event",
+    "Product teaser"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "trend-2026",
+    "gradient",
+    "night",
+    "music",
+    "bold"
+  ],
+  "summary": "Two-colour gradients flow, the title stretches in, grain shimmers.",
+  "palette": {
+    "ground": "#141414",
+    "ink": "#ffffff",
+    "accent": "#c6ff3d",
+    "glow": "#ff2fb3"
+  },
+  "fonts": {
+    "display": "Unbounded",
+    "text": "IBM Plex Mono",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.2,.9,.3,1.1)",
+    "tempo": "fast"
+  },
+  "avoid": "Text on the brightest colour; a third colour.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

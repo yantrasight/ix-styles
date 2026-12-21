@@ -1,0 +1,50 @@
+{
+  "id": "kalamkari",
+  "name": "Kalamkari",
+  "aka": [
+    "pen-kalamkari",
+    "tree-of-life"
+  ],
+  "uses": [
+    "Mythology story",
+    "Heritage tour",
+    "Craft brand"
+  ],
+  "fits": [
+    "occasion"
+  ],
+  "category": "story-book",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "textile",
+    "andhra",
+    "narrative",
+    "heritage"
+  ],
+  "summary": "A pen line flows along a creeper, colour bleeds in like dye, panels unroll like cloth.",
+  "palette": {
+    "ground": "#efe2c6",
+    "ink": "#3a1f14",
+    "accent": "#8b2e1a",
+    "glow": "#2f4a3a"
+  },
+  "fonts": {
+    "display": "Gotu",
+    "text": "Mukta",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Hard digital colours; perfect symmetry.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mughal-miniature",
+  "name": "Mughal Miniature",
+  "aka": [
+    "miniature",
+    "mughal"
+  ],
+  "uses": [
+    "History lesson",
+    "Heritage hotel",
+    "Poetry evening"
+  ],
+  "fits": [
+    "occasion",
+    "document"
+  ],
+  "category": "story-book",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "heritage",
+    "court",
+    "illuminated",
+    "garden"
+  ],
+  "summary": "The illuminated margin draws first, the garden grows tile by tile, figures fade in.",
+  "palette": {
+    "ground": "#f3e6c4",
+    "ink": "#2b1d10",
+    "accent": "#2a6f5a",
+    "glow": "#c9952b"
+  },
+  "fonts": {
+    "display": "Amiri",
+    "text": "Lora",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Fast cuts; modern sans titles.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

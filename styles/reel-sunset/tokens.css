@@ -23,6 +23,7 @@
 .ix-style-reel-sunset .ix-bleed{animation:ix-reel-sunset-bleed 3360ms cubic-bezier(.22,1,.36,1) both}
 .ix-style-reel-sunset .ix-shimmer{animation:ix-reel-sunset-shimmer 5600ms cubic-bezier(.22,1,.36,1) infinite}
 .ix-style-reel-sunset .ix-scan{animation:ix-reel-sunset-scan 8400ms linear infinite}
+.ix-style-reel-sunset .ix-flow{animation:ix-reel-sunset-flow 1680ms linear infinite}
 .ix-style-reel-sunset .ix-nudge{animation:ix-reel-sunset-nudge 2240ms ease-in-out infinite alternate}
 .ix-style-reel-sunset .ix-progress{transform-origin:left;animation:ix-reel-sunset-grow 12s linear infinite}
 @keyframes ix-reel-sunset-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-reel-sunset-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-reel-sunset-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-reel-sunset-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-reel-sunset-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-reel-sunset-nudge{to{transform:translateX(18px)}}
 @keyframes ix-reel-sunset-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-reel-sunset svg *{animation:none}}

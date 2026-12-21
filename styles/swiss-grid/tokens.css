@@ -23,6 +23,7 @@
 .ix-style-swiss-grid .ix-bleed{animation:ix-swiss-grid-bleed 2160ms cubic-bezier(.5,0,.1,1) both}
 .ix-style-swiss-grid .ix-shimmer{animation:ix-swiss-grid-shimmer 3600ms cubic-bezier(.5,0,.1,1) infinite}
 .ix-style-swiss-grid .ix-scan{animation:ix-swiss-grid-scan 5400ms linear infinite}
+.ix-style-swiss-grid .ix-flow{animation:ix-swiss-grid-flow 1080ms linear infinite}
 .ix-style-swiss-grid .ix-nudge{animation:ix-swiss-grid-nudge 1440ms ease-in-out infinite alternate}
 .ix-style-swiss-grid .ix-progress{transform-origin:left;animation:ix-swiss-grid-grow 12s linear infinite}
 @keyframes ix-swiss-grid-draw{to{stroke-dashoffset:0}}
@@ -41,6 +42,7 @@
 @keyframes ix-swiss-grid-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ix-swiss-grid-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ix-swiss-grid-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-swiss-grid-flow{to{stroke-dashoffset:-48}}
 @keyframes ix-swiss-grid-nudge{to{transform:translateX(18px)}}
 @keyframes ix-swiss-grid-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-swiss-grid svg *{animation:none}}

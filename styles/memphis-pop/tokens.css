@@ -1,0 +1,48 @@
+.ix-style-memphis-pop{--ix-ground:#fff6e9;--ix-ink:#1b1b1b;--ix-accent:#e8467f;--ix-glow:#2ec4b6;--ix-font-display:Righteous,'Arial Rounded MT Bold',sans-serif;--ix-font-text:'Nunito','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,1.4,.5,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-memphis-pop h1,.ix-style-memphis-pop h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-memphis-pop .ix-accent{color:var(--ix-accent)}
+.ix-style-memphis-pop .ix-enter{animation:ix-memphis-pop-enter 700ms var(--ix-ease) both}
+@keyframes ix-memphis-pop-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-memphis-pop .ix-enter{animation:none}}
+.ix-style-memphis-pop .ix-enter,.ix-style-memphis-pop .ix-pop,.ix-style-memphis-pop .ix-stamp,.ix-style-memphis-pop .ix-slam,.ix-style-memphis-pop .ix-slide,.ix-style-memphis-pop .ix-flip,.ix-style-memphis-pop .ix-snap,.ix-style-memphis-pop .ix-breathe,.ix-style-memphis-pop .ix-swell,.ix-style-memphis-pop .ix-drift,.ix-style-memphis-pop .ix-bloom,.ix-style-memphis-pop .ix-sway,.ix-style-memphis-pop .ix-push,.ix-style-memphis-pop .ix-bleed,.ix-style-memphis-pop .ix-nudge,.ix-style-memphis-pop .ix-progress,.ix-style-memphis-pop .ix-travel,.ix-style-memphis-pop .ix-shimmer,.ix-style-memphis-pop .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-memphis-pop .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-memphis-pop-draw 1600ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-memphis-pop .ix-late{animation-delay:900ms}
+.ix-style-memphis-pop .ix-pop,.ix-style-memphis-pop .ix-stamp{animation:ix-memphis-pop-pop 600ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-memphis-pop .ix-slam{animation:ix-memphis-pop-slam 350ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-memphis-pop .ix-slide{animation:ix-memphis-pop-slide 800ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-memphis-pop .ix-flip{animation:ix-memphis-pop-flip 500ms steps(4) both}
+.ix-style-memphis-pop .ix-type{animation:ix-memphis-pop-type 500ms steps(6) both}
+.ix-style-memphis-pop .ix-snap{animation:ix-memphis-pop-pop 300ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-memphis-pop .ix-travel{animation:ix-memphis-pop-travel 2400ms cubic-bezier(.3,1.4,.5,1) infinite}
+.ix-style-memphis-pop .ix-pulse,.ix-style-memphis-pop .ix-flicker{animation:ix-memphis-pop-flicker 3000ms ease-in-out infinite}
+.ix-style-memphis-pop .ix-blink{animation:ix-memphis-pop-blink 1s steps(2) infinite}
+.ix-style-memphis-pop .ix-breathe,.ix-style-memphis-pop .ix-swell{animation:ix-memphis-pop-breathe 6000ms ease-in-out infinite}
+.ix-style-memphis-pop .ix-drift,.ix-style-memphis-pop .ix-bloom{animation:ix-memphis-pop-drift 14000ms ease-in-out infinite alternate}
+.ix-style-memphis-pop .ix-sway{animation:ix-memphis-pop-sway 5000ms ease-in-out infinite alternate}
+.ix-style-memphis-pop .ix-push{animation:ix-memphis-pop-push 12000ms linear both}
+.ix-style-memphis-pop .ix-bleed{animation:ix-memphis-pop-bleed 2400ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-memphis-pop .ix-shimmer{animation:ix-memphis-pop-shimmer 4000ms cubic-bezier(.3,1.4,.5,1) infinite}
+.ix-style-memphis-pop .ix-scan{animation:ix-memphis-pop-scan 6000ms linear infinite}
+.ix-style-memphis-pop .ix-flow{animation:ix-memphis-pop-flow 1200ms linear infinite}
+.ix-style-memphis-pop .ix-nudge{animation:ix-memphis-pop-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-memphis-pop .ix-progress{transform-origin:left;animation:ix-memphis-pop-grow 12s linear infinite}
+@keyframes ix-memphis-pop-draw{to{stroke-dashoffset:0}}
+@keyframes ix-memphis-pop-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-memphis-pop-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-memphis-pop-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-memphis-pop-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-memphis-pop-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-memphis-pop-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-memphis-pop-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-memphis-pop-blink{50%{opacity:0}}
+@keyframes ix-memphis-pop-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-memphis-pop-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-memphis-pop-sway{to{transform:translateY(6px)}}
+@keyframes ix-memphis-pop-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-memphis-pop-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-memphis-pop-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-memphis-pop-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-memphis-pop-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-memphis-pop-nudge{to{transform:translateX(18px)}}
+@keyframes ix-memphis-pop-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-memphis-pop svg *{animation:none}}

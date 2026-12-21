@@ -1,0 +1,51 @@
+{
+  "id": "silent-film",
+  "name": "Silent Film",
+  "aka": [
+    "intertitle",
+    "title-card",
+    "vintage-cinema"
+  ],
+  "uses": [
+    "Origin story",
+    "History talk",
+    "Anniversary film"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "story-book",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "cinema",
+    "1920s",
+    "vintage",
+    "title-card"
+  ],
+  "summary": "An iris opens, a framed title card fades in, the picture flickers gently.",
+  "palette": {
+    "ground": "#0b0b0b",
+    "ink": "#f0ead6",
+    "accent": "#d9c79e",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Limelight",
+    "text": "EB Garamond",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "measured"
+  },
+  "avoid": "Colour; long text.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

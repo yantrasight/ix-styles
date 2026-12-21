@@ -6,7 +6,11 @@ const FAM = {
   'Playfair Display': "'Playfair Display',Didot,'Bodoni MT',Georgia,serif", Lora: "Lora,Georgia,serif", Fraunces: "Fraunces,Georgia,'Times New Roman',serif",
   'Cormorant Garamond': "'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif", 'DM Serif Display': "'DM Serif Display',Georgia,serif", 'Yatra One': "'Yatra One',Georgia,serif",
   Caveat: "Caveat,'Segoe Print','Bradley Hand',cursive", 'Patrick Hand': "'Patrick Hand','Segoe Print','Comic Sans MS',cursive",
-  'JetBrains Mono': "'JetBrains Mono',Consolas,'SF Mono',monospace", 'Share Tech Mono': "'Share Tech Mono',Consolas,'Lucida Console',monospace",
+  'JetBrains Mono': "'JetBrains Mono',Consolas,'SF Mono',monospace", 'Space Mono': "'Space Mono',Consolas,monospace", 'IBM Plex Mono': "'IBM Plex Mono',Consolas,monospace", 'Courier Prime': "'Courier Prime','Courier New',monospace",
+  'Rozha One': "'Rozha One',Georgia,serif", Gotu: "Gotu,Georgia,serif", Amiri: "Amiri,Georgia,serif", Marcellus: "Marcellus,Georgia,serif", Bitter: "Bitter,Georgia,serif", 'Abril Fatface': "'Abril Fatface',Didot,Georgia,serif",
+  'Shippori Mincho': "'Shippori Mincho','Yu Mincho',Georgia,serif", 'Noto Serif JP': "'Noto Serif JP','Yu Mincho',Georgia,serif", 'EB Garamond': "'EB Garamond',Garamond,Georgia,serif", 'Source Serif 4': "'Source Serif 4',Georgia,serif",
+  'Poiret One': "'Poiret One','Century Gothic',sans-serif", Limelight: "Limelight,'Copperplate',Georgia,serif", Shrikhand: "Shrikhand,'Cooper Black',Georgia,serif", Righteous: "Righteous,'Arial Rounded MT Bold',sans-serif",
+  Kalam: "Kalam,'Segoe Print','Comic Sans MS',cursive", 'Gochi Hand': "'Gochi Hand','Segoe Print','Comic Sans MS',cursive", 'Share Tech Mono': "'Share Tech Mono',Consolas,'Lucida Console',monospace",
 };
 export const fam = n => FAM[n] || `'${n}','Segoe UI',system-ui,Helvetica,Arial,sans-serif`;
 const T = (x, y, s, txt, o = {}) => `<text x="${x}" y="${y}" font-size="${s}"${o.f ? ` font-family="${o.f}"` : ''}${o.w ? ` font-weight="${o.w}"` : ''}${o.fill ? ` fill="${o.fill}"` : ''}${o.ls ? ` letter-spacing="${o.ls}"` : ''}${o.a ? ` text-anchor="${o.a}"` : ''}${o.st ? ` font-style="${o.st}"` : ''}${o.op ? ` opacity="${o.op}"` : ''}${o.c ? ` class="${o.c}"` : ''}${o.d ? ` style="animation-delay:${o.d}ms"` : ''}>${esc(txt)}</text>`;
@@ -161,6 +165,7 @@ ${S} .ix-push{animation:${K}-push ${d(12)} linear both}
 ${S} .ix-bleed{animation:${K}-bleed ${d(2.4)} ${e} both}
 ${S} .ix-shimmer{animation:${K}-shimmer ${d(4)} ${e} infinite}
 ${S} .ix-scan{animation:${K}-scan ${d(6)} linear infinite}
+${S} .ix-flow{animation:${K}-flow ${d(1.2)} linear infinite}
 ${S} .ix-nudge{animation:${K}-nudge ${d(1.6)} ease-in-out infinite alternate}
 ${S} .ix-progress{transform-origin:left;animation:${K}-grow 12s linear infinite}
 @keyframes ${K}-draw{to{stroke-dashoffset:0}}
@@ -179,8 +184,10 @@ ${S} .ix-progress{transform-origin:left;animation:${K}-grow 12s linear infinite}
 @keyframes ${K}-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
 @keyframes ${K}-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
 @keyframes ${K}-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ${K}-flow{to{stroke-dashoffset:-48}}
 @keyframes ${K}-nudge{to{transform:translateX(18px)}}
 @keyframes ${K}-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){${S} svg *{animation:none}}
 `;
 }
+export { T, R, phone, note, esc };

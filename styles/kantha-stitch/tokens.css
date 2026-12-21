@@ -1,0 +1,48 @@
+.ix-style-kantha-stitch{--ix-ground:#f3ede2;--ix-ink:#26305c;--ix-accent:#e0644f;--ix-glow:#d9a23a;--ix-font-display:Lora,Georgia,serif;--ix-font-text:'Nunito','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.34,1.2,.64,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-kantha-stitch h1,.ix-style-kantha-stitch h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-kantha-stitch .ix-accent{color:var(--ix-accent)}
+.ix-style-kantha-stitch .ix-enter{animation:ix-kantha-stitch-enter 700ms var(--ix-ease) both}
+@keyframes ix-kantha-stitch-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-kantha-stitch .ix-enter{animation:none}}
+.ix-style-kantha-stitch .ix-enter,.ix-style-kantha-stitch .ix-pop,.ix-style-kantha-stitch .ix-stamp,.ix-style-kantha-stitch .ix-slam,.ix-style-kantha-stitch .ix-slide,.ix-style-kantha-stitch .ix-flip,.ix-style-kantha-stitch .ix-snap,.ix-style-kantha-stitch .ix-breathe,.ix-style-kantha-stitch .ix-swell,.ix-style-kantha-stitch .ix-drift,.ix-style-kantha-stitch .ix-bloom,.ix-style-kantha-stitch .ix-sway,.ix-style-kantha-stitch .ix-push,.ix-style-kantha-stitch .ix-bleed,.ix-style-kantha-stitch .ix-nudge,.ix-style-kantha-stitch .ix-progress,.ix-style-kantha-stitch .ix-travel,.ix-style-kantha-stitch .ix-shimmer,.ix-style-kantha-stitch .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-kantha-stitch .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-kantha-stitch-draw 1760ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-late{animation-delay:990ms}
+.ix-style-kantha-stitch .ix-pop,.ix-style-kantha-stitch .ix-stamp{animation:ix-kantha-stitch-pop 660ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-slam{animation:ix-kantha-stitch-slam 385ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-slide{animation:ix-kantha-stitch-slide 880ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-flip{animation:ix-kantha-stitch-flip 550ms steps(4) both}
+.ix-style-kantha-stitch .ix-type{animation:ix-kantha-stitch-type 550ms steps(6) both}
+.ix-style-kantha-stitch .ix-snap{animation:ix-kantha-stitch-pop 330ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-travel{animation:ix-kantha-stitch-travel 2640ms cubic-bezier(.34,1.2,.64,1) infinite}
+.ix-style-kantha-stitch .ix-pulse,.ix-style-kantha-stitch .ix-flicker{animation:ix-kantha-stitch-flicker 3300ms ease-in-out infinite}
+.ix-style-kantha-stitch .ix-blink{animation:ix-kantha-stitch-blink 1s steps(2) infinite}
+.ix-style-kantha-stitch .ix-breathe,.ix-style-kantha-stitch .ix-swell{animation:ix-kantha-stitch-breathe 6600ms ease-in-out infinite}
+.ix-style-kantha-stitch .ix-drift,.ix-style-kantha-stitch .ix-bloom{animation:ix-kantha-stitch-drift 15400ms ease-in-out infinite alternate}
+.ix-style-kantha-stitch .ix-sway{animation:ix-kantha-stitch-sway 5500ms ease-in-out infinite alternate}
+.ix-style-kantha-stitch .ix-push{animation:ix-kantha-stitch-push 13200ms linear both}
+.ix-style-kantha-stitch .ix-bleed{animation:ix-kantha-stitch-bleed 2640ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-shimmer{animation:ix-kantha-stitch-shimmer 4400ms cubic-bezier(.34,1.2,.64,1) infinite}
+.ix-style-kantha-stitch .ix-scan{animation:ix-kantha-stitch-scan 6600ms linear infinite}
+.ix-style-kantha-stitch .ix-flow{animation:ix-kantha-stitch-flow 1320ms linear infinite}
+.ix-style-kantha-stitch .ix-nudge{animation:ix-kantha-stitch-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-kantha-stitch .ix-progress{transform-origin:left;animation:ix-kantha-stitch-grow 12s linear infinite}
+@keyframes ix-kantha-stitch-draw{to{stroke-dashoffset:0}}
+@keyframes ix-kantha-stitch-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-kantha-stitch-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-kantha-stitch-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-kantha-stitch-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-kantha-stitch-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-kantha-stitch-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-kantha-stitch-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-kantha-stitch-blink{50%{opacity:0}}
+@keyframes ix-kantha-stitch-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-kantha-stitch-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-kantha-stitch-sway{to{transform:translateY(6px)}}
+@keyframes ix-kantha-stitch-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-kantha-stitch-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-kantha-stitch-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-kantha-stitch-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-kantha-stitch-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-kantha-stitch-nudge{to{transform:translateX(18px)}}
+@keyframes ix-kantha-stitch-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-kantha-stitch svg *{animation:none}}

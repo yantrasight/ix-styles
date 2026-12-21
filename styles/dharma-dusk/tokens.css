@@ -1,0 +1,48 @@
+.ix-style-dharma-dusk{--ix-ground:#120f2a;--ix-ink:#fbeedb;--ix-accent:#ffd98a;--ix-glow:#f2a34a;--ix-font-display:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-font-text:'Mukta','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-dharma-dusk h1,.ix-style-dharma-dusk h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-dharma-dusk .ix-accent{color:var(--ix-accent)}
+.ix-style-dharma-dusk .ix-enter{animation:ix-dharma-dusk-enter 700ms var(--ix-ease) both}
+@keyframes ix-dharma-dusk-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-dharma-dusk .ix-enter{animation:none}}
+.ix-style-dharma-dusk .ix-enter,.ix-style-dharma-dusk .ix-pop,.ix-style-dharma-dusk .ix-stamp,.ix-style-dharma-dusk .ix-slam,.ix-style-dharma-dusk .ix-slide,.ix-style-dharma-dusk .ix-flip,.ix-style-dharma-dusk .ix-snap,.ix-style-dharma-dusk .ix-breathe,.ix-style-dharma-dusk .ix-swell,.ix-style-dharma-dusk .ix-drift,.ix-style-dharma-dusk .ix-bloom,.ix-style-dharma-dusk .ix-sway,.ix-style-dharma-dusk .ix-push,.ix-style-dharma-dusk .ix-bleed,.ix-style-dharma-dusk .ix-nudge,.ix-style-dharma-dusk .ix-progress,.ix-style-dharma-dusk .ix-travel,.ix-style-dharma-dusk .ix-shimmer,.ix-style-dharma-dusk .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-dharma-dusk .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-dharma-dusk-draw 2400ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-dharma-dusk .ix-late{animation-delay:1350ms}
+.ix-style-dharma-dusk .ix-pop,.ix-style-dharma-dusk .ix-stamp{animation:ix-dharma-dusk-pop 900ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-dharma-dusk .ix-slam{animation:ix-dharma-dusk-slam 525ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-dharma-dusk .ix-slide{animation:ix-dharma-dusk-slide 1200ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-dharma-dusk .ix-flip{animation:ix-dharma-dusk-flip 750ms steps(4) both}
+.ix-style-dharma-dusk .ix-type{animation:ix-dharma-dusk-type 750ms steps(6) both}
+.ix-style-dharma-dusk .ix-snap{animation:ix-dharma-dusk-pop 450ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-dharma-dusk .ix-travel{animation:ix-dharma-dusk-travel 3600ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-dharma-dusk .ix-pulse,.ix-style-dharma-dusk .ix-flicker{animation:ix-dharma-dusk-flicker 4500ms ease-in-out infinite}
+.ix-style-dharma-dusk .ix-blink{animation:ix-dharma-dusk-blink 1s steps(2) infinite}
+.ix-style-dharma-dusk .ix-breathe,.ix-style-dharma-dusk .ix-swell{animation:ix-dharma-dusk-breathe 9000ms ease-in-out infinite}
+.ix-style-dharma-dusk .ix-drift,.ix-style-dharma-dusk .ix-bloom{animation:ix-dharma-dusk-drift 21000ms ease-in-out infinite alternate}
+.ix-style-dharma-dusk .ix-sway{animation:ix-dharma-dusk-sway 7500ms ease-in-out infinite alternate}
+.ix-style-dharma-dusk .ix-push{animation:ix-dharma-dusk-push 18000ms linear both}
+.ix-style-dharma-dusk .ix-bleed{animation:ix-dharma-dusk-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-dharma-dusk .ix-shimmer{animation:ix-dharma-dusk-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-dharma-dusk .ix-scan{animation:ix-dharma-dusk-scan 9000ms linear infinite}
+.ix-style-dharma-dusk .ix-flow{animation:ix-dharma-dusk-flow 1800ms linear infinite}
+.ix-style-dharma-dusk .ix-nudge{animation:ix-dharma-dusk-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-dharma-dusk .ix-progress{transform-origin:left;animation:ix-dharma-dusk-grow 12s linear infinite}
+@keyframes ix-dharma-dusk-draw{to{stroke-dashoffset:0}}
+@keyframes ix-dharma-dusk-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-dharma-dusk-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-dharma-dusk-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-dharma-dusk-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-dharma-dusk-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-dharma-dusk-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-dharma-dusk-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-dharma-dusk-blink{50%{opacity:0}}
+@keyframes ix-dharma-dusk-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-dharma-dusk-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-dharma-dusk-sway{to{transform:translateY(6px)}}
+@keyframes ix-dharma-dusk-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-dharma-dusk-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-dharma-dusk-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-dharma-dusk-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-dharma-dusk-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-dharma-dusk-nudge{to{transform:translateX(18px)}}
+@keyframes ix-dharma-dusk-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-dharma-dusk svg *{animation:none}}

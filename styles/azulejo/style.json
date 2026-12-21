@@ -1,0 +1,50 @@
+{
+  "id": "azulejo",
+  "name": "Azulejo",
+  "aka": [
+    "portuguese-tile",
+    "mediterranean"
+  ],
+  "uses": [
+    "Destination wedding",
+    "Travel story",
+    "Restaurant"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "portugal",
+    "mediterranean",
+    "tile",
+    "wedding"
+  ],
+  "summary": "Tiles lay around the border, a sun rises, text appears on the white panel.",
+  "palette": {
+    "ground": "#f7f4ee",
+    "ink": "#12285c",
+    "accent": "#1f4fb0",
+    "glow": "#e3b23c"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "calm"
+  },
+  "avoid": "Tiles behind text; extra colours.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "brutalist-raw",
+  "name": "Brutalist Raw",
+  "aka": [
+    "brutalism",
+    "neo-brutalism"
+  ],
+  "uses": [
+    "Portfolio",
+    "Developer intro",
+    "Studio site"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "identity",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "world",
+    "web",
+    "raw",
+    "portfolio",
+    "mono"
+  ],
+  "summary": "Blocks appear instantly with hard cuts, a cursor blinks, the index number is huge.",
+  "palette": {
+    "ground": "#e9e9e4",
+    "ink": "#000000",
+    "accent": "#0047ff",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Space Mono",
+    "text": "Space Mono",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(0,0,1,1)",
+    "tempo": "abrupt"
+  },
+  "avoid": "Soft shadows; rounded corners.",
+  "requires": {
+    "ix": "0.3"
+  }
+}
