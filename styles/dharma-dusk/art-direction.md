@@ -10,7 +10,7 @@ Not a temple wallpaper. One scene per slide, the line work thin and gold, the sk
 Ground #120f2a, ink #fbeedb, accent #ffd98a, glow #f2a34a. Indigo-to-saffron sky ground, warm cream ink, gold accent for lines, sun glow behind the hero. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Cormorant Garamond, text Mukta, both OFL, so bundle the files in the deck. A classical serif for titles with a Devanagari line above it, a calm sans for text.
+Display Cormorant Garamond, text Mukta, both OFL and bundled with the style, so they show offline. A classical serif for titles with a Devanagari line above it, a calm sans for text.
 
 ## Motion
 Curve cubic-bezier(.33,0,.15,1), slow tempo. The sun glows up, the mandala turns very slowly, the halo rays breathe, dust drifts sideways. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

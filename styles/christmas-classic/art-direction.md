@@ -10,7 +10,7 @@ Not a cartoon Santa sheet. Calm, traditional and warm.
 Ground #133a2b, ink #f8f1e4, accent #c8102e, glow #e3b04b. Evergreen ground, cream ink, berry red and gold. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Playfair Display, text Lora, both OFL, so bundle the files in the deck. A classic serif for the greeting, a book serif for the message.
+Display Playfair Display, text Lora, both OFL and bundled with the style, so they show offline. A classic serif for the greeting, a book serif for the message.
 
 ## Motion
 Curve cubic-bezier(.33,0,.15,1), slow tempo. Snow drifts down, the star shimmers once, the ribbon draws. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

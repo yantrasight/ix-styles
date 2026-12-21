@@ -10,7 +10,7 @@ Not a template with icons and cards. Shadows, gradients and pictograms make it l
 Ground #f6f1e7, ink #1c1b19, accent #b3402a, no glow. Warm paper ground, near-black ink, one brick red for a rule, a number or a single word per slide. No glow. Large areas of empty paper are part of the design. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Fraunces, text Inter, both OFL, so bundle the files in the deck. A high-contrast serif for headlines with real size jumps, a neutral sans for body at a generous measure of about 60 characters. Numbers in the serif, tabular where possible.
+Display Fraunces, text Inter, both OFL and bundled with the style, so they show offline. A high-contrast serif for headlines with real size jumps, a neutral sans for body at a generous measure of about 60 characters. Numbers in the serif, tabular where possible.
 
 ## Motion
 Curve cubic-bezier(.33,0,.15,1), slow tempo. Slow and settled. Rules draw across in 0.9 s, headlines rise a few pixels into place over 0.8 s, body fades in after. Holds are long; the reader should never feel chased. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

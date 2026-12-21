@@ -10,7 +10,7 @@ Not a landscape slide squeezed into a tall frame. Do not use small text, thin we
 Ground #101010, ink #ffffff, accent #ffdd00, no glow. Black ground, white ink, a single yellow accent used on one word or number per caption. No second accent. Ink on ground is far above 4.5:1 so captions stay readable over footage with a dark scrim. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Anton, text Inter, both OFL, so bundle the files in the deck. A heavy condensed display face for captions, set at 90 to 140 px on a 1080 wide frame, two to four words per line, centred. A plain sans for small credits. Keep the safe zone: nothing important in the top 12 and bottom 20 percent.
+Display Anton, text Inter, both OFL and bundled with the style, so they show offline. A heavy condensed display face for captions, set at 90 to 140 px on a 1080 wide frame, two to four words per line, centred. A plain sans for small credits. Keep the safe zone: nothing important in the top 12 and bottom 20 percent.
 
 ## Motion
 Curve cubic-bezier(.2,.9,.3,1.2), fast tempo. Snap. Words land on the beat in 120 to 200 ms with a small overshoot, the accent word lands last and holds. Cut or swap the caption every 1.5 to 2.5 s. A progress bar fills along the bottom edge across the whole clip. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

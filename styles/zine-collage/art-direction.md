@@ -10,7 +10,7 @@ Not a mess. One headline, a clear order of pieces.
 Ground #efece4, ink #111111, accent #e63b2e, glow #ffe14d. Newsprint ground, black ink, red accent, yellow highlighter. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Anton, text Courier Prime, both OFL, so bundle the files in the deck. A heavy condensed sans mixed with a typewriter face.
+Display Anton, text Courier Prime, both OFL and bundled with the style, so they show offline. A heavy condensed sans mixed with a typewriter face.
 
 ## Motion
 Curve cubic-bezier(.3,1.3,.5,1), punchy tempo. Pieces slap on with a small rotation, tape stretches, highlighter swipes. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

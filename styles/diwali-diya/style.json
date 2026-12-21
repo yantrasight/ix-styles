@@ -35,7 +35,7 @@
   "fonts": {
     "display": "Yatra One",
     "text": "Mukta",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.4,0,.2,1)",

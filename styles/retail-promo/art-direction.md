@@ -10,7 +10,7 @@ Not a catalogue. One offer per screen, readable in two seconds while walking pas
 Ground #c8001f, ink #ffffff, accent #ffe14d, no glow. Signal red ground, white ink, yellow stamp for the number. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Archivo Black, text Archivo, both OFL, so bundle the files in the deck. A heavy condensed sans for the offer, a plain sans for small print.
+Display Archivo Black, text Archivo, both OFL and bundled with the style, so they show offline. A heavy condensed sans for the offer, a plain sans for small print.
 
 ## Motion
 Curve cubic-bezier(.2,.9,.3,1.2), fast tempo. The offer slams in, the stamp spins and lands, the screen holds, then resets. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

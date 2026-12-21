@@ -10,7 +10,7 @@ Not a dark moody clip and not a sticker pile. Avoid emoji walls, outlines on eve
 Ground #f7f5f0, ink #141414, accent #0a5bd8, no glow. Warm white ground, near-black ink, one blue accent for underlines, boxes and the key word. The ground can become a rounded card over footage so contrast holds on any background. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Montserrat, text Inter, both OFL, so bundle the files in the deck. A clean geometric sans in semibold for captions, 64 to 96 px on a 1080 wide frame, sentence case, up to two lines. Numbers get the heavier weight. Lower thirds sit above the bottom safe zone.
+Display Montserrat, text Inter, both OFL and bundled with the style, so they show offline. A clean geometric sans in semibold for captions, 64 to 96 px on a 1080 wide frame, sentence case, up to two lines. Numbers get the heavier weight. Lower thirds sit above the bottom safe zone.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), snappy tempo. Quiet and quick. Captions fade and rise 12 px in 250 ms, the blue marker draws under the key word in 300 ms, list items arrive one by one with the voice. Hold each caption for at least 1.2 s. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

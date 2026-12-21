@@ -10,7 +10,7 @@ Not random decoration. Truck art is organised in framed panels with a bold sloga
 Ground #0e5c4a, ink #fff7e0, accent #ffcc00, glow #ff3b7f. Deep green ground, cream ink, sunflower yellow accent, hot pink second colour. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Baloo 2, text Hind, both OFL, so bundle the files in the deck. A rounded heavy display face for slogans, a sans for details; slogans sit in a framed panel.
+Display Baloo 2, text Hind, both OFL and bundled with the style, so they show offline. A rounded heavy display face for slogans, a sans for details; slogans sit in a framed panel.
 
 ## Motion
 Curve cubic-bezier(.3,1.3,.5,1), playful tempo. Panels flip in, mirror trims sparkle, the slogan stamps last. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

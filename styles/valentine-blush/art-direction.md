@@ -10,7 +10,7 @@ Not a red heart overload. Soft and sweet.
 Ground #fff0f2, ink #4a1626, accent #e0315a, glow #ffb3c1. Blush ground, deep wine ink, rose red heart and a pale pink. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Playfair Display, text Lato, both OFL, so bundle the files in the deck. A romantic serif for the message, a light sans for details.
+Display Playfair Display, text Lato, both OFL and bundled with the style, so they show offline. A romantic serif for the message, a light sans for details.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), gentle tempo. The heart draws itself, small hearts float up, the message fades in. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

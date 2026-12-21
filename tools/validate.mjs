@@ -22,4 +22,12 @@ for (const [id, m] of Object.entries(meta)) {
 }
 for (const c of cats) if (!styles.includes(c.defaultStyle)) { console.error(`categories.json: default ${c.defaultStyle} for ${c.id} has no style folder`); bad++; }
 for (const s of styles) { const e = validateStyle(root, s, ids, Object.fromEntries(cats.map(c => [c.id, c.frames]))); if (e.length) { bad++; console.error(`FAIL ${s}\n  ` + e.join('\n  ')); } }
-console.log(`${styles.length} styles, ${bad} failing`); process.exit(bad ? 1 : 0);
+// Fonts: every family a style names is bundled, as real woff2 under the size cap, with its licence beside it.
+const fj = path.join(root, 'fonts', 'fonts.json'), fam = fs.existsSync(fj) ? JSON.parse(fs.readFileSync(fj, 'utf8')).families : {};
+for (const [id, m] of Object.entries(meta)) for (const k of ['display', 'text']) { const f = (m.fonts || {})[k]; if (f && !fam[f]) { console.error(`${id}: font ${f} is not in fonts/ (run node tools/fonts-fetch.mjs)`); bad++; } }
+for (const [f, m] of Object.entries(fam)) {
+  if (!['OFL-1.1', 'Apache-2.0', 'UFL-1.0'].includes(m.license)) { console.error(`font ${f}: licence ${m.license} is not allowed`); bad++; }
+  if (!fs.existsSync(path.join(root, 'fonts', m.slug, m.license === 'OFL-1.1' ? 'OFL.txt' : 'LICENSE.txt'))) { console.error(`font ${f}: licence file missing`); bad++; }
+  for (const x of m.faces) { const p = path.join(root, 'fonts', x.file); const b = fs.existsSync(p) ? fs.readFileSync(p) : null; if (!b || b.length > 400 * 1024 || b.subarray(0, 4).toString('latin1') !== 'wOF2') { console.error(`font ${f}: ${x.file} missing, too large or not woff2`); bad++; } }
+}
+console.log(`${styles.length} styles, ${Object.keys(fam).length} font families, ${bad} failing`); process.exit(bad ? 1 : 0);

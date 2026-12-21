@@ -10,7 +10,7 @@ Not clip-art stick people. Warli figures are two triangles joined at the waist a
 Ground #8a3b22, ink #fbf3e6, accent #f2c14e, no glow. Terracotta ground, rice-paste white for figures and text, one turmeric accent for the sun or a key word. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Kalam, text Hind, both OFL, so bundle the files in the deck. A handwritten, slightly rough face for titles, a sturdy sans for details, both in white.
+Display Kalam, text Hind, both OFL and bundled with the style, so they show offline. A handwritten, slightly rough face for titles, a sturdy sans for details, both in white.
 
 ## Motion
 Curve cubic-bezier(.34,1.2,.64,1), rhythmic tempo. Figures join a circle dance one by one, the tarpa player leads, then the whole ring turns slowly. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

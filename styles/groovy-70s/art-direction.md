@@ -10,7 +10,7 @@ Not a costume party. Use stripes and type with restraint.
 Ground #f7ead3, ink #3b2314, accent #e0601f, glow #e9a62b. Cream ground, chocolate ink, orange accent, mustard second colour. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Shrikhand, text Karla, both OFL, so bundle the files in the deck. A rounded heavy display, a warm sans for text.
+Display Shrikhand, text Karla, both OFL and bundled with the style, so they show offline. A rounded heavy display, a warm sans for text.
 
 ## Motion
 Curve cubic-bezier(.3,1.3,.5,1), bouncy tempo. Stripes slide in, type wobbles once, sun rises. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

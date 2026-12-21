@@ -37,7 +37,7 @@
   "fonts": {
     "display": "Abril Fatface",
     "text": "Hind",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.2,.9,.3,1.2)",

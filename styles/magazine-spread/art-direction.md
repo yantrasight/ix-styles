@@ -10,7 +10,7 @@ Not a blog post. The headline is the image; let it be enormous and let the colum
 Ground #f3eee6, ink #141414, accent #d1361f, no glow. Off-white stock ground, near-black ink, a single red for the kicker and rules. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Bodoni Moda, text Lora, both OFL, so bundle the files in the deck. A high-contrast didone for headlines, a readable serif for body text.
+Display Bodoni Moda, text Lora, both OFL and bundled with the style, so they show offline. A high-contrast didone for headlines, a readable serif for body text.
 
 ## Motion
 Curve cubic-bezier(.33,0,.15,1), slow tempo. The headline settles from a few pixels, rules draw, the drop cap fades in. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

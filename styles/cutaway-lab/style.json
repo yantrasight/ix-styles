@@ -37,7 +37,7 @@
   "fonts": {
     "display": "IBM Plex Sans",
     "text": "Source Serif 4",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.45,0,.25,1)",

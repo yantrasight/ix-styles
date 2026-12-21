@@ -10,7 +10,7 @@ Not a cowboy theme. Warm, handmade and relaxed.
 Ground #efe4d2, ink #3a2a1e, accent #8b5a2b, glow #6b7f4e. Kraft ground, dark wood ink, rust accent and olive leaves. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Playfair Display, text Karla, both OFL, so bundle the files in the deck. A slab or classic serif for names, a plain sans for details.
+Display Playfair Display, text Karla, both OFL and bundled with the style, so they show offline. A slab or classic serif for names, a plain sans for details.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), warm tempo. String lights twinkle, the wooden sign swings in, leaves settle. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

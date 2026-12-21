@@ -10,7 +10,7 @@ Not a slide deck about a person. It is the resume page itself, walked through in
 Ground #0b0d12, ink #f3ead8, accent #ff6a4d, no glow. Ink ground, warm paper-coloured text and one coral accent for the surname, the numbers, the lit nodes and the speaking ring. No second accent. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Poppins, text Poppins, both OFL, so bundle the files in the deck. One geometric sans: extra bold for the name and numbers, medium for everything else.
+Display Poppins, text Poppins, both OFL and bundled with the style, so they show offline. One geometric sans: extra bold for the name and numbers, medium for everything else.
 
 ## Motion
 Curve cubic-bezier(.22,1,.36,1), measured tempo. Unspoken parts stay nearly invisible; each lights up on its cue word, numbers count up, the experience rail grows, captions type along with the voice. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

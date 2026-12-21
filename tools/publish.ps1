@@ -20,7 +20,7 @@ node tools/build-seed.mjs; node tools/build-readme.mjs; node tools/build-gallery
 $site = Join-Path ([IO.Path]::GetTempPath()) ('ix-styles-site-' + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory $site | Out-Null
 foreach ($f in 'index.json','index.json.sig','seed.json','categories.json') { Copy-Item $f $site }
-Copy-Item gallery.html (Join-Path $site 'index.html'); Copy-Item styles (Join-Path $site 'styles') -Recurse; Copy-Item keys (Join-Path $site 'keys') -Recurse
+Copy-Item gallery.html (Join-Path $site 'index.html'); Copy-Item styles (Join-Path $site 'styles') -Recurse; Copy-Item keys (Join-Path $site 'keys') -Recurse; Copy-Item fonts (Join-Path $site 'fonts') -Recurse
 Copy-Item AGENTS.md, README.md, LICENSE $site; New-Item -ItemType File (Join-Path $site '.nojekyll') | Out-Null
 $origin = git remote get-url origin; $short = git rev-parse --short HEAD
 Push-Location $site

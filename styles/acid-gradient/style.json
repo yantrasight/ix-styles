@@ -35,7 +35,7 @@
   "fonts": {
     "display": "Unbounded",
     "text": "IBM Plex Mono",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.2,.9,.3,1.1)",

@@ -10,7 +10,7 @@ Not a rainbow gradient wallpaper. Flat colour, more than two glows or opaque hea
 Ground #0b1030, ink #eef2ff, accent #6ee7f9, glow #c084fc. Deep indigo ground, near-white ink, cyan as the guiding accent, violet as the second glow. Panels are translucent white at 8 to 14 percent with a hairline edge. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Sora, text Inter, both OFL, so bundle the files in the deck. A clean geometric display face for titles, a neutral sans for text. Keep titles to one or two lines; panels are the stage for body.
+Display Sora, text Inter, both OFL and bundled with the style, so they show offline. A clean geometric display face for titles, a neutral sans for text. Keep titles to one or two lines; panels are the stage for body.
 
 ## Motion
 Curve cubic-bezier(.22,1,.36,1), drift tempo. Drift. Panels float with slow parallax at three depths, refraction sweeps cross a panel once every 6 to 10 s, entrances ease out over 0.9 s with no overshoot. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

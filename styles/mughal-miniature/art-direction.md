@@ -10,7 +10,7 @@ Not a costume drama poster. The idiom is a framed page: wide decorated margin, s
 Ground #f3e6c4, ink #2b1d10, accent #2a6f5a, glow #c9952b. Burnished paper ground, deep brown ink, emerald accent, gold for margins and rules. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Amiri, text Lora, both OFL, so bundle the files in the deck. A classical serif with Persian flavour for titles, a book serif for text; titles sit in a gold cartouche.
+Display Amiri, text Lora, both OFL and bundled with the style, so they show offline. A classical serif with Persian flavour for titles, a book serif for text; titles sit in a gold cartouche.
 
 ## Motion
 Curve cubic-bezier(.33,0,.15,1), slow tempo. The margin illuminates first, the garden grows tile by tile, figures fade in last. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

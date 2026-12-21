@@ -10,7 +10,7 @@ Not a firework explosion. The flames are small and alive.
 Ground #1a0d2e, ink #fff1d6, accent #ffb43a, glow #ff6a3d. Indigo night ground, warm cream ink, flame orange and gold. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Yatra One, text Mukta, both OFL, so bundle the files in the deck. A Devanagari-friendly display face, a calm sans for the wish.
+Display Yatra One, text Mukta, both OFL and bundled with the style, so they show offline. A Devanagari-friendly display face, a calm sans for the wish.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), warm tempo. Flames flicker, the rangoli draws in dots, the wish fades up. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

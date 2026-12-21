@@ -10,7 +10,7 @@ Not a turkey cartoon. Leaves and warmth carry it.
 Ground #f6ead7, ink #3d2314, accent #c4561d, glow #d99a2b. Cream ground, deep brown ink, burnt orange and mustard leaves. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Fraunces, text Karla, both OFL, so bundle the files in the deck. A warm serif for the title, a friendly sans for details.
+Display Fraunces, text Karla, both OFL and bundled with the style, so they show offline. A warm serif for the title, a friendly sans for details.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), warm tempo. Leaves drift down, the wreath draws in, the text settles. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

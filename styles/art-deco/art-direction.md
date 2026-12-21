@@ -10,7 +10,7 @@ Not Gatsby party clip art. Deco is geometry: fans, steps, parallel lines.
 Ground #0d1b1e, ink #efe3c4, accent #c9a24a, glow #2f6b6a. Deep teal ground, cream ink, gold accent for lines and frames. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Poiret One, text Josefin Sans, both OFL, so bundle the files in the deck. A thin geometric display face in capitals, a clean sans for text.
+Display Poiret One, text Josefin Sans, both OFL and bundled with the style, so they show offline. A thin geometric display face in capitals, a clean sans for text.
 
 ## Motion
 Curve cubic-bezier(.25,.1,.25,1), slow tempo. Gold lines draw from the centre outward, fans open, title rises. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

@@ -10,7 +10,7 @@ Not wallpaper. Flowers frame the text, never sit behind it.
 Ground #fdf7f4, ink #3c2a34, accent #d9708e, glow #6f9a6b. Blush-white ground, plum ink, rose pink and leaf green. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Playfair Display, text Lato, both OFL, so bundle the files in the deck. A romantic serif for names, a clean sans for details.
+Display Playfair Display, text Lato, both OFL and bundled with the style, so they show offline. A romantic serif for names, a clean sans for details.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), gentle tempo. Blooms open one by one, petals drift, the names fade up. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

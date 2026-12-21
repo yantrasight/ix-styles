@@ -1,0 +1,1304 @@
+{
+  "format": "ix-styles-fonts/1",
+  "families": {
+    "Abril Fatface": {
+      "slug": "abrilfatface",
+      "license": "OFL-1.1",
+      "designer": "TypeTogether",
+      "copyright": "Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com info@type-together.com), with Reserved Font Names \\",
+      "source": "https://fonts.google.com/specimen/Abril+Fatface",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "abrilfatface/latin-400.woff2"
+        }
+      ]
+    },
+    "Amiri": {
+      "slug": "amiri",
+      "license": "OFL-1.1",
+      "designer": "Khaled Hosny, Sebastian Kosch",
+      "copyright": "Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).",
+      "source": "https://fonts.google.com/specimen/Amiri",
+      "faces": [
+        {
+          "subset": "arabic",
+          "weight": 400,
+          "range": "U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1",
+          "file": "amiri/arabic-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "amiri/latin-400.woff2"
+        },
+        {
+          "subset": "arabic",
+          "weight": 700,
+          "range": "U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1",
+          "file": "amiri/arabic-700.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "amiri/latin-700.woff2"
+        }
+      ]
+    },
+    "Anton": {
+      "slug": "anton",
+      "license": "OFL-1.1",
+      "designer": "Vernon Adams",
+      "copyright": "Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)",
+      "source": "https://fonts.google.com/specimen/Anton",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "anton/latin-400.woff2"
+        }
+      ]
+    },
+    "Archivo": {
+      "slug": "archivo",
+      "license": "OFL-1.1",
+      "designer": "Omnibus-Type",
+      "copyright": "Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)",
+      "source": "https://fonts.google.com/specimen/Archivo",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "archivo/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "archivo/latin-400.woff2"
+        }
+      ]
+    },
+    "Archivo Black": {
+      "slug": "archivoblack",
+      "license": "OFL-1.1",
+      "designer": "Omnibus-Type",
+      "copyright": "Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)",
+      "source": "https://fonts.google.com/specimen/Archivo+Black",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "archivoblack/latin-400.woff2"
+        }
+      ]
+    },
+    "Atkinson Hyperlegible": {
+      "slug": "atkinsonhyperlegible",
+      "license": "OFL-1.1",
+      "designer": "Braille Institute, Applied Design Works, Elliott Scott, Megan Eiswerth, Linus Boman, Theodore Petrosky",
+      "copyright": "Copyright 2020 Braille Institute of America, Inc.",
+      "source": "https://fonts.google.com/specimen/Atkinson+Hyperlegible",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "atkinsonhyperlegible/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "atkinsonhyperlegible/latin-700.woff2"
+        }
+      ]
+    },
+    "Baloo 2": {
+      "slug": "baloo2",
+      "license": "OFL-1.1",
+      "designer": "Ek Type",
+      "copyright": "Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)",
+      "source": "https://fonts.google.com/specimen/Baloo+2",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "baloo2/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "baloo2/latin-400.woff2"
+        },
+        {
+          "subset": "devanagari",
+          "weight": 700,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "baloo2/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "baloo2/latin-400.woff2"
+        }
+      ]
+    },
+    "Bebas Neue": {
+      "slug": "bebasneue",
+      "license": "OFL-1.1",
+      "designer": "Ryoichi Tsunekawa",
+      "copyright": "Copyright 2019 The Bebas Neue Project Authors (https://github.com/dharmatype/Bebas-Neue)",
+      "source": "https://fonts.google.com/specimen/Bebas+Neue",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "bebasneue/latin-400.woff2"
+        }
+      ]
+    },
+    "Bitter": {
+      "slug": "bitter",
+      "license": "OFL-1.1",
+      "designer": "Sol Matas",
+      "copyright": "Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)",
+      "source": "https://fonts.google.com/specimen/Bitter",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "bitter/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "bitter/latin-400.woff2"
+        }
+      ]
+    },
+    "Bodoni Moda": {
+      "slug": "bodonimoda",
+      "license": "OFL-1.1",
+      "designer": "Owen Earl",
+      "copyright": "Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)",
+      "source": "https://fonts.google.com/specimen/Bodoni+Moda",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "bodonimoda/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "bodonimoda/latin-400.woff2"
+        }
+      ]
+    },
+    "Bricolage Grotesque": {
+      "slug": "bricolagegrotesque",
+      "license": "OFL-1.1",
+      "designer": "Mathieu Triay",
+      "copyright": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)",
+      "source": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "bricolagegrotesque/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "bricolagegrotesque/latin-400.woff2"
+        }
+      ]
+    },
+    "Caveat": {
+      "slug": "caveat",
+      "license": "OFL-1.1",
+      "designer": "Impallari Type",
+      "copyright": "Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
+      "source": "https://fonts.google.com/specimen/Caveat",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "caveat/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "caveat/latin-400.woff2"
+        }
+      ]
+    },
+    "Cinzel": {
+      "slug": "cinzel",
+      "license": "OFL-1.1",
+      "designer": "Natanael Gama",
+      "copyright": "Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)",
+      "source": "https://fonts.google.com/specimen/Cinzel",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "cinzel/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "cinzel/latin-400.woff2"
+        }
+      ]
+    },
+    "Cormorant Garamond": {
+      "slug": "cormorantgaramond",
+      "license": "OFL-1.1",
+      "designer": "Christian Thalmann",
+      "copyright": "Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)",
+      "source": "https://fonts.google.com/specimen/Cormorant+Garamond",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "cormorantgaramond/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "cormorantgaramond/latin-400.woff2"
+        }
+      ]
+    },
+    "Courier Prime": {
+      "slug": "courierprime",
+      "license": "OFL-1.1",
+      "designer": "Alan Dague-Greene",
+      "copyright": "Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime).",
+      "source": "https://fonts.google.com/specimen/Courier+Prime",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "courierprime/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "courierprime/latin-700.woff2"
+        }
+      ]
+    },
+    "DM Sans": {
+      "slug": "dmsans",
+      "license": "OFL-1.1",
+      "designer": "Colophon Foundry",
+      "copyright": "Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)",
+      "source": "https://fonts.google.com/specimen/DM+Sans",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "dmsans/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "dmsans/latin-400.woff2"
+        }
+      ]
+    },
+    "DM Serif Display": {
+      "slug": "dmserifdisplay",
+      "license": "OFL-1.1",
+      "designer": "Colophon Foundry",
+      "copyright": "Copyright 2014 - 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name \\'Source\\'. Copyright 2019 Google LLC.",
+      "source": "https://fonts.google.com/specimen/DM+Serif+Display",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "dmserifdisplay/latin-400.woff2"
+        }
+      ]
+    },
+    "EB Garamond": {
+      "slug": "ebgaramond",
+      "license": "OFL-1.1",
+      "designer": "Georg Duffner, Octavio Pardo",
+      "copyright": "Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)",
+      "source": "https://fonts.google.com/specimen/EB+Garamond",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "ebgaramond/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "ebgaramond/latin-400.woff2"
+        }
+      ]
+    },
+    "Fraunces": {
+      "slug": "fraunces",
+      "license": "OFL-1.1",
+      "designer": "Undercase Type, Phaedra Charles, Flavia Zimbardi",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "source": "https://fonts.google.com/specimen/Fraunces",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "fraunces/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "fraunces/latin-400.woff2"
+        }
+      ]
+    },
+    "Fredoka": {
+      "slug": "fredoka",
+      "license": "OFL-1.1",
+      "designer": "Milena Brandão, Hafontia",
+      "copyright": "Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)",
+      "source": "https://fonts.google.com/specimen/Fredoka",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "fredoka/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "fredoka/latin-400.woff2"
+        }
+      ]
+    },
+    "Gochi Hand": {
+      "slug": "gochihand",
+      "license": "OFL-1.1",
+      "designer": "HT Fonts",
+      "copyright": "Copyright (c) 2011, HT Fonts (www.htfonts.com info@htfonts.com), with Reserved Font Names \\",
+      "source": "https://fonts.google.com/specimen/Gochi+Hand",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "gochihand/latin-400.woff2"
+        }
+      ]
+    },
+    "Gotu": {
+      "slug": "gotu",
+      "license": "OFL-1.1",
+      "designer": "Ek Type",
+      "copyright": "Copyright (c) 2016, Ek Type. All rights reserved.",
+      "source": "https://fonts.google.com/specimen/Gotu",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "gotu/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "gotu/latin-400.woff2"
+        }
+      ]
+    },
+    "Hind": {
+      "slug": "hind",
+      "license": "OFL-1.1",
+      "designer": "Indian Type Foundry",
+      "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
+      "source": "https://fonts.google.com/specimen/Hind",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "hind/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "hind/latin-400.woff2"
+        },
+        {
+          "subset": "devanagari",
+          "weight": 700,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "hind/devanagari-700.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "hind/latin-700.woff2"
+        }
+      ]
+    },
+    "IBM Plex Mono": {
+      "slug": "ibmplexmono",
+      "license": "OFL-1.1",
+      "designer": "Mike Abbink, Bold Monday",
+      "copyright": "Copyright 2017 IBM Corp. All rights reserved.",
+      "source": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "ibmplexmono/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "ibmplexmono/latin-700.woff2"
+        }
+      ]
+    },
+    "IBM Plex Sans": {
+      "slug": "ibmplexsans",
+      "license": "OFL-1.1",
+      "designer": "Mike Abbink, Bold Monday",
+      "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+      "source": "https://fonts.google.com/specimen/IBM+Plex+Sans",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "ibmplexsans/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "ibmplexsans/latin-400.woff2"
+        }
+      ]
+    },
+    "IBM Plex Serif": {
+      "slug": "ibmplexserif",
+      "license": "OFL-1.1",
+      "designer": "Mike Abbink, Bold Monday",
+      "copyright": "Copyright 2020 IBM Corp. All rights reserved.",
+      "source": "https://fonts.google.com/specimen/IBM+Plex+Serif",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "ibmplexserif/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "ibmplexserif/latin-700.woff2"
+        }
+      ]
+    },
+    "Inter": {
+      "slug": "inter",
+      "license": "OFL-1.1",
+      "designer": "Rasmus Andersson",
+      "copyright": "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "source": "https://fonts.google.com/specimen/Inter",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "inter/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "inter/latin-400.woff2"
+        }
+      ]
+    },
+    "JetBrains Mono": {
+      "slug": "jetbrainsmono",
+      "license": "OFL-1.1",
+      "designer": "JetBrains, Philipp Nurullin, Konstantin Bulenkov",
+      "copyright": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)",
+      "source": "https://fonts.google.com/specimen/JetBrains+Mono",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "jetbrainsmono/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "jetbrainsmono/latin-400.woff2"
+        }
+      ]
+    },
+    "Josefin Sans": {
+      "slug": "josefinsans",
+      "license": "OFL-1.1",
+      "designer": "Santiago Orozco",
+      "copyright": "Copyright 2010 The Josefin Sans Project Authors (https://github.com/ThomasJockin/JosefinSansFont-master), with Reserved Font Name \\",
+      "source": "https://fonts.google.com/specimen/Josefin+Sans",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "josefinsans/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "josefinsans/latin-400.woff2"
+        }
+      ]
+    },
+    "Jost": {
+      "slug": "jost",
+      "license": "OFL-1.1",
+      "designer": "Owen Earl",
+      "copyright": "Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)",
+      "source": "https://fonts.google.com/specimen/Jost",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "jost/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "jost/latin-400.woff2"
+        }
+      ]
+    },
+    "Kalam": {
+      "slug": "kalam",
+      "license": "OFL-1.1",
+      "designer": "Indian Type Foundry",
+      "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
+      "source": "https://fonts.google.com/specimen/Kalam",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "kalam/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "kalam/latin-400.woff2"
+        },
+        {
+          "subset": "devanagari",
+          "weight": 700,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "kalam/devanagari-700.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "kalam/latin-700.woff2"
+        }
+      ]
+    },
+    "Karla": {
+      "slug": "karla",
+      "license": "OFL-1.1",
+      "designer": "Jonny Pinhorn",
+      "copyright": "Copyright 2019 The Karla Project Authors (https://github.com/googlefonts/karla)",
+      "source": "https://fonts.google.com/specimen/Karla",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "karla/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "karla/latin-400.woff2"
+        }
+      ]
+    },
+    "Lato": {
+      "slug": "lato",
+      "license": "OFL-1.1",
+      "designer": "Łukasz Dziedzic",
+      "copyright": "Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \\",
+      "source": "https://fonts.google.com/specimen/Lato",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "lato/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "lato/latin-700.woff2"
+        }
+      ]
+    },
+    "Limelight": {
+      "slug": "limelight",
+      "license": "OFL-1.1",
+      "designer": "Nicole Fally, Sorkin Type",
+      "copyright": "Copyright (c) 2010 by Sorkin Type Co (eben@eyebytes.com) with Reserved Font Name Limelight. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "source": "https://fonts.google.com/specimen/Limelight",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "limelight/latin-400.woff2"
+        }
+      ]
+    },
+    "Lora": {
+      "slug": "lora",
+      "license": "OFL-1.1",
+      "designer": "Cyreal",
+      "copyright": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \\",
+      "source": "https://fonts.google.com/specimen/Lora",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "lora/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "lora/latin-400.woff2"
+        }
+      ]
+    },
+    "Manrope": {
+      "slug": "manrope",
+      "license": "OFL-1.1",
+      "designer": "Mikhail Sharanda",
+      "copyright": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+      "source": "https://fonts.google.com/specimen/Manrope",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "manrope/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "manrope/latin-400.woff2"
+        }
+      ]
+    },
+    "Marcellus": {
+      "slug": "marcellus",
+      "license": "OFL-1.1",
+      "designer": "Astigmatic",
+      "copyright": "Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name \\",
+      "source": "https://fonts.google.com/specimen/Marcellus",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "marcellus/latin-400.woff2"
+        }
+      ]
+    },
+    "Montserrat": {
+      "slug": "montserrat",
+      "license": "OFL-1.1",
+      "designer": "Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly",
+      "copyright": "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)",
+      "source": "https://fonts.google.com/specimen/Montserrat",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "montserrat/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "montserrat/latin-400.woff2"
+        }
+      ]
+    },
+    "Mukta": {
+      "slug": "mukta",
+      "license": "OFL-1.1",
+      "designer": "Ek Type",
+      "copyright": "Copyright (c) 2014, Girish Dalvi, Ek Type. All rights reserved.",
+      "source": "https://fonts.google.com/specimen/Mukta",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "mukta/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "mukta/latin-400.woff2"
+        },
+        {
+          "subset": "devanagari",
+          "weight": 700,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "mukta/devanagari-700.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "mukta/latin-700.woff2"
+        }
+      ]
+    },
+    "Noto Sans": {
+      "slug": "notosans",
+      "license": "OFL-1.1",
+      "designer": "Google",
+      "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "source": "https://fonts.google.com/specimen/Noto+Sans",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "notosans/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "notosans/latin-400.woff2"
+        },
+        {
+          "subset": "devanagari",
+          "weight": 700,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "notosans/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "notosans/latin-400.woff2"
+        }
+      ]
+    },
+    "Noto Serif JP": {
+      "slug": "notoserifjp",
+      "license": "OFL-1.1",
+      "designer": "Google",
+      "copyright": "(c) 2017-2024 Adobe (http://www.adobe.com/).",
+      "source": "https://fonts.google.com/specimen/Noto+Serif+JP",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "notoserifjp/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "notoserifjp/latin-400.woff2"
+        }
+      ]
+    },
+    "Nunito": {
+      "slug": "nunito",
+      "license": "OFL-1.1",
+      "designer": "Vernon Adams, Cyreal, Jacques Le Bailly",
+      "copyright": "Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)",
+      "source": "https://fonts.google.com/specimen/Nunito",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "nunito/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "nunito/latin-400.woff2"
+        }
+      ]
+    },
+    "Nunito Sans": {
+      "slug": "nunitosans",
+      "license": "OFL-1.1",
+      "designer": "Vernon Adams, Jacques Le Bailly, Manvel Shmavonyan, Alexei Vanyashin",
+      "copyright": "Copyright 2016 The Nunito Sans Project Authors (https://github.com/Fonthausen/NunitoSans)",
+      "source": "https://fonts.google.com/specimen/Nunito+Sans",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "nunitosans/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "nunitosans/latin-400.woff2"
+        }
+      ]
+    },
+    "Overpass": {
+      "slug": "overpass",
+      "license": "OFL-1.1",
+      "designer": "Delve Withrington, Dave Bailey, Thomas Jockin",
+      "copyright": "Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)",
+      "source": "https://fonts.google.com/specimen/Overpass",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "overpass/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "overpass/latin-400.woff2"
+        }
+      ]
+    },
+    "Patrick Hand": {
+      "slug": "patrickhand",
+      "license": "OFL-1.1",
+      "designer": "Patrick Wagesreiter",
+      "copyright": "Copyright (c) 2010-2012 Patrick Wagesreiter (mail@patrickwagesreiter.at)",
+      "source": "https://fonts.google.com/specimen/Patrick+Hand",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "patrickhand/latin-400.woff2"
+        }
+      ]
+    },
+    "Playfair Display": {
+      "slug": "playfairdisplay",
+      "license": "OFL-1.1",
+      "designer": "Claus Eggers Sørensen",
+      "copyright": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \\",
+      "source": "https://fonts.google.com/specimen/Playfair+Display",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "playfairdisplay/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "playfairdisplay/latin-400.woff2"
+        }
+      ]
+    },
+    "Poiret One": {
+      "slug": "poiretone",
+      "license": "OFL-1.1",
+      "designer": "Denis Masharov",
+      "copyright": "Copyright 2011 The Poiret One Project Authors (https://github.com/alexeiva/poiretone)",
+      "source": "https://fonts.google.com/specimen/Poiret+One",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "poiretone/latin-400.woff2"
+        }
+      ]
+    },
+    "Poppins": {
+      "slug": "poppins",
+      "license": "OFL-1.1",
+      "designer": "Indian Type Foundry, Jonny Pinhorn, Ninad Kale",
+      "copyright": "Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)",
+      "source": "https://fonts.google.com/specimen/Poppins",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "poppins/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "poppins/latin-400.woff2"
+        },
+        {
+          "subset": "devanagari",
+          "weight": 700,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "poppins/devanagari-700.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "poppins/latin-700.woff2"
+        }
+      ]
+    },
+    "Quicksand": {
+      "slug": "quicksand",
+      "license": "OFL-1.1",
+      "designer": "Andrew Paglinawan",
+      "copyright": "Copyright 2019 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily.git), with Reserved Font Name \\",
+      "source": "https://fonts.google.com/specimen/Quicksand",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "quicksand/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "quicksand/latin-400.woff2"
+        }
+      ]
+    },
+    "Righteous": {
+      "slug": "righteous",
+      "license": "OFL-1.1",
+      "designer": "Astigmatic",
+      "copyright": "Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name \\",
+      "source": "https://fonts.google.com/specimen/Righteous",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "righteous/latin-400.woff2"
+        }
+      ]
+    },
+    "Rozha One": {
+      "slug": "rozhaone",
+      "license": "OFL-1.1",
+      "designer": "Indian Type Foundry",
+      "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
+      "source": "https://fonts.google.com/specimen/Rozha+One",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "rozhaone/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "rozhaone/latin-400.woff2"
+        }
+      ]
+    },
+    "Rubik": {
+      "slug": "rubik",
+      "license": "OFL-1.1",
+      "designer": "Hubert and Fischer, Meir Sadan, Cyreal, Daniel Grumer, Omaima Dajani",
+      "copyright": "Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)",
+      "source": "https://fonts.google.com/specimen/Rubik",
+      "faces": [
+        {
+          "subset": "arabic",
+          "weight": 400,
+          "range": "U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1",
+          "file": "rubik/arabic-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "rubik/latin-400.woff2"
+        },
+        {
+          "subset": "arabic",
+          "weight": 700,
+          "range": "U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1",
+          "file": "rubik/arabic-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "rubik/latin-400.woff2"
+        }
+      ]
+    },
+    "Share Tech Mono": {
+      "slug": "sharetechmono",
+      "license": "OFL-1.1",
+      "designer": "Carrois Apostrophe",
+      "copyright": "Copyright (c) 2012, Carrois Type Design, Ralph du Carrois (www.carrois.com post@carrois.com), with Reserved Font Name \\'Share\\'",
+      "source": "https://fonts.google.com/specimen/Share+Tech+Mono",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "sharetechmono/latin-400.woff2"
+        }
+      ]
+    },
+    "Shippori Mincho": {
+      "slug": "shipporimincho",
+      "license": "OFL-1.1",
+      "designer": "FONTDASU",
+      "copyright": "Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)",
+      "source": "https://fonts.google.com/specimen/Shippori+Mincho",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "shipporimincho/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "shipporimincho/latin-700.woff2"
+        }
+      ]
+    },
+    "Shrikhand": {
+      "slug": "shrikhand",
+      "license": "OFL-1.1",
+      "designer": "Jonny Pinhorn",
+      "copyright": "Copyright (c) 2015 Jonny Pinhorn (jonpinhorn.typedesign@gmail.com)",
+      "source": "https://fonts.google.com/specimen/Shrikhand",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "shrikhand/latin-400.woff2"
+        }
+      ]
+    },
+    "Sora": {
+      "slug": "sora",
+      "license": "OFL-1.1",
+      "designer": "Jonathan Barnbrook, Julián Moncada",
+      "copyright": "Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)",
+      "source": "https://fonts.google.com/specimen/Sora",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "sora/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "sora/latin-400.woff2"
+        }
+      ]
+    },
+    "Source Serif 4": {
+      "slug": "sourceserif4",
+      "license": "OFL-1.1",
+      "designer": "Frank Grießhammer",
+      "copyright": "© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+      "source": "https://fonts.google.com/specimen/Source+Serif+4",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "sourceserif4/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "sourceserif4/latin-400.woff2"
+        }
+      ]
+    },
+    "Space Mono": {
+      "slug": "spacemono",
+      "license": "OFL-1.1",
+      "designer": "Colophon Foundry",
+      "copyright": "Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)",
+      "source": "https://fonts.google.com/specimen/Space+Mono",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "spacemono/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "spacemono/latin-700.woff2"
+        }
+      ]
+    },
+    "Unbounded": {
+      "slug": "unbounded",
+      "license": "OFL-1.1",
+      "designer": "NaN",
+      "copyright": "Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)",
+      "source": "https://fonts.google.com/specimen/Unbounded",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "unbounded/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "unbounded/latin-400.woff2"
+        }
+      ]
+    },
+    "Work Sans": {
+      "slug": "worksans",
+      "license": "OFL-1.1",
+      "designer": "Wei Huang",
+      "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)",
+      "source": "https://fonts.google.com/specimen/Work+Sans",
+      "faces": [
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "worksans/latin-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 700,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "worksans/latin-400.woff2"
+        }
+      ]
+    },
+    "Yatra One": {
+      "slug": "yatraone",
+      "license": "OFL-1.1",
+      "designer": "Catherine Leigh Schmidt",
+      "copyright": "Copyright 2014 The Yatra Project Authors.",
+      "source": "https://fonts.google.com/specimen/Yatra+One",
+      "faces": [
+        {
+          "subset": "devanagari",
+          "weight": 400,
+          "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A",
+          "file": "yatraone/devanagari-400.woff2"
+        },
+        {
+          "subset": "latin",
+          "weight": 400,
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+          "file": "yatraone/latin-400.woff2"
+        }
+      ]
+    }
+  }
+}

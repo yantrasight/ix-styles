@@ -10,7 +10,7 @@ Not retro kitsch. Keep a clean grid with playful shapes as accents.
 Ground #f1e6cf, ink #2b2a26, accent #c9561f, glow #2b7a78. Cream ground, charcoal ink, burnt orange accent, teal second colour. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Josefin Sans, text Karla, both OFL, so bundle the files in the deck. A geometric sans for titles, a friendly sans for text.
+Display Josefin Sans, text Karla, both OFL and bundled with the style, so they show offline. A geometric sans for titles, a friendly sans for text.
 
 ## Motion
 Curve cubic-bezier(.3,1.1,.5,1), swing tempo. Shapes swing in on arcs, starbursts twinkle, panels slide. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

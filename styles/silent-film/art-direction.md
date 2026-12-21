@@ -10,7 +10,7 @@ Not a sepia filter. Use title cards with a frame and short lines.
 Ground #0b0b0b, ink #f0ead6, accent #d9c79e, no glow. Black ground, cream ink, pale gold accent for frames. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Limelight, text EB Garamond, both OFL, so bundle the files in the deck. A decorative deco display face for cards, a book serif for text.
+Display Limelight, text EB Garamond, both OFL and bundled with the style, so they show offline. A decorative deco display face for cards, a book serif for text.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), measured tempo. Iris opens, card fades in, gentle flicker. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

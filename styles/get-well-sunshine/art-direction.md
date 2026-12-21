@@ -10,7 +10,7 @@ Not a hospital card. No pills, no thermometers.
 Ground #fffbe8, ink #2d3142, accent #f4a300, glow #7cc6d6. Soft lemon ground, slate ink, warm sun and sky-blue clouds. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Fredoka, text Nunito, both OFL, so bundle the files in the deck. A rounded friendly display face, a soft sans for the note.
+Display Fredoka, text Nunito, both OFL and bundled with the style, so they show offline. A rounded friendly display face, a soft sans for the note.
 
 ## Motion
 Curve cubic-bezier(.34,1.4,.64,1), gentle tempo. The sun rises and breathes, clouds drift, the message settles. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

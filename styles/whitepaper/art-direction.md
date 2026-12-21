@@ -10,7 +10,7 @@ Not a slide deck pasted into pages. Numbered headings and captions carry the str
 Ground #ffffff, ink #1a2433, accent #2a5bd7, glow #e8eefc. White ground, ink-navy text, a single blue for links, figure strokes and the callout edge. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display IBM Plex Serif, text IBM Plex Sans, both OFL, so bundle the files in the deck. A serif for headings, a clear sans for body, figures and captions.
+Display IBM Plex Serif, text IBM Plex Sans, both OFL and bundled with the style, so they show offline. A serif for headings, a clear sans for body, figures and captions.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), calm tempo. Figures draw in line by line, the callout slides in last. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

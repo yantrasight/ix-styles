@@ -10,7 +10,7 @@ Not a random shape pile. Shapes carry the layout; type aligns to them.
 Ground #f2ede3, ink #111111, accent #d9281b, glow #1d4fa0. Paper ground, black ink, red accent, blue second colour, yellow used once. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Jost, text Jost, both OFL, so bundle the files in the deck. A geometric sans throughout, bold for titles, set flush left.
+Display Jost, text Jost, both OFL and bundled with the style, so they show offline. A geometric sans throughout, bold for titles, set flush left.
 
 ## Motion
 Curve cubic-bezier(.5,0,.1,1), exact tempo. Shapes slide in on straight paths, snap into place, type follows. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

@@ -10,7 +10,7 @@ Not glossy plastic. Matte, soft light, gentle shadows.
 Ground #efeafb, ink #33204a, accent #e8645a, glow #79d2b6. Pale lavender ground, deep plum ink, coral accent, mint second colour. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Nunito, text Nunito, both OFL, so bundle the files in the deck. A rounded sans throughout, bold for titles.
+Display Nunito, text Nunito, both OFL and bundled with the style, so they show offline. A rounded sans throughout, bold for titles.
 
 ## Motion
 Curve cubic-bezier(.3,1.4,.5,1), bouncy tempo. Shapes squash and stretch in, float gently, settle. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

@@ -10,7 +10,7 @@ Not a slide with stock icons. Everything looks drawn on the day.
 Ground #fbfaf6, ink #1f2430, accent #ff7a00, glow #3b82f6. Off-white ground, ink-black text, an orange marker for titles and arrows, a blue highlighter. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Caveat, text Nunito, both OFL, so bundle the files in the deck. A handwriting face for everything, a round sans only for small print.
+Display Caveat, text Nunito, both OFL and bundled with the style, so they show offline. A handwriting face for everything, a round sans only for small print.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), human tempo. Boxes draw themselves, arrows follow the voice, a banner pops, a face doodle wobbles. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.
