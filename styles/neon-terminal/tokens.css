@@ -1,6 +1,46 @@
-.ix-style-neon-terminal{--ix-ground:#05070a;--ix-ink:#c9f4d0;--ix-accent:#39ff88;--ix-glow:#0f5132;--ix-font-display:"JetBrains Mono",ui-monospace,Consolas,monospace;--ix-font-text:"JetBrains Mono",ui-monospace,Consolas,monospace;--ix-ease:cubic-bezier(.45,0,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-neon-terminal{--ix-ground:#05070a;--ix-ink:#c9f4d0;--ix-accent:#39ff88;--ix-glow:#0f5132;--ix-font-display:'JetBrains Mono',Consolas,'SF Mono',monospace;--ix-font-text:'JetBrains Mono',Consolas,'SF Mono',monospace;--ix-ease:cubic-bezier(.45,0,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-neon-terminal h1,.ix-style-neon-terminal h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-neon-terminal .ix-accent{color:var(--ix-accent)}
 .ix-style-neon-terminal .ix-enter{animation:ix-neon-terminal-enter 700ms var(--ix-ease) both}
 @keyframes ix-neon-terminal-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.ix-style-neon-terminal .ix-enter{animation:none}}
+.ix-style-neon-terminal .ix-enter,.ix-style-neon-terminal .ix-pop,.ix-style-neon-terminal .ix-stamp,.ix-style-neon-terminal .ix-slam,.ix-style-neon-terminal .ix-slide,.ix-style-neon-terminal .ix-flip,.ix-style-neon-terminal .ix-snap,.ix-style-neon-terminal .ix-breathe,.ix-style-neon-terminal .ix-swell,.ix-style-neon-terminal .ix-drift,.ix-style-neon-terminal .ix-bloom,.ix-style-neon-terminal .ix-sway,.ix-style-neon-terminal .ix-push,.ix-style-neon-terminal .ix-bleed,.ix-style-neon-terminal .ix-nudge,.ix-style-neon-terminal .ix-progress,.ix-style-neon-terminal .ix-travel,.ix-style-neon-terminal .ix-shimmer,.ix-style-neon-terminal .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-neon-terminal .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-neon-terminal-draw 1280ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-late{animation-delay:720ms}
+.ix-style-neon-terminal .ix-pop,.ix-style-neon-terminal .ix-stamp{animation:ix-neon-terminal-pop 480ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-slam{animation:ix-neon-terminal-slam 280ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-slide{animation:ix-neon-terminal-slide 640ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-flip{animation:ix-neon-terminal-flip 400ms steps(4) both}
+.ix-style-neon-terminal .ix-type{animation:ix-neon-terminal-type 400ms steps(6) both}
+.ix-style-neon-terminal .ix-snap{animation:ix-neon-terminal-pop 240ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-travel{animation:ix-neon-terminal-travel 1920ms cubic-bezier(.45,0,.25,1) infinite}
+.ix-style-neon-terminal .ix-pulse,.ix-style-neon-terminal .ix-flicker{animation:ix-neon-terminal-flicker 2400ms ease-in-out infinite}
+.ix-style-neon-terminal .ix-blink{animation:ix-neon-terminal-blink 1s steps(2) infinite}
+.ix-style-neon-terminal .ix-breathe,.ix-style-neon-terminal .ix-swell{animation:ix-neon-terminal-breathe 4800ms ease-in-out infinite}
+.ix-style-neon-terminal .ix-drift,.ix-style-neon-terminal .ix-bloom{animation:ix-neon-terminal-drift 11200ms ease-in-out infinite alternate}
+.ix-style-neon-terminal .ix-sway{animation:ix-neon-terminal-sway 4000ms ease-in-out infinite alternate}
+.ix-style-neon-terminal .ix-push{animation:ix-neon-terminal-push 9600ms linear both}
+.ix-style-neon-terminal .ix-bleed{animation:ix-neon-terminal-bleed 1920ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-shimmer{animation:ix-neon-terminal-shimmer 3200ms cubic-bezier(.45,0,.25,1) infinite}
+.ix-style-neon-terminal .ix-scan{animation:ix-neon-terminal-scan 4800ms linear infinite}
+.ix-style-neon-terminal .ix-nudge{animation:ix-neon-terminal-nudge 1280ms ease-in-out infinite alternate}
+.ix-style-neon-terminal .ix-progress{transform-origin:left;animation:ix-neon-terminal-grow 12s linear infinite}
+@keyframes ix-neon-terminal-draw{to{stroke-dashoffset:0}}
+@keyframes ix-neon-terminal-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-neon-terminal-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-neon-terminal-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-neon-terminal-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-neon-terminal-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-neon-terminal-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-neon-terminal-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-neon-terminal-blink{50%{opacity:0}}
+@keyframes ix-neon-terminal-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-neon-terminal-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-neon-terminal-sway{to{transform:translateY(6px)}}
+@keyframes ix-neon-terminal-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-neon-terminal-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-neon-terminal-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-neon-terminal-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-neon-terminal-nudge{to{transform:translateX(18px)}}
+@keyframes ix-neon-terminal-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-neon-terminal svg *{animation:none}}

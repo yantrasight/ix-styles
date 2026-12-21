@@ -1,5 +1,5 @@
 // One-off: writes the first ten styles (ported from the ImpressDeck skill's craft/styles.md, our own text).
-import C1 from './content.mjs'; import C2 from './content2.mjs'; import C3 from './content3.mjs'; const C = { ...C1, ...C2, ...C3 }; import { sample, stack } from './samples.mjs'; import fs from 'node:fs'; import path from 'node:path';
+import C1 from './content.mjs'; import C2 from './content2.mjs'; import C3 from './content3.mjs'; const C = { ...C1, ...C2, ...C3 }; import { ART, fam, motionCss } from './art.mjs'; import fs from 'node:fs'; import path from 'node:path';
 const SHORT = {"occasion":["heritage-ornate","marigold-festive","soft-pastel","luxe-minimal","storybook-paper"],"story-book":["storybook-paper","watercolor-dusk","paper-craft","soft-pastel","heritage-ornate"],"document":["editorial-quiet","swiss-grid","luxe-minimal","paper-craft"],"identity":["luxe-minimal","riso-duotone","editorial-quiet","cinematic-noir","glass-aurora"],"kiosk":["kiosk-bold","departure-board","glass-aurora","kinetic-type","neon-terminal"],"teach":["whiteboard-marker","soft-pastel","paper-craft","blueprint-night","neon-terminal"],"social":["shorts-punch","reel-sunset","caption-clean","kinetic-type"],"present":["blueprint-night","data-ledger","cinematic-noir","kinetic-type","glass-aurora","neon-terminal","editorial-quiet"]};
 const cats = [
   ['occasion', 'Occasion', 'Weddings, invitations, certificates, cards, celebrations.', 'heritage-ornate'],
@@ -46,13 +46,13 @@ for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,
     summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL (bundle the files in the deck media)' },
     motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
   fs.writeFileSync(path.join(d, 'style.json'), JSON.stringify(meta, null, 2) + '\n');
-  fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:${stack(disp)};--ix-font-text:${stack(text)};--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+  fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:${fam(disp)};--ix-font-text:${fam(text)};--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 ${scope} h1,${scope} h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 ${scope} .ix-accent{color:var(--ix-accent)}
 ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
 @keyframes ix-${id}-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){${scope} .ix-enter{animation:none}}
-`);
+` + motionCss(id, ease, tempo));
   const c = C[id]; const list = a => a.map(x => '- ' + x).join('\n');
   fs.writeFileSync(path.join(d, 'art-direction.md'), [
     `# ${name}`,
@@ -66,6 +66,8 @@ ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
     `## Pitfalls\n${list(c.pitfalls)}`,
     `## Variation\n${c.variation}`,
   ].join('\n\n') + '\n');
-  fs.writeFileSync(path.join(d, 'sample.slide.html'), sample(id, meta));
-  fs.writeFileSync(path.join(d, 'preview.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="${ground}"/><rect x="48" y="56" width="64" height="6" fill="${accent}"/><text x="48" y="180" font-size="52" fill="${ink}" font-family="serif">${name}</text><text x="48" y="224" font-size="18" fill="${accent}" font-family="sans-serif">${category}</text>${glow ? `<circle cx="560" cy="80" r="36" fill="${glow}" opacity=".55"/>` : ''}</svg>\n`);
+  const F = { d: fam(disp).replace(/"/g, "'"), t: fam(text).replace(/"/g, "'") };
+  const art = ART[id]({ g: ground, i: ink, a: accent, w: glow || accent }, F);
+  fs.writeFileSync(path.join(d, 'sample.slide.html'), `<section class="ix-style-${id}" style="width:1280px;height:720px;margin:0;overflow:hidden"><svg viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="${name}: ${category} sample">${art}</svg></section>\n`);
+  fs.writeFileSync(path.join(d, 'preview.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="640" height="360">${art}</svg>\n`);
 }
