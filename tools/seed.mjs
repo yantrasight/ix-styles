@@ -1,13 +1,13 @@
 // One-off: writes the first ten styles (ported from the ImpressDeck skill's craft/styles.md, our own text).
-import C1 from './content.mjs'; import C2 from './content2.mjs'; import C3 from './content3.mjs'; const C = { ...C1, ...C2, ...C3 }; import fs from 'node:fs'; import path from 'node:path';
-const SHORT = {"occasion":["heritage-ornate","marigold-festive","soft-pastel","luxe-minimal","storybook-paper"],"story-book":["storybook-paper","watercolor-dusk","paper-craft","soft-pastel","heritage-ornate"],"document":["editorial-quiet","swiss-grid","luxe-minimal","paper-craft"],"identity":["luxe-minimal","riso-duotone","editorial-quiet","cinematic-noir","glass-aurora"],"kiosk":["kiosk-bold","departure-board","glass-aurora","kinetic-type","neon-terminal"],"teach":["soft-pastel","whiteboard-marker","paper-craft","blueprint-night","neon-terminal"],"social":["shorts-punch","reel-sunset","caption-clean","kinetic-type"],"present":["blueprint-night","data-ledger","cinematic-noir","kinetic-type","glass-aurora","neon-terminal","editorial-quiet"]};
+import C1 from './content.mjs'; import C2 from './content2.mjs'; import C3 from './content3.mjs'; const C = { ...C1, ...C2, ...C3 }; import { sample, stack } from './samples.mjs'; import fs from 'node:fs'; import path from 'node:path';
+const SHORT = {"occasion":["heritage-ornate","marigold-festive","soft-pastel","luxe-minimal","storybook-paper"],"story-book":["storybook-paper","watercolor-dusk","paper-craft","soft-pastel","heritage-ornate"],"document":["editorial-quiet","swiss-grid","luxe-minimal","paper-craft"],"identity":["luxe-minimal","riso-duotone","editorial-quiet","cinematic-noir","glass-aurora"],"kiosk":["kiosk-bold","departure-board","glass-aurora","kinetic-type","neon-terminal"],"teach":["whiteboard-marker","soft-pastel","paper-craft","blueprint-night","neon-terminal"],"social":["shorts-punch","reel-sunset","caption-clean","kinetic-type"],"present":["blueprint-night","data-ledger","cinematic-noir","kinetic-type","glass-aurora","neon-terminal","editorial-quiet"]};
 const cats = [
   ['occasion', 'Occasion', 'Weddings, invitations, certificates, cards, celebrations.', 'heritage-ornate'],
   ['story-book', 'Story book', 'Picture-book narratives: cream paper, hand-drawn line, flat colour.', 'storybook-paper'],
   ['document', 'Document', 'Reports, recaps, briefings, brochures that are read.', 'editorial-quiet'],
   ['identity', 'Identity', 'Talking resumes, portfolios, personal and brand showcases.', 'luxe-minimal'],
   ['kiosk', 'Kiosk', 'Unattended looping displays: high contrast, dark, huge type.', 'kiosk-bold'],
-  ['teach', 'Teach', 'Explainers and lessons: friendly, step by step.', 'soft-pastel'],
+  ['teach', 'Teach', 'Explainers and lessons: friendly, step by step.', 'whiteboard-marker'],
   ['social', 'Social', 'Vertical short video: YouTube Shorts, Reels, TikTok. Big captions, fast hooks, thumb-safe.', 'shorts-punch'],
   ['present', 'Present', 'Live talks, pitches and launches with a presenter.', 'blueprint-night'],
 ];
@@ -23,7 +23,7 @@ const S = [
  ['kinetic-type','Kinetic Type','present','#ffd400','#111111','#ff3b30',null,'Archivo Black','Archivo','.7,0,.2,1','fast','Words slam and stretch, hard cuts every 0.4 s.','More than two colours; soft easing.',['bold','type','energy','light']],
  ['heritage-ornate','Heritage Ornate','occasion','#3a0f1c','#f5e6c8','#d9a441','#ffcf70','Playfair Display','Lora','.4,0,.2,1','slow','Borders unfurl, lamps flicker softly.','Neon; sans display faces.',['warm','serif','ornament','wedding']],
  ['soft-pastel','Soft Pastel','teach','#fdf0ee','#4a3b47','#e58aa0','#b9e0d0','Fredoka','Nunito','.34,1.4,.64,1','floaty','Blobs breathe, shapes settle with a small overshoot.','Hard black; sharp angles.',['friendly','light','rounded','playful']],
- ['glass-aurora','Glass Aurora','kiosk','#0b1030','#eef2ff','#6ee7f9','#c084fc','Sora','Inter','.22,1,.36,1','drift','Refraction sweeps, slow parallax, two glows at most.','Flat colour; a third glow.',['dark','glass','gradient','modern']],
+ ['glass-aurora','Glass Aurora','present','#0b1030','#eef2ff','#6ee7f9','#c084fc','Sora','Inter','.22,1,.36,1','drift','Refraction sweeps, slow parallax, two glows at most.','Flat colour; a third glow.',['dark','glass','gradient','modern']],
  ['paper-craft','Paper Craft','teach','#f4e9d8','#2b2118','#e4572e',null,'Rubik','Rubik','.3,1.3,.5,1','tactile','Paper layers fold and slide with a soft shadow.','Gradients; glow.',['light','tactile','playful','layers']],
  ['neon-terminal','Neon Terminal','present','#05070a','#c9f4d0','#39ff88','#0f5132','JetBrains Mono','JetBrains Mono','.45,0,.25,1','stepped','Type-on in steps, a single scan line.','Glitch longer than 3 s; gradients.',['dark','mono','developer','retro']],
  ['storybook-paper','Storybook Paper','story-book','#f7efdc','#3b2f2a','#d9623b','#7fb7a4','Patrick Hand','Nunito','.34,1.3,.64,1','gentle','Lines draw as if inked by hand, flat colour shapes pop in, pages turn.','Gradients; glow; photographic textures.',['light','hand-drawn','flat','children','narrative']],
@@ -46,7 +46,7 @@ for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,
     summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL (bundle the files in the deck media)' },
     motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
   fs.writeFileSync(path.join(d, 'style.json'), JSON.stringify(meta, null, 2) + '\n');
-  fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:"${disp}",serif;--ix-font-text:"${text}",sans-serif;--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+  fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:${stack(disp)};--ix-font-text:${stack(text)};--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 ${scope} h1,${scope} h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 ${scope} .ix-accent{color:var(--ix-accent)}
 ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
@@ -66,6 +66,6 @@ ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
     `## Pitfalls\n${list(c.pitfalls)}`,
     `## Variation\n${c.variation}`,
   ].join('\n\n') + '\n');
-  fs.writeFileSync(path.join(d, 'sample.slide.html'), `<section class="ix-style-${id}" style="width:1280px;height:720px;display:flex;flex-direction:column;justify-content:center;padding:96px;box-sizing:border-box"><p class="ix-accent ix-enter" style="letter-spacing:.2em;text-transform:uppercase;font-size:20px">${category}</p><h1 class="ix-enter" style="font-size:96px;margin:16px 0">${name}</h1><h2 class="ix-enter" style="font-size:32px;font-weight:400;opacity:.8">${motion}</h2></section>\n`);
+  fs.writeFileSync(path.join(d, 'sample.slide.html'), sample(id, meta));
   fs.writeFileSync(path.join(d, 'preview.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="${ground}"/><rect x="48" y="56" width="64" height="6" fill="${accent}"/><text x="48" y="180" font-size="52" fill="${ink}" font-family="serif">${name}</text><text x="48" y="224" font-size="18" fill="${accent}" font-family="sans-serif">${category}</text>${glow ? `<circle cx="560" cy="80" r="36" fill="${glow}" opacity=".55"/>` : ''}</svg>\n`);
 }

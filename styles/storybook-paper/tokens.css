@@ -1,4 +1,4 @@
-.ix-style-storybook-paper{--ix-ground:#f7efdc;--ix-ink:#3b2f2a;--ix-accent:#d9623b;--ix-glow:#7fb7a4;--ix-font-display:"Patrick Hand",serif;--ix-font-text:"Nunito",sans-serif;--ix-ease:cubic-bezier(.34,1.3,.64,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-storybook-paper{--ix-ground:#f7efdc;--ix-ink:#3b2f2a;--ix-accent:#d9623b;--ix-glow:#7fb7a4;--ix-font-display:"Patrick Hand","Segoe Print","Bradley Hand",cursive;--ix-font-text:"Nunito",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.34,1.3,.64,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-storybook-paper h1,.ix-style-storybook-paper h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-storybook-paper .ix-accent{color:var(--ix-accent)}
 .ix-style-storybook-paper .ix-enter{animation:ix-storybook-paper-enter 700ms var(--ix-ease) both}

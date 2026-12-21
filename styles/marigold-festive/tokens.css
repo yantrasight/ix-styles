@@ -1,4 +1,4 @@
-.ix-style-marigold-festive{--ix-ground:#fff3d6;--ix-ink:#4a1d0a;--ix-accent:#e8590c;--ix-glow:#f2a900;--ix-font-display:"Yatra One",serif;--ix-font-text:"Mukta",sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-marigold-festive{--ix-ground:#fff3d6;--ix-ink:#4a1d0a;--ix-accent:#e8590c;--ix-glow:#f2a900;--ix-font-display:"Yatra One",Georgia,"Times New Roman",serif;--ix-font-text:"Mukta",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-marigold-festive h1,.ix-style-marigold-festive h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-marigold-festive .ix-accent{color:var(--ix-accent)}
 .ix-style-marigold-festive .ix-enter{animation:ix-marigold-festive-enter 700ms var(--ix-ease) both}

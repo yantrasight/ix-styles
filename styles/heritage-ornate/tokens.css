@@ -1,4 +1,4 @@
-.ix-style-heritage-ornate{--ix-ground:#3a0f1c;--ix-ink:#f5e6c8;--ix-accent:#d9a441;--ix-glow:#ffcf70;--ix-font-display:"Playfair Display",serif;--ix-font-text:"Lora",sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-heritage-ornate{--ix-ground:#3a0f1c;--ix-ink:#f5e6c8;--ix-accent:#d9a441;--ix-glow:#ffcf70;--ix-font-display:"Playfair Display",Georgia,"Times New Roman",serif;--ix-font-text:"Lora",Georgia,"Times New Roman",serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-heritage-ornate h1,.ix-style-heritage-ornate h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-heritage-ornate .ix-accent{color:var(--ix-accent)}
 .ix-style-heritage-ornate .ix-enter{animation:ix-heritage-ornate-enter 700ms var(--ix-ease) both}

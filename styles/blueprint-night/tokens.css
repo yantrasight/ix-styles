@@ -1,4 +1,4 @@
-.ix-style-blueprint-night{--ix-ground:#0d1321;--ix-ink:#f1ead8;--ix-accent:#f2b84b;--ix-glow:#5ec8c0;--ix-font-display:"Poppins",serif;--ix-font-text:"Inter",sans-serif;--ix-ease:cubic-bezier(.45,0,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-blueprint-night{--ix-ground:#0d1321;--ix-ink:#f1ead8;--ix-accent:#f2b84b;--ix-glow:#5ec8c0;--ix-font-display:"Poppins",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-font-text:"Inter",system-ui,"Segoe UI",Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.45,0,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-blueprint-night h1,.ix-style-blueprint-night h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-blueprint-night .ix-accent{color:var(--ix-accent)}
 .ix-style-blueprint-night .ix-enter{animation:ix-blueprint-night-enter 700ms var(--ix-ease) both}
