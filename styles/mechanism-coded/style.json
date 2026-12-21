@@ -1,0 +1,67 @@
+{
+  "id": "mechanism-coded",
+  "name": "Colour-Coded Mechanism",
+  "aka": [
+    "color-coded",
+    "mechanism",
+    "machine-explainer"
+  ],
+  "uses": [
+    "How it works",
+    "Product teardown",
+    "Training module"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "mechanism",
+    "engineering",
+    "diagram",
+    "dark",
+    "colour-coded"
+  ],
+  "summary": "Each part has one colour from input to output; force flows along dashed lines and the legend lights in order.",
+  "palette": {
+    "ground": "#101418",
+    "ink": "#eef1f4",
+    "accent": "#ffb000",
+    "glow": "#22c3a6"
+  },
+  "fonts": {
+    "display": "IBM Plex Sans",
+    "text": "IBM Plex Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.45,0,.25,1)",
+    "tempo": "steady"
+  },
+  "avoid": "Random colours; parts without a legend.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "present": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

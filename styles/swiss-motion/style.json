@@ -1,0 +1,67 @@
+{
+  "id": "swiss-motion",
+  "name": "Swiss Motion",
+  "aka": [
+    "swiss-kinetic",
+    "international-motion",
+    "grid-motion"
+  ],
+  "uses": [
+    "Conference opener",
+    "Design talk",
+    "Poster loop"
+  ],
+  "fits": [
+    "kiosk"
+  ],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "swiss",
+    "grid",
+    "kinetic",
+    "poster",
+    "light"
+  ],
+  "summary": "Blocks slide on the grid, a circle pops, words stack in hard cuts.",
+  "palette": {
+    "ground": "#f2f2ee",
+    "ink": "#111111",
+    "accent": "#e3120b",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Archivo",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.7,0,.2,1)",
+    "tempo": "fast"
+  },
+  "avoid": "Centred layouts; soft easing; a second accent.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "kiosk": {
+      "kind": "signage",
+      "label": "Signage 1080p landscape",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

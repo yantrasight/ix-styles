@@ -7,10 +7,10 @@ A one-page A4 resume that talks: the person introduces themselves in their own v
 Not a slide deck about a person. It is the resume page itself, walked through in order: name, role, numbers, experience, skills, call to action.
 
 ## Colour
-Ground #0b1220, ink #e8eef5, accent #ff2d7a, glow #60a5fa. Deep navy ground, cool white ink, a coral-to-pink accent for the name and the speaking ring, one blue as the second colour. Ink on ground must stay at least 4.5:1.
+Ground #0b0d12, ink #f3ead8, accent #ff6a4d, no glow. Ink ground, warm paper-coloured text and one coral accent for the surname, the numbers, the lit nodes and the speaking ring. No second accent. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Sora, text Inter, both OFL, so bundle the files in the deck. A geometric sans for the name and numbers, a clean sans for everything else.
+Display Poppins, text Poppins, both OFL, so bundle the files in the deck. One geometric sans: extra bold for the name and numbers, medium for everything else.
 
 ## Motion
 Curve cubic-bezier(.22,1,.36,1), measured tempo. Unspoken parts stay nearly invisible; each lights up on its cue word, numbers count up, the experience rail grows, captions type along with the voice. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.
@@ -19,10 +19,10 @@ Curve cubic-bezier(.22,1,.36,1), measured tempo. Unspoken parts stay nearly invi
 The person's own narration (or an AI voice they chose), with no music.
 
 ## Signature moves
-- Portrait in a ring that glows while speaking.
-- KPI tiles that count up on their cue.
-- Timeline rail that grows down the experience list.
-- Live captions under the hero.
+- Ringed portrait top right that pulses while the voice speaks; the user's own photo replaces the drawn face.
+- Three or four proof tiles whose numbers count up on their cue.
+- Five numbered nodes joined by a line with a feedback loop under them, lit in order.
+- Footer with a QR tile, the line Let's talk, and Call, Message and Save contact buttons.
 
 ## Pitfalls
 - Text that appears before it is spoken.
@@ -30,4 +30,4 @@ The person's own narration (or an AI voice they chose), with no music.
 - Anything that is not printable at the end.
 
 ## Variation
-A light print version for paper and a 9:16 version for phones.
+Previews in 9:16 and 4:5 for phones, A4 for print. A light print version swaps the ground for paper.

@@ -1,0 +1,48 @@
+.ix-style-hologram-hud{--ix-ground:#02070d;--ix-ink:#d8f6ff;--ix-accent:#37e0ff;--ix-glow:#b46bff;--ix-font-display:'Sora','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'JetBrains Mono',Consolas,'SF Mono',monospace;--ix-ease:cubic-bezier(.22,1,.36,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-hologram-hud h1,.ix-style-hologram-hud h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-hologram-hud .ix-accent{color:var(--ix-accent)}
+.ix-style-hologram-hud .ix-enter{animation:ix-hologram-hud-enter 700ms var(--ix-ease) both}
+@keyframes ix-hologram-hud-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-hologram-hud .ix-enter{animation:none}}
+.ix-style-hologram-hud .ix-enter,.ix-style-hologram-hud .ix-pop,.ix-style-hologram-hud .ix-stamp,.ix-style-hologram-hud .ix-slam,.ix-style-hologram-hud .ix-slide,.ix-style-hologram-hud .ix-flip,.ix-style-hologram-hud .ix-snap,.ix-style-hologram-hud .ix-breathe,.ix-style-hologram-hud .ix-swell,.ix-style-hologram-hud .ix-drift,.ix-style-hologram-hud .ix-bloom,.ix-style-hologram-hud .ix-sway,.ix-style-hologram-hud .ix-push,.ix-style-hologram-hud .ix-bleed,.ix-style-hologram-hud .ix-nudge,.ix-style-hologram-hud .ix-progress,.ix-style-hologram-hud .ix-travel,.ix-style-hologram-hud .ix-shimmer,.ix-style-hologram-hud .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-hologram-hud .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-hologram-hud-draw 2240ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-hologram-hud .ix-late{animation-delay:1260ms}
+.ix-style-hologram-hud .ix-pop,.ix-style-hologram-hud .ix-stamp{animation:ix-hologram-hud-pop 840ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-hologram-hud .ix-slam{animation:ix-hologram-hud-slam 490ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-hologram-hud .ix-slide{animation:ix-hologram-hud-slide 1120ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-hologram-hud .ix-flip{animation:ix-hologram-hud-flip 700ms steps(4) both}
+.ix-style-hologram-hud .ix-type{animation:ix-hologram-hud-type 700ms steps(6) both}
+.ix-style-hologram-hud .ix-snap{animation:ix-hologram-hud-pop 420ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-hologram-hud .ix-travel{animation:ix-hologram-hud-travel 3360ms cubic-bezier(.22,1,.36,1) infinite}
+.ix-style-hologram-hud .ix-pulse,.ix-style-hologram-hud .ix-flicker{animation:ix-hologram-hud-flicker 4200ms ease-in-out infinite}
+.ix-style-hologram-hud .ix-blink{animation:ix-hologram-hud-blink 1s steps(2) infinite}
+.ix-style-hologram-hud .ix-breathe,.ix-style-hologram-hud .ix-swell{animation:ix-hologram-hud-breathe 8400ms ease-in-out infinite}
+.ix-style-hologram-hud .ix-drift,.ix-style-hologram-hud .ix-bloom{animation:ix-hologram-hud-drift 19600ms ease-in-out infinite alternate}
+.ix-style-hologram-hud .ix-sway{animation:ix-hologram-hud-sway 7000ms ease-in-out infinite alternate}
+.ix-style-hologram-hud .ix-push{animation:ix-hologram-hud-push 16800ms linear both}
+.ix-style-hologram-hud .ix-bleed{animation:ix-hologram-hud-bleed 3360ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-hologram-hud .ix-shimmer{animation:ix-hologram-hud-shimmer 5600ms cubic-bezier(.22,1,.36,1) infinite}
+.ix-style-hologram-hud .ix-scan{animation:ix-hologram-hud-scan 8400ms linear infinite}
+.ix-style-hologram-hud .ix-flow{animation:ix-hologram-hud-flow 1680ms linear infinite}
+.ix-style-hologram-hud .ix-nudge{animation:ix-hologram-hud-nudge 2240ms ease-in-out infinite alternate}
+.ix-style-hologram-hud .ix-progress{transform-origin:left;animation:ix-hologram-hud-grow 12s linear infinite}
+@keyframes ix-hologram-hud-draw{to{stroke-dashoffset:0}}
+@keyframes ix-hologram-hud-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-hologram-hud-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-hologram-hud-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-hologram-hud-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-hologram-hud-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-hologram-hud-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-hologram-hud-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-hologram-hud-blink{50%{opacity:0}}
+@keyframes ix-hologram-hud-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-hologram-hud-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-hologram-hud-sway{to{transform:translateY(6px)}}
+@keyframes ix-hologram-hud-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-hologram-hud-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-hologram-hud-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-hologram-hud-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-hologram-hud-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-hologram-hud-nudge{to{transform:translateX(18px)}}
+@keyframes ix-hologram-hud-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-hologram-hud svg *{animation:none}}

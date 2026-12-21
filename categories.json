@@ -104,7 +104,10 @@
         "silent-film",
         "naive-doodle",
         "magazine-spread",
-        "museum-label"
+        "museum-label",
+        "oil-impasto",
+        "crayon-box",
+        "colour-pencil"
       ]
     },
     {
@@ -171,7 +174,9 @@
         "naive-doodle",
         "magazine-spread",
         "estate-brochure",
-        "lobby-welcome"
+        "lobby-welcome",
+        "guided-light",
+        "aura-glow"
       ]
     },
     {
@@ -200,7 +205,11 @@
         "lobby-welcome",
         "retail-promo",
         "museum-label",
-        "wayfinding"
+        "wayfinding",
+        "city-symphony",
+        "pictogram-motion",
+        "hologram-hud",
+        "swiss-motion"
       ]
     },
     {
@@ -235,7 +244,12 @@
         "clay-3d",
         "cutaway-lab",
         "vital-signs",
-        "whitepaper"
+        "whitepaper",
+        "crayon-box",
+        "colour-pencil",
+        "sketch-note",
+        "pictogram-motion",
+        "mechanism-coded"
       ]
     },
     {
@@ -297,7 +311,16 @@
         "brutalist-raw",
         "silent-film",
         "cutaway-lab",
-        "annual-report"
+        "annual-report",
+        "oil-impasto",
+        "city-symphony",
+        "sketch-note",
+        "guided-light",
+        "pictogram-motion",
+        "mechanism-coded",
+        "hologram-hud",
+        "aura-glow",
+        "swiss-motion"
       ]
     }
   ]

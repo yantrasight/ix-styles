@@ -1,0 +1,67 @@
+{
+  "id": "guided-light",
+  "name": "Guided Light",
+  "aka": [
+    "guided-illumination",
+    "spotlight",
+    "reveal"
+  ],
+  "uses": [
+    "Key finding",
+    "Award moment",
+    "Board update"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "spotlight",
+    "dark",
+    "focus",
+    "dramatic",
+    "reveal"
+  ],
+  "summary": "A spotlight moves to each point as it is spoken; everything else waits in the dark.",
+  "palette": {
+    "ground": "#0a0a0f",
+    "ink": "#f4efe6",
+    "accent": "#ffd27a",
+    "glow": "#6b5cff"
+  },
+  "fonts": {
+    "display": "Fraunces",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.65,0,.35,1)",
+    "tempo": "measured"
+  },
+  "avoid": "Lighting everything at once; bright grounds.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "identity": {
+      "kind": "business-card",
+      "label": "Business card 3.5 x 2 in",
+      "width": 1050,
+      "height": 600,
+      "orientation": "landscape"
+    }
+  }
+}

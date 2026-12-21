@@ -1,0 +1,67 @@
+{
+  "id": "city-symphony",
+  "name": "City Symphony",
+  "aka": [
+    "city",
+    "metropolis",
+    "urban-rhythm"
+  ],
+  "uses": [
+    "City story",
+    "Urban data talk",
+    "Venue loop"
+  ],
+  "fits": [
+    "kiosk"
+  ],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "city",
+    "rhythm",
+    "night",
+    "urban",
+    "documentary"
+  ],
+  "summary": "Windows blink on the beat, a tram crosses, a sound bar pulses along the street.",
+  "palette": {
+    "ground": "#0e1116",
+    "ink": "#f5f1e8",
+    "accent": "#ff5a36",
+    "glow": "#3fb6ff"
+  },
+  "fonts": {
+    "display": "Bebas Neue",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "rhythmic"
+  },
+  "avoid": "Busy text over the skyline; more than two accents.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "kiosk": {
+      "kind": "signage",
+      "label": "Signage 1080p landscape",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

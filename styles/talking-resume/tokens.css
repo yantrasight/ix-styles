@@ -1,4 +1,4 @@
-.ix-style-talking-resume{--ix-ground:#0b1220;--ix-ink:#e8eef5;--ix-accent:#ff2d7a;--ix-glow:#60a5fa;--ix-font-display:'Sora','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.22,1,.36,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-talking-resume{--ix-ground:#0b0d12;--ix-ink:#f3ead8;--ix-accent:#ff6a4d;--ix-glow:transparent;--ix-font-display:'Poppins','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Poppins','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.22,1,.36,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 .ix-style-talking-resume h1,.ix-style-talking-resume h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 .ix-style-talking-resume .ix-accent{color:var(--ix-accent)}
 .ix-style-talking-resume .ix-enter{animation:ix-talking-resume-enter 700ms var(--ix-ease) both}

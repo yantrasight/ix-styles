@@ -1,0 +1,67 @@
+{
+  "id": "crayon-box",
+  "name": "Crayon Box",
+  "aka": [
+    "crayon",
+    "kids-drawing",
+    "wax"
+  ],
+  "uses": [
+    "Kids lesson",
+    "Science for kids",
+    "Class story"
+  ],
+  "fits": [
+    "story-book"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "crayon",
+    "kids",
+    "hand-drawn",
+    "playful",
+    "light"
+  ],
+  "summary": "Waxy lines scribble in, clouds drift, the sun breathes.",
+  "palette": {
+    "ground": "#fffaf0",
+    "ink": "#2b2b2b",
+    "accent": "#e63946",
+    "glow": "#2a9d8f"
+  },
+  "fonts": {
+    "display": "Gochi Hand",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.34,1.4,.64,1)",
+    "tempo": "bouncy"
+  },
+  "avoid": "Perfect vector lines; dark grounds.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "story-book": {
+      "kind": "spread",
+      "label": "Picture-book spread, two 8 x 8 in pages",
+      "width": 2400,
+      "height": 1200,
+      "orientation": "landscape"
+    }
+  }
+}

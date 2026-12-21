@@ -1,0 +1,48 @@
+.ix-style-guided-light{--ix-ground:#0a0a0f;--ix-ink:#f4efe6;--ix-accent:#ffd27a;--ix-glow:#6b5cff;--ix-font-display:Fraunces,Georgia,'Times New Roman',serif;--ix-font-text:'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.65,0,.35,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-guided-light h1,.ix-style-guided-light h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-guided-light .ix-accent{color:var(--ix-accent)}
+.ix-style-guided-light .ix-enter{animation:ix-guided-light-enter 700ms var(--ix-ease) both}
+@keyframes ix-guided-light-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-guided-light .ix-enter{animation:none}}
+.ix-style-guided-light .ix-enter,.ix-style-guided-light .ix-pop,.ix-style-guided-light .ix-stamp,.ix-style-guided-light .ix-slam,.ix-style-guided-light .ix-slide,.ix-style-guided-light .ix-flip,.ix-style-guided-light .ix-snap,.ix-style-guided-light .ix-breathe,.ix-style-guided-light .ix-swell,.ix-style-guided-light .ix-drift,.ix-style-guided-light .ix-bloom,.ix-style-guided-light .ix-sway,.ix-style-guided-light .ix-push,.ix-style-guided-light .ix-bleed,.ix-style-guided-light .ix-nudge,.ix-style-guided-light .ix-progress,.ix-style-guided-light .ix-travel,.ix-style-guided-light .ix-shimmer,.ix-style-guided-light .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-guided-light .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-guided-light-draw 1920ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-late{animation-delay:1080ms}
+.ix-style-guided-light .ix-pop,.ix-style-guided-light .ix-stamp{animation:ix-guided-light-pop 720ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-slam{animation:ix-guided-light-slam 420ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-slide{animation:ix-guided-light-slide 960ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-flip{animation:ix-guided-light-flip 600ms steps(4) both}
+.ix-style-guided-light .ix-type{animation:ix-guided-light-type 600ms steps(6) both}
+.ix-style-guided-light .ix-snap{animation:ix-guided-light-pop 360ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-travel{animation:ix-guided-light-travel 2880ms cubic-bezier(.65,0,.35,1) infinite}
+.ix-style-guided-light .ix-pulse,.ix-style-guided-light .ix-flicker{animation:ix-guided-light-flicker 3600ms ease-in-out infinite}
+.ix-style-guided-light .ix-blink{animation:ix-guided-light-blink 1s steps(2) infinite}
+.ix-style-guided-light .ix-breathe,.ix-style-guided-light .ix-swell{animation:ix-guided-light-breathe 7200ms ease-in-out infinite}
+.ix-style-guided-light .ix-drift,.ix-style-guided-light .ix-bloom{animation:ix-guided-light-drift 16800ms ease-in-out infinite alternate}
+.ix-style-guided-light .ix-sway{animation:ix-guided-light-sway 6000ms ease-in-out infinite alternate}
+.ix-style-guided-light .ix-push{animation:ix-guided-light-push 14400ms linear both}
+.ix-style-guided-light .ix-bleed{animation:ix-guided-light-bleed 2880ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-shimmer{animation:ix-guided-light-shimmer 4800ms cubic-bezier(.65,0,.35,1) infinite}
+.ix-style-guided-light .ix-scan{animation:ix-guided-light-scan 7200ms linear infinite}
+.ix-style-guided-light .ix-flow{animation:ix-guided-light-flow 1440ms linear infinite}
+.ix-style-guided-light .ix-nudge{animation:ix-guided-light-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-guided-light .ix-progress{transform-origin:left;animation:ix-guided-light-grow 12s linear infinite}
+@keyframes ix-guided-light-draw{to{stroke-dashoffset:0}}
+@keyframes ix-guided-light-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-guided-light-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-guided-light-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-guided-light-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-guided-light-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-guided-light-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-guided-light-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-guided-light-blink{50%{opacity:0}}
+@keyframes ix-guided-light-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-guided-light-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-guided-light-sway{to{transform:translateY(6px)}}
+@keyframes ix-guided-light-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-guided-light-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-guided-light-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-guided-light-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-guided-light-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-guided-light-nudge{to{transform:translateX(18px)}}
+@keyframes ix-guided-light-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-guided-light svg *{animation:none}}

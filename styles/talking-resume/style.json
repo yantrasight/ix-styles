@@ -26,16 +26,16 @@
     "portrait",
     "a4"
   ],
-  "summary": "Each part lights up on the word that names it, the ring glows while speaking, numbers count up.",
+  "summary": "The page opens dimmed; each part lights up as its sentence is spoken, the portrait ring pulses while speaking, numbers count up.",
   "palette": {
-    "ground": "#0b1220",
-    "ink": "#e8eef5",
-    "accent": "#ff2d7a",
-    "glow": "#60a5fa"
+    "ground": "#0b0d12",
+    "ink": "#f3ead8",
+    "accent": "#ff6a4d",
+    "glow": null
   },
   "fonts": {
-    "display": "Sora",
-    "text": "Inter",
+    "display": "Poppins",
+    "text": "Poppins",
     "license": "OFL (bundle the files in the deck media)"
   },
   "motion": {

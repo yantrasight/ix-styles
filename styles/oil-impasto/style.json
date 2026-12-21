@@ -1,0 +1,67 @@
+{
+  "id": "oil-impasto",
+  "name": "Oil Impasto",
+  "aka": [
+    "oil-painting",
+    "impasto",
+    "painterly"
+  ],
+  "uses": [
+    "Picture-book chapter",
+    "Heritage story",
+    "Gallery talk"
+  ],
+  "fits": [
+    "present"
+  ],
+  "category": "story-book",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "painted",
+    "oil",
+    "dusk",
+    "narrative",
+    "rich"
+  ],
+  "summary": "Thick painted strokes, a slow push into the light, reflections that shimmer.",
+  "palette": {
+    "ground": "#2b2118",
+    "ink": "#f2e6cf",
+    "accent": "#e0a43a",
+    "glow": "#6c8fb0"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Lora",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Flat vector fills; fast cuts.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "spread",
+    "label": "Picture-book spread, two 8 x 8 in pages",
+    "width": 2400,
+    "height": 1200,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "present": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

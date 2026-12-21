@@ -1,0 +1,67 @@
+{
+  "id": "hologram-hud",
+  "name": "Hologram HUD",
+  "aka": [
+    "hologram",
+    "holographic",
+    "hud"
+  ],
+  "uses": [
+    "Product launch",
+    "Network status",
+    "Expo loop"
+  ],
+  "fits": [
+    "kiosk"
+  ],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "hologram",
+    "hud",
+    "sci-fi",
+    "dark",
+    "network"
+  ],
+  "summary": "A wireframe globe rises from its projector, a scan line sweeps, callouts pop with live numbers.",
+  "palette": {
+    "ground": "#02070d",
+    "ink": "#d8f6ff",
+    "accent": "#37e0ff",
+    "glow": "#b46bff"
+  },
+  "fonts": {
+    "display": "Sora",
+    "text": "JetBrains Mono",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.22,1,.36,1)",
+    "tempo": "drift"
+  },
+  "avoid": "Busy glitches; warm colours.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "kiosk": {
+      "kind": "signage",
+      "label": "Signage 1080p landscape",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

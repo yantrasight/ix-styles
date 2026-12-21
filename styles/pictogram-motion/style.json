@@ -1,0 +1,75 @@
+{
+  "id": "pictogram-motion",
+  "name": "Pictogram Motion",
+  "aka": [
+    "isotype",
+    "pictograms",
+    "icon-data"
+  ],
+  "uses": [
+    "Public data story",
+    "Survey results",
+    "Civic signage"
+  ],
+  "fits": [
+    "kiosk",
+    "present"
+  ],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "isotype",
+    "pictogram",
+    "data",
+    "civic",
+    "light"
+  ],
+  "summary": "Figures pop in rows, the counted ones turn red, icons travel to make the point.",
+  "palette": {
+    "ground": "#f4f1ea",
+    "ink": "#1d1d1b",
+    "accent": "#e4572e",
+    "glow": "#2e86ab"
+  },
+  "fonts": {
+    "display": "Archivo",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.5,0,.1,1)",
+    "tempo": "exact"
+  },
+  "avoid": "Decorative icons; 3D; more than one highlight.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "kiosk": {
+      "kind": "signage",
+      "label": "Signage 1080p landscape",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    },
+    "present": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}
