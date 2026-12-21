@@ -1,0 +1,49 @@
+{
+  "id": "reel-sunset",
+  "name": "Reel Sunset",
+  "aka": [
+    "reel",
+    "sunset",
+    "lifestyle-reel"
+  ],
+  "uses": [
+    "Travel reel",
+    "Lifestyle story",
+    "Behind the scenes"
+  ],
+  "fits": [],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "dark",
+    "vertical",
+    "gradient",
+    "lifestyle",
+    "warm"
+  ],
+  "summary": "Slow push-in, a glow that swells on the key line, soft whip cuts.",
+  "palette": {
+    "ground": "#2a0a3d",
+    "ink": "#fff4ea",
+    "accent": "#ff7a59",
+    "glow": "#ff3d81"
+  },
+  "fonts": {
+    "display": "Poppins",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.22,1,.36,1)",
+    "tempo": "drift"
+  },
+  "avoid": "Text on the brightest light; two glows.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

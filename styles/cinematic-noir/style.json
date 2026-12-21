@@ -1,8 +1,21 @@
 {
   "id": "cinematic-noir",
   "name": "Cinematic Noir",
+  "aka": [
+    "noir",
+    "film-dark"
+  ],
+  "uses": [
+    "Keynote opener",
+    "Mood piece",
+    "Case study"
+  ],
+  "fits": [
+    "identity"
+  ],
   "category": "present",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

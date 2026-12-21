@@ -1,8 +1,22 @@
 {
   "id": "luxe-minimal",
   "name": "Luxe Minimal",
+  "aka": [
+    "luxe",
+    "luxury"
+  ],
+  "uses": [
+    "Talking resume",
+    "Portfolio",
+    "Luxury brand"
+  ],
+  "fits": [
+    "occasion",
+    "document"
+  ],
   "category": "identity",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

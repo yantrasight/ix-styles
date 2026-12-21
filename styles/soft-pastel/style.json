@@ -1,8 +1,22 @@
 {
   "id": "soft-pastel",
   "name": "Soft Pastel",
+  "aka": [
+    "pastel",
+    "soft"
+  ],
+  "uses": [
+    "Kids lesson",
+    "Friendly explainer",
+    "Onboarding"
+  ],
+  "fits": [
+    "occasion",
+    "story-book"
+  ],
   "category": "teach",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

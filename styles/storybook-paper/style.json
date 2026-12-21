@@ -1,8 +1,21 @@
 {
   "id": "storybook-paper",
   "name": "Storybook Paper",
+  "aka": [
+    "storybook",
+    "picture-book"
+  ],
+  "uses": [
+    "Children's story",
+    "Fable",
+    "Illustrated tale"
+  ],
+  "fits": [
+    "occasion"
+  ],
   "category": "story-book",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

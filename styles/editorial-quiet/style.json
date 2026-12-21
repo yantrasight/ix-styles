@@ -1,8 +1,22 @@
 {
   "id": "editorial-quiet",
   "name": "Editorial Quiet",
+  "aka": [
+    "editorial",
+    "magazine"
+  ],
+  "uses": [
+    "Meeting recap",
+    "Annual report",
+    "Briefing"
+  ],
+  "fits": [
+    "identity",
+    "present"
+  ],
   "category": "document",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

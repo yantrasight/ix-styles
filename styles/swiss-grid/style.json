@@ -1,0 +1,49 @@
+{
+  "id": "swiss-grid",
+  "name": "Swiss Grid",
+  "aka": [
+    "swiss",
+    "international-style",
+    "grid"
+  ],
+  "uses": [
+    "Report",
+    "Briefing",
+    "Quarterly review"
+  ],
+  "fits": [],
+  "category": "document",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "grid",
+    "sans",
+    "precise",
+    "report"
+  ],
+  "summary": "Rules draw the grid, content snaps to columns, one red flag marks the finding.",
+  "palette": {
+    "ground": "#f2f2ee",
+    "ink": "#111111",
+    "accent": "#d4001a",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Archivo",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.5,0,.1,1)",
+    "tempo": "exact"
+  },
+  "avoid": "Centred text; a second accent; off-grid placement.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

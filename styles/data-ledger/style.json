@@ -1,0 +1,49 @@
+{
+  "id": "data-ledger",
+  "name": "Data Ledger",
+  "aka": [
+    "ledger",
+    "data-story",
+    "annual-report"
+  ],
+  "uses": [
+    "Investor update",
+    "Strategy review",
+    "Evidence-led talk"
+  ],
+  "fits": [],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "data",
+    "serif",
+    "investor",
+    "charts"
+  ],
+  "summary": "Context draws in grey, the highlighted series draws in green, numbers count up.",
+  "palette": {
+    "ground": "#f7f4ec",
+    "ink": "#1b1f27",
+    "accent": "#0b6e4f",
+    "glow": null
+  },
+  "fonts": {
+    "display": "DM Serif Display",
+    "text": "IBM Plex Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "measured"
+  },
+  "avoid": "3D charts; more than one highlight colour.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

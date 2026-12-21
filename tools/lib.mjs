@@ -1,6 +1,6 @@
 // Shared checks. Allowlist validator: anything not listed is rejected.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
-export const CAPS = { file: 200 * 1024, style: 1024 * 1024, note: 2000, noteWords: 300 };
+export const CAPS = { file: 200 * 1024, style: 1024 * 1024, note: 5000, noteWords: 700 };
 export const FILE_OK = new Set(['style.json', 'tokens.css', 'art-direction.md', 'sample.slide.html', 'preview.svg', 'preview.webp', 'preview.png']);
 const AT_OK = new Set(['keyframes', 'media', 'supports']);
 const PROP_OK = /^(--[\w-]+|color|background(-[a-z]+)?|border(-[a-z]+)*|outline(-[a-z]+)*|box-shadow|text-shadow|opacity|filter|backdrop-filter|mix-blend-mode|transform(-[a-z]+)?|translate|rotate|scale|transition(-[a-z]+)?|animation(-[a-z]+)?|font(-[a-z]+)*|letter-spacing|line-height|text-(align|transform|decoration|indent|wrap)|word-spacing|white-space|margin(-[a-z]+)*|padding(-[a-z]+)*|display|flex(-[a-z]+)*|grid(-[a-z]+)*|gap|row-gap|column-gap|align-[a-z]+|justify-[a-z]+|place-[a-z]+|width|height|min-(width|height)|max-(width|height)|aspect-ratio|border-radius|clip-path|stroke(-[a-z]+)*|fill(-[a-z]+)?|stop-color|object-fit|overflow|z-index|stroke-dash(array|offset)|will-change)$/;
@@ -61,6 +61,15 @@ export function validateNote(md) {
   const m = md.match(INJECT); if (m) errs.push(`art-direction.md: flagged phrase "${m[0]}"`);
   return errs;
 }
+const HEADINGS = ['Essence', 'Not this', 'Colour', 'Type', 'Motion', 'Sound', 'Signature moves', 'Pitfalls', 'Variation'];
+const REQUIRED = ['Essence', 'Colour', 'Type', 'Motion', 'Pitfalls'];
+export function validateSections(md) {
+  const errs = [], found = [...md.matchAll(/^## (.+)$/gm)].map(m => m[1].trim());
+  for (const h of found) if (!HEADINGS.includes(h)) errs.push(`art-direction.md: heading not allowed: ## ${h}`);
+  for (const h of REQUIRED) if (!found.includes(h)) errs.push(`art-direction.md: missing section ## ${h}`);
+  if (!/^# .+/m.test(md)) errs.push('art-direction.md: missing title line');
+  return errs;
+}
 export function validateSample(html) {
   const errs = [];
   if (/<\s*(script|iframe|object|embed|link|meta|base|form)\b/i.test(html)) errs.push('sample: tag not allowed');
@@ -95,9 +104,10 @@ export function validateStyle(root, id, categoryIds) {
   if (meta.license !== 'CC-BY-4.0') errs.push('style.json: license must be CC-BY-4.0');
   if (categoryIds && !categoryIds.includes(meta.category)) errs.push(`style.json: unknown category ${meta.category}`);
   if (!/^\d+\.\d+\.\d+$/.test(meta.version || '')) errs.push('style.json: version must be x.y.z');
+  if (meta.aka != null && !(Array.isArray(meta.aka) && meta.aka.length <= 8 && meta.aka.every(a => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(a)))) errs.push('style.json: aka must be up to 8 lowercase names');
   if (!Array.isArray(meta.tags) || meta.tags.length > 12) errs.push('style.json: tags must be a list of at most 12');
   errs.push(...validateCss(rd('tokens.css'), id).map(e => 'tokens.css: ' + e));
-  errs.push(...validateNote(rd('art-direction.md')), ...validateSample(rd('sample.slide.html')));
+  errs.push(...validateNote(rd('art-direction.md')), ...validateSections(rd('art-direction.md')), ...validateSample(rd('sample.slide.html')));
   if (fs.existsSync(path.join(dir, 'preview.svg'))) errs.push(...validateSvg(rd('preview.svg')));
   return errs;
 }

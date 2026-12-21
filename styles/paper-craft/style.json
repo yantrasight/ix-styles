@@ -1,8 +1,22 @@
 {
   "id": "paper-craft",
   "name": "Paper Craft",
+  "aka": [
+    "papercraft",
+    "cutout"
+  ],
+  "uses": [
+    "How it works",
+    "Workshop",
+    "Step-by-step lesson"
+  ],
+  "fits": [
+    "story-book",
+    "document"
+  ],
   "category": "teach",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

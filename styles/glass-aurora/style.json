@@ -1,8 +1,22 @@
 {
   "id": "glass-aurora",
   "name": "Glass Aurora",
+  "aka": [
+    "aurora",
+    "glassmorphism"
+  ],
+  "uses": [
+    "Product tour",
+    "App launch",
+    "Lobby loop"
+  ],
+  "fits": [
+    "identity",
+    "present"
+  ],
   "category": "kiosk",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

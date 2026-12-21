@@ -1,8 +1,21 @@
 {
   "id": "heritage-ornate",
   "name": "Heritage Ornate",
+  "aka": [
+    "ornate",
+    "royal"
+  ],
+  "uses": [
+    "Wedding invitation",
+    "Certificate",
+    "Anniversary"
+  ],
+  "fits": [
+    "story-book"
+  ],
   "category": "occasion",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

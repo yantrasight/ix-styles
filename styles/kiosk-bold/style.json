@@ -1,8 +1,19 @@
 {
   "id": "kiosk-bold",
   "name": "Kiosk Bold",
+  "aka": [
+    "kiosk",
+    "signage"
+  ],
+  "uses": [
+    "Lobby screen",
+    "Event loop",
+    "Signage"
+  ],
+  "fits": [],
   "category": "kiosk",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

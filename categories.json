@@ -1,48 +1,118 @@
 {
   "version": 1,
-  "note": "Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Present).",
+  "note": "Category ids match the skill rework (Occasion, Story book, Document, Identity, Kiosk, Teach, Social, Present).",
   "categories": [
     {
       "id": "occasion",
       "name": "Occasion",
       "about": "Weddings, invitations, certificates, cards, celebrations.",
-      "defaultStyle": "heritage-ornate"
+      "uses": "wedding invitation, birthday, certificate, greeting card",
+      "defaultStyle": "heritage-ornate",
+      "shortlist": [
+        "heritage-ornate",
+        "marigold-festive",
+        "soft-pastel",
+        "luxe-minimal",
+        "storybook-paper"
+      ]
     },
     {
       "id": "story-book",
       "name": "Story book",
       "about": "Picture-book narratives: cream paper, hand-drawn line, flat colour.",
-      "defaultStyle": "storybook-paper"
+      "uses": "children's story, picture book, fable, illustrated tale",
+      "defaultStyle": "storybook-paper",
+      "shortlist": [
+        "storybook-paper",
+        "watercolor-dusk",
+        "paper-craft",
+        "soft-pastel",
+        "heritage-ornate"
+      ]
     },
     {
       "id": "document",
       "name": "Document",
       "about": "Reports, recaps, briefings, brochures that are read.",
-      "defaultStyle": "editorial-quiet"
+      "uses": "meeting recap, report, briefing, brochure",
+      "defaultStyle": "editorial-quiet",
+      "shortlist": [
+        "editorial-quiet",
+        "swiss-grid",
+        "luxe-minimal",
+        "paper-craft"
+      ]
     },
     {
       "id": "identity",
       "name": "Identity",
       "about": "Talking resumes, portfolios, personal and brand showcases.",
-      "defaultStyle": "luxe-minimal"
+      "uses": "talking resume, portfolio, personal brand, about me",
+      "defaultStyle": "luxe-minimal",
+      "shortlist": [
+        "luxe-minimal",
+        "riso-duotone",
+        "editorial-quiet",
+        "cinematic-noir",
+        "glass-aurora"
+      ]
     },
     {
       "id": "kiosk",
       "name": "Kiosk",
       "about": "Unattended looping displays: high contrast, dark, huge type.",
-      "defaultStyle": "kiosk-bold"
+      "uses": "lobby screen, stand display, signage, event loop",
+      "defaultStyle": "kiosk-bold",
+      "shortlist": [
+        "kiosk-bold",
+        "departure-board",
+        "glass-aurora",
+        "kinetic-type",
+        "neon-terminal"
+      ]
     },
     {
       "id": "teach",
       "name": "Teach",
       "about": "Explainers and lessons: friendly, step by step.",
-      "defaultStyle": "soft-pastel"
+      "uses": "lesson, explainer, how it works, training",
+      "defaultStyle": "soft-pastel",
+      "shortlist": [
+        "soft-pastel",
+        "whiteboard-marker",
+        "paper-craft",
+        "blueprint-night",
+        "neon-terminal"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Social",
+      "about": "Vertical short video: YouTube Shorts, Reels, TikTok. Big captions, fast hooks, thumb-safe.",
+      "uses": "YouTube Shorts, Instagram Reels, TikTok, vertical promo, tip clip",
+      "defaultStyle": "shorts-punch",
+      "shortlist": [
+        "shorts-punch",
+        "reel-sunset",
+        "caption-clean",
+        "kinetic-type"
+      ]
     },
     {
       "id": "present",
       "name": "Present",
       "about": "Live talks, pitches and launches with a presenter.",
-      "defaultStyle": "blueprint-night"
+      "uses": "investor pitch, product launch, keynote, strategy talk",
+      "defaultStyle": "blueprint-night",
+      "shortlist": [
+        "blueprint-night",
+        "data-ledger",
+        "cinematic-noir",
+        "kinetic-type",
+        "glass-aurora",
+        "neon-terminal",
+        "editorial-quiet"
+      ]
     }
   ]
 }

@@ -1,0 +1,6 @@
+.ix-style-caption-clean{--ix-ground:#f7f5f0;--ix-ink:#141414;--ix-accent:#0a5bd8;--ix-glow:transparent;--ix-font-display:"Montserrat",serif;--ix-font-text:"Inter",sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-caption-clean h1,.ix-style-caption-clean h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-caption-clean .ix-accent{color:var(--ix-accent)}
+.ix-style-caption-clean .ix-enter{animation:ix-caption-clean-enter 700ms var(--ix-ease) both}
+@keyframes ix-caption-clean-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-caption-clean .ix-enter{animation:none}}

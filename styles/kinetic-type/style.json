@@ -1,8 +1,22 @@
 {
   "id": "kinetic-type",
   "name": "Kinetic Type",
+  "aka": [
+    "kinetic",
+    "typographic"
+  ],
+  "uses": [
+    "Launch teaser",
+    "Feature slam",
+    "Event promo"
+  ],
+  "fits": [
+    "kiosk",
+    "social"
+  ],
   "category": "present",
   "version": "1.0.0",
+  "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
     "name": "Yantrasight"

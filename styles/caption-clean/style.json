@@ -1,0 +1,49 @@
+{
+  "id": "caption-clean",
+  "name": "Caption Clean",
+  "aka": [
+    "captions",
+    "clean-vertical",
+    "tip-card"
+  ],
+  "uses": [
+    "Quick tip",
+    "Talking-head explainer",
+    "How-to short"
+  ],
+  "fits": [],
+  "category": "social",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "vertical",
+    "captions",
+    "explainer",
+    "clean"
+  ],
+  "summary": "Captions rise in quietly, a blue marker draws under the key word.",
+  "palette": {
+    "ground": "#f7f5f0",
+    "ink": "#141414",
+    "accent": "#0a5bd8",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Montserrat",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "snappy"
+  },
+  "avoid": "Emoji walls; more than two lines; one-second captions.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

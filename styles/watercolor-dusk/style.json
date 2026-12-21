@@ -1,0 +1,49 @@
+{
+  "id": "watercolor-dusk",
+  "name": "Watercolor Dusk",
+  "aka": [
+    "watercolor",
+    "watercolour",
+    "dusk"
+  ],
+  "uses": [
+    "Bedtime story",
+    "Memoir",
+    "Illustrated tale"
+  ],
+  "fits": [],
+  "category": "story-book",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "painted",
+    "dreamy",
+    "narrative",
+    "soft"
+  ],
+  "summary": "Washes of colour spread on paper, pencil lines draw first, scenes dissolve into each other.",
+  "palette": {
+    "ground": "#f4f1ea",
+    "ink": "#2f3a4a",
+    "accent": "#c4577a",
+    "glow": "#7aa6c9"
+  },
+  "fonts": {
+    "display": "Caveat",
+    "text": "Quicksand",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Crisp vector outlines; fast cuts.",
+  "requires": {
+    "ix": "0.3"
+  }
+}
