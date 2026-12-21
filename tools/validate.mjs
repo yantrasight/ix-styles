@@ -21,5 +21,5 @@ for (const [id, m] of Object.entries(meta)) {
   for (const c of cats) if (c.shortlist.includes(id) && c.id !== m.category && !(m.fits || []).includes(c.id)) { console.error(`${id}: in shortlist of ${c.id} but fits does not list it`); bad++; }
 }
 for (const c of cats) if (!styles.includes(c.defaultStyle)) { console.error(`categories.json: default ${c.defaultStyle} for ${c.id} has no style folder`); bad++; }
-for (const s of styles) { const e = validateStyle(root, s, ids); if (e.length) { bad++; console.error(`FAIL ${s}\n  ` + e.join('\n  ')); } }
+for (const s of styles) { const e = validateStyle(root, s, ids, Object.fromEntries(cats.map(c => [c.id, c.frames]))); if (e.length) { bad++; console.error(`FAIL ${s}\n  ` + e.join('\n  ')); } }
 console.log(`${styles.length} styles, ${bad} failing`); process.exit(bad ? 1 : 0);

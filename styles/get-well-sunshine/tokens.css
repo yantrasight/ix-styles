@@ -1,0 +1,48 @@
+.ix-style-get-well-sunshine{--ix-ground:#fffbe8;--ix-ink:#2d3142;--ix-accent:#f4a300;--ix-glow:#7cc6d6;--ix-font-display:'Fredoka','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Nunito','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.34,1.4,.64,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-get-well-sunshine h1,.ix-style-get-well-sunshine h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-get-well-sunshine .ix-accent{color:var(--ix-accent)}
+.ix-style-get-well-sunshine .ix-enter{animation:ix-get-well-sunshine-enter 700ms var(--ix-ease) both}
+@keyframes ix-get-well-sunshine-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-get-well-sunshine .ix-enter{animation:none}}
+.ix-style-get-well-sunshine .ix-enter,.ix-style-get-well-sunshine .ix-pop,.ix-style-get-well-sunshine .ix-stamp,.ix-style-get-well-sunshine .ix-slam,.ix-style-get-well-sunshine .ix-slide,.ix-style-get-well-sunshine .ix-flip,.ix-style-get-well-sunshine .ix-snap,.ix-style-get-well-sunshine .ix-breathe,.ix-style-get-well-sunshine .ix-swell,.ix-style-get-well-sunshine .ix-drift,.ix-style-get-well-sunshine .ix-bloom,.ix-style-get-well-sunshine .ix-sway,.ix-style-get-well-sunshine .ix-push,.ix-style-get-well-sunshine .ix-bleed,.ix-style-get-well-sunshine .ix-nudge,.ix-style-get-well-sunshine .ix-progress,.ix-style-get-well-sunshine .ix-travel,.ix-style-get-well-sunshine .ix-shimmer,.ix-style-get-well-sunshine .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-get-well-sunshine .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-get-well-sunshine-draw 1760ms cubic-bezier(.34,1.4,.64,1) both}
+.ix-style-get-well-sunshine .ix-late{animation-delay:990ms}
+.ix-style-get-well-sunshine .ix-pop,.ix-style-get-well-sunshine .ix-stamp{animation:ix-get-well-sunshine-pop 660ms cubic-bezier(.34,1.4,.64,1) both}
+.ix-style-get-well-sunshine .ix-slam{animation:ix-get-well-sunshine-slam 385ms cubic-bezier(.34,1.4,.64,1) both}
+.ix-style-get-well-sunshine .ix-slide{animation:ix-get-well-sunshine-slide 880ms cubic-bezier(.34,1.4,.64,1) both}
+.ix-style-get-well-sunshine .ix-flip{animation:ix-get-well-sunshine-flip 550ms steps(4) both}
+.ix-style-get-well-sunshine .ix-type{animation:ix-get-well-sunshine-type 550ms steps(6) both}
+.ix-style-get-well-sunshine .ix-snap{animation:ix-get-well-sunshine-pop 330ms cubic-bezier(.34,1.4,.64,1) both}
+.ix-style-get-well-sunshine .ix-travel{animation:ix-get-well-sunshine-travel 2640ms cubic-bezier(.34,1.4,.64,1) infinite}
+.ix-style-get-well-sunshine .ix-pulse,.ix-style-get-well-sunshine .ix-flicker{animation:ix-get-well-sunshine-flicker 3300ms ease-in-out infinite}
+.ix-style-get-well-sunshine .ix-blink{animation:ix-get-well-sunshine-blink 1s steps(2) infinite}
+.ix-style-get-well-sunshine .ix-breathe,.ix-style-get-well-sunshine .ix-swell{animation:ix-get-well-sunshine-breathe 6600ms ease-in-out infinite}
+.ix-style-get-well-sunshine .ix-drift,.ix-style-get-well-sunshine .ix-bloom{animation:ix-get-well-sunshine-drift 15400ms ease-in-out infinite alternate}
+.ix-style-get-well-sunshine .ix-sway{animation:ix-get-well-sunshine-sway 5500ms ease-in-out infinite alternate}
+.ix-style-get-well-sunshine .ix-push{animation:ix-get-well-sunshine-push 13200ms linear both}
+.ix-style-get-well-sunshine .ix-bleed{animation:ix-get-well-sunshine-bleed 2640ms cubic-bezier(.34,1.4,.64,1) both}
+.ix-style-get-well-sunshine .ix-shimmer{animation:ix-get-well-sunshine-shimmer 4400ms cubic-bezier(.34,1.4,.64,1) infinite}
+.ix-style-get-well-sunshine .ix-scan{animation:ix-get-well-sunshine-scan 6600ms linear infinite}
+.ix-style-get-well-sunshine .ix-flow{animation:ix-get-well-sunshine-flow 1320ms linear infinite}
+.ix-style-get-well-sunshine .ix-nudge{animation:ix-get-well-sunshine-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-get-well-sunshine .ix-progress{transform-origin:left;animation:ix-get-well-sunshine-grow 12s linear infinite}
+@keyframes ix-get-well-sunshine-draw{to{stroke-dashoffset:0}}
+@keyframes ix-get-well-sunshine-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-get-well-sunshine-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-get-well-sunshine-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-get-well-sunshine-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-get-well-sunshine-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-get-well-sunshine-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-get-well-sunshine-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-get-well-sunshine-blink{50%{opacity:0}}
+@keyframes ix-get-well-sunshine-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-get-well-sunshine-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-get-well-sunshine-sway{to{transform:translateY(6px)}}
+@keyframes ix-get-well-sunshine-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-get-well-sunshine-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-get-well-sunshine-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-get-well-sunshine-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-get-well-sunshine-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-get-well-sunshine-nudge{to{transform:translateX(18px)}}
+@keyframes ix-get-well-sunshine-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-get-well-sunshine svg *{animation:none}}

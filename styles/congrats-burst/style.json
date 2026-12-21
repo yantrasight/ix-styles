@@ -1,0 +1,55 @@
+{
+  "id": "congrats-burst",
+  "name": "Congrats Burst",
+  "aka": [
+    "congrats",
+    "well-done"
+  ],
+  "uses": [
+    "Congratulations",
+    "Promotion wish",
+    "Graduation card"
+  ],
+  "fits": [],
+  "category": "greetings",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "congratulations",
+    "celebration",
+    "gold",
+    "loud",
+    "achievement"
+  ],
+  "summary": "The burst spins in, the word slams, streamers fall.",
+  "palette": {
+    "ground": "#111111",
+    "ink": "#ffffff",
+    "accent": "#ffd23f",
+    "glow": "#7b61ff"
+  },
+  "fonts": {
+    "display": "Archivo Black",
+    "text": "Archivo",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.2,.9,.3,1.2)",
+    "tempo": "fast"
+  },
+  "avoid": "Small type; more than two accents.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "greeting-card",
+    "label": "Greeting card 5 x 7 in",
+    "width": 1500,
+    "height": 2100,
+    "orientation": "portrait"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "eid-lantern",
+  "name": "Eid Lantern",
+  "aka": [
+    "eid-mubarak",
+    "ramadan"
+  ],
+  "uses": [
+    "Eid Mubarak",
+    "Ramadan greeting",
+    "Iftar invite"
+  ],
+  "fits": [],
+  "category": "greetings",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "eid",
+    "festival",
+    "lantern",
+    "crescent",
+    "teal"
+  ],
+  "summary": "Lanterns sway, the crescent glows, stars twinkle.",
+  "palette": {
+    "ground": "#0c3b3a",
+    "ink": "#f7f0e1",
+    "accent": "#e7c46a",
+    "glow": "#7fc7b5"
+  },
+  "fonts": {
+    "display": "Amiri",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Busy patterns behind text.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "greeting-card",
+    "label": "Greeting card 5 x 7 in",
+    "width": 1500,
+    "height": 2100,
+    "orientation": "portrait"
+  }
+}

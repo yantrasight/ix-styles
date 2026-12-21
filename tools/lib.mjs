@@ -2,6 +2,16 @@
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 export const CAPS = { file: 200 * 1024, style: 1024 * 1024, note: 5000, noteWords: 700 };
 export const FILE_OK = new Set(['style.json', 'tokens.css', 'art-direction.md', 'sample.slide.html', 'preview.svg', 'preview.webp', 'preview.png']);
+export const VARIANT_RE = /^preview\.[a-z0-9]+(-[a-z0-9]+)*\.svg$/; // one preview per extra category the style fits, in that category's frame
+const FRAME_KINDS = new Set(['card', 'greeting-card', 'spread', 'page', 'business-card', 'signage', 'slide', 'vertical-video']);
+export function validateFrame(f, where) {
+  const errs = [];
+  if (!f || typeof f !== 'object') return [`${where}: missing frame`];
+  if (!FRAME_KINDS.has(f.kind)) errs.push(`${where}: unknown frame kind ${f.kind}`);
+  if (!(Number.isInteger(f.width) && Number.isInteger(f.height) && f.width > 0 && f.height > 0 && f.width <= 8000 && f.height <= 8000)) errs.push(`${where}: width and height must be whole pixels up to 8000`);
+  if (f.orientation !== (f.width > f.height ? 'landscape' : f.width < f.height ? 'portrait' : 'square')) errs.push(`${where}: orientation does not match width and height`);
+  return errs;
+}
 const AT_OK = new Set(['keyframes', 'media', 'supports']);
 const PROP_OK = /^(--[\w-]+|color|background(-[a-z]+)?|border(-[a-z]+)*|outline(-[a-z]+)*|box-shadow|text-shadow|opacity|filter|backdrop-filter|mix-blend-mode|transform(-[a-z]+)?|translate|rotate|scale|transition(-[a-z]+)?|animation(-[a-z]+)?|font(-[a-z]+)*|letter-spacing|line-height|text-(align|transform|decoration|indent|wrap)|word-spacing|white-space|margin(-[a-z]+)*|padding(-[a-z]+)*|display|flex(-[a-z]+)*|grid(-[a-z]+)*|gap|row-gap|column-gap|align-[a-z]+|justify-[a-z]+|place-[a-z]+|width|height|min-(width|height)|max-(width|height)|aspect-ratio|border-radius|clip-path|stroke(-[a-z]+)*|fill(-[a-z]+)?|stop-color|object-fit|overflow|z-index|stroke-dash(array|offset)|will-change)$/;
 const BAD_VALUE = [/url\s*\((?!\s*['"]?#)/i, /@import/i, /expression\s*\(/i, /behavior\s*:/i, /-moz-binding/i, /image-set\s*\(/i, /\bsrc\s*\(/i, /element\s*\(/i, /cross-fade\s*\(/i, /attr\s*\(/i, /javascript:/i, /<\s*\/?\s*(script|style|iframe|object|embed|link|meta)/i, /\\[0-9a-f]{1,6}\s?/i /* css escapes hide tokens */];
@@ -84,14 +94,14 @@ export function validateSvg(svg) {
 }
 export function sha256(buf) { return crypto.createHash('sha256').update(buf).digest('hex'); }
 export function listStyles(root) { const d = path.join(root, 'styles'); return fs.existsSync(d) ? fs.readdirSync(d).filter(n => !n.startsWith('_') && fs.statSync(path.join(d, n)).isDirectory()).sort() : []; }
-export function validateStyle(root, id, categoryIds) {
+export function validateStyle(root, id, categoryIds, categoryFrames) {
   const errs = [], dir = path.join(root, 'styles', id);
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) errs.push('id must be lowercase letters, digits, hyphens');
   let total = 0;
   for (const f of fs.readdirSync(dir)) {
     const p = path.join(dir, f), st = fs.lstatSync(p);
     if (st.isSymbolicLink() || !st.isFile()) errs.push(`${f}: not a plain file`);
-    else if (!FILE_OK.has(f)) errs.push(`${f}: file type not allowed`);
+    else if (!FILE_OK.has(f) && !VARIANT_RE.test(f)) errs.push(`${f}: file type not allowed`);
     else { total += st.size; if (st.size > CAPS.file) errs.push(`${f}: over ${CAPS.file} bytes`); }
   }
   if (total > CAPS.style) errs.push('style over 1 MB');
@@ -106,6 +116,14 @@ export function validateStyle(root, id, categoryIds) {
   if (!/^\d+\.\d+\.\d+$/.test(meta.version || '')) errs.push('style.json: version must be x.y.z');
   if (meta.aka != null && !(Array.isArray(meta.aka) && meta.aka.length <= 8 && meta.aka.every(a => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(a)))) errs.push('style.json: aka must be up to 8 lowercase names');
   if (!Array.isArray(meta.tags) || meta.tags.length > 12) errs.push('style.json: tags must be a list of at most 12');
+  errs.push(...validateFrame(meta.frame, 'style.json frame'));
+  if (meta.frame && categoryFrames && !(categoryFrames[meta.category] || []).includes(meta.frame.kind)) errs.push(`style.json: frame kind ${meta.frame.kind} does not suit ${meta.category}`);
+  for (const [k, f] of Object.entries(meta.variants || {})) {
+    if (!(meta.fits || []).includes(k)) errs.push(`style.json: variant ${k} is not in fits`);
+    errs.push(...validateFrame(f, `style.json variant ${k}`));
+    if (!fs.existsSync(path.join(dir, `preview.${k}.svg`))) errs.push(`preview.${k}.svg: missing for variant ${k}`);
+  }
+  for (const f of fs.readdirSync(dir).filter(n => VARIANT_RE.test(n))) { const k = f.slice(8, -4); if (!(meta.variants || {})[k]) errs.push(`${f}: no matching variant in style.json`); else errs.push(...validateSvg(rd(f)).map(e => `${f}: ` + e)); }
   errs.push(...validateCss(rd('tokens.css'), id).map(e => 'tokens.css: ' + e));
   errs.push(...validateNote(rd('art-direction.md')), ...validateSections(rd('art-direction.md')), ...validateSample(rd('sample.slide.html')));
   if (fs.existsSync(path.join(dir, 'preview.svg'))) errs.push(...validateSvg(rd('preview.svg')));

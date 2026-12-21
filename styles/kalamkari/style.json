@@ -10,9 +10,7 @@
     "Heritage tour",
     "Craft brand"
   ],
-  "fits": [
-    "occasion"
-  ],
+  "fits": [],
   "category": "story-book",
   "version": "1.0.0",
   "status": "verified",
@@ -46,5 +44,12 @@
   "avoid": "Hard digital colours; perfect symmetry.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "spread",
+    "label": "Picture-book spread, two 8 x 8 in pages",
+    "width": 2400,
+    "height": 1200,
+    "orientation": "landscape"
   }
 }

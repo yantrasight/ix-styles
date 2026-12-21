@@ -1,0 +1,55 @@
+{
+  "id": "birthday-confetti",
+  "name": "Birthday Confetti",
+  "aka": [
+    "birthday",
+    "happy-birthday"
+  ],
+  "uses": [
+    "Birthday card",
+    "Birthday wish",
+    "Party invite"
+  ],
+  "fits": [],
+  "category": "greetings",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "birthday",
+    "party",
+    "confetti",
+    "balloons",
+    "bright"
+  ],
+  "summary": "Balloons float up, confetti falls, the name pops in.",
+  "palette": {
+    "ground": "#fff7ec",
+    "ink": "#2b1d3a",
+    "accent": "#ff4f7b",
+    "glow": "#ffc531"
+  },
+  "fonts": {
+    "display": "Baloo 2",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.4,.5,1)",
+    "tempo": "bouncy"
+  },
+  "avoid": "Rainbow everything; tiny text.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "greeting-card",
+    "label": "Greeting card 5 x 7 in",
+    "width": 1500,
+    "height": 2100,
+    "orientation": "portrait"
+  }
+}

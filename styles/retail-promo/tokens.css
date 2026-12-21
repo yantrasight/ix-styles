@@ -1,0 +1,48 @@
+.ix-style-retail-promo{--ix-ground:#c8001f;--ix-ink:#ffffff;--ix-accent:#ffe14d;--ix-glow:transparent;--ix-font-display:'Archivo Black','Arial Black',Impact,sans-serif;--ix-font-text:'Archivo','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.2,.9,.3,1.2);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-retail-promo h1,.ix-style-retail-promo h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-retail-promo .ix-accent{color:var(--ix-accent)}
+.ix-style-retail-promo .ix-enter{animation:ix-retail-promo-enter 700ms var(--ix-ease) both}
+@keyframes ix-retail-promo-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-retail-promo .ix-enter{animation:none}}
+.ix-style-retail-promo .ix-enter,.ix-style-retail-promo .ix-pop,.ix-style-retail-promo .ix-stamp,.ix-style-retail-promo .ix-slam,.ix-style-retail-promo .ix-slide,.ix-style-retail-promo .ix-flip,.ix-style-retail-promo .ix-snap,.ix-style-retail-promo .ix-breathe,.ix-style-retail-promo .ix-swell,.ix-style-retail-promo .ix-drift,.ix-style-retail-promo .ix-bloom,.ix-style-retail-promo .ix-sway,.ix-style-retail-promo .ix-push,.ix-style-retail-promo .ix-bleed,.ix-style-retail-promo .ix-nudge,.ix-style-retail-promo .ix-progress,.ix-style-retail-promo .ix-travel,.ix-style-retail-promo .ix-shimmer,.ix-style-retail-promo .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-retail-promo .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-retail-promo-draw 960ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-retail-promo .ix-late{animation-delay:540ms}
+.ix-style-retail-promo .ix-pop,.ix-style-retail-promo .ix-stamp{animation:ix-retail-promo-pop 360ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-retail-promo .ix-slam{animation:ix-retail-promo-slam 210ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-retail-promo .ix-slide{animation:ix-retail-promo-slide 480ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-retail-promo .ix-flip{animation:ix-retail-promo-flip 300ms steps(4) both}
+.ix-style-retail-promo .ix-type{animation:ix-retail-promo-type 300ms steps(6) both}
+.ix-style-retail-promo .ix-snap{animation:ix-retail-promo-pop 180ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-retail-promo .ix-travel{animation:ix-retail-promo-travel 1440ms cubic-bezier(.2,.9,.3,1.2) infinite}
+.ix-style-retail-promo .ix-pulse,.ix-style-retail-promo .ix-flicker{animation:ix-retail-promo-flicker 1800ms ease-in-out infinite}
+.ix-style-retail-promo .ix-blink{animation:ix-retail-promo-blink 1s steps(2) infinite}
+.ix-style-retail-promo .ix-breathe,.ix-style-retail-promo .ix-swell{animation:ix-retail-promo-breathe 3600ms ease-in-out infinite}
+.ix-style-retail-promo .ix-drift,.ix-style-retail-promo .ix-bloom{animation:ix-retail-promo-drift 8400ms ease-in-out infinite alternate}
+.ix-style-retail-promo .ix-sway{animation:ix-retail-promo-sway 3000ms ease-in-out infinite alternate}
+.ix-style-retail-promo .ix-push{animation:ix-retail-promo-push 7200ms linear both}
+.ix-style-retail-promo .ix-bleed{animation:ix-retail-promo-bleed 1440ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-retail-promo .ix-shimmer{animation:ix-retail-promo-shimmer 2400ms cubic-bezier(.2,.9,.3,1.2) infinite}
+.ix-style-retail-promo .ix-scan{animation:ix-retail-promo-scan 3600ms linear infinite}
+.ix-style-retail-promo .ix-flow{animation:ix-retail-promo-flow 720ms linear infinite}
+.ix-style-retail-promo .ix-nudge{animation:ix-retail-promo-nudge 960ms ease-in-out infinite alternate}
+.ix-style-retail-promo .ix-progress{transform-origin:left;animation:ix-retail-promo-grow 12s linear infinite}
+@keyframes ix-retail-promo-draw{to{stroke-dashoffset:0}}
+@keyframes ix-retail-promo-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-retail-promo-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-retail-promo-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-retail-promo-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-retail-promo-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-retail-promo-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-retail-promo-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-retail-promo-blink{50%{opacity:0}}
+@keyframes ix-retail-promo-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-retail-promo-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-retail-promo-sway{to{transform:translateY(6px)}}
+@keyframes ix-retail-promo-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-retail-promo-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-retail-promo-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-retail-promo-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-retail-promo-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-retail-promo-nudge{to{transform:translateX(18px)}}
+@keyframes ix-retail-promo-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-retail-promo svg *{animation:none}}

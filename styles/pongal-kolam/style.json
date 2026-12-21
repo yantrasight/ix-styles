@@ -1,0 +1,56 @@
+{
+  "id": "pongal-kolam",
+  "name": "Pongal Kolam",
+  "aka": [
+    "sankranti",
+    "kolam",
+    "makar-sankranti"
+  ],
+  "uses": [
+    "Pongal wishes",
+    "Sankranti greeting",
+    "Harvest festival"
+  ],
+  "fits": [],
+  "category": "greetings",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "pongal",
+    "sankranti",
+    "harvest",
+    "kolam",
+    "indian"
+  ],
+  "summary": "The kolam draws line by line, the pot bubbles over, the sun rises.",
+  "palette": {
+    "ground": "#fdf3e1",
+    "ink": "#3b1f0e",
+    "accent": "#d94a1e",
+    "glow": "#2e7d32"
+  },
+  "fonts": {
+    "display": "Gotu",
+    "text": "Mukta",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "warm"
+  },
+  "avoid": "Clutter over the kolam.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "greeting-card",
+    "label": "Greeting card 5 x 7 in",
+    "width": 1500,
+    "height": 2100,
+    "orientation": "portrait"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "museum-label",
+  "name": "Museum Label",
+  "aka": [
+    "gallery",
+    "exhibit",
+    "museum"
+  ],
+  "uses": [
+    "Museum screen",
+    "Gallery label",
+    "Exhibit loop"
+  ],
+  "fits": [
+    "story-book"
+  ],
+  "category": "kiosk",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "museum",
+    "gallery",
+    "exhibit",
+    "dark",
+    "label"
+  ],
+  "summary": "The spotlight rises, the label appears calmly, long holds.",
+  "palette": {
+    "ground": "#1b1b1b",
+    "ink": "#ece7dd",
+    "accent": "#b89c6a",
+    "glow": null
+  },
+  "fonts": {
+    "display": "EB Garamond",
+    "text": "Work Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Long paragraphs; bright colours.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "signage",
+    "label": "Signage 1080p landscape",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "story-book": {
+      "kind": "spread",
+      "label": "Picture-book spread, two 8 x 8 in pages",
+      "width": 2400,
+      "height": 1200,
+      "orientation": "landscape"
+    }
+  }
+}

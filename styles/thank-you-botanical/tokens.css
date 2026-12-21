@@ -1,0 +1,48 @@
+.ix-style-thank-you-botanical{--ix-ground:#f4f1ea;--ix-ink:#26332b;--ix-accent:#5f7f52;--ix-glow:#d9a38b;--ix-font-display:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.25,.1,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-thank-you-botanical h1,.ix-style-thank-you-botanical h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-thank-you-botanical .ix-accent{color:var(--ix-accent)}
+.ix-style-thank-you-botanical .ix-enter{animation:ix-thank-you-botanical-enter 700ms var(--ix-ease) both}
+@keyframes ix-thank-you-botanical-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-thank-you-botanical .ix-enter{animation:none}}
+.ix-style-thank-you-botanical .ix-enter,.ix-style-thank-you-botanical .ix-pop,.ix-style-thank-you-botanical .ix-stamp,.ix-style-thank-you-botanical .ix-slam,.ix-style-thank-you-botanical .ix-slide,.ix-style-thank-you-botanical .ix-flip,.ix-style-thank-you-botanical .ix-snap,.ix-style-thank-you-botanical .ix-breathe,.ix-style-thank-you-botanical .ix-swell,.ix-style-thank-you-botanical .ix-drift,.ix-style-thank-you-botanical .ix-bloom,.ix-style-thank-you-botanical .ix-sway,.ix-style-thank-you-botanical .ix-push,.ix-style-thank-you-botanical .ix-bleed,.ix-style-thank-you-botanical .ix-nudge,.ix-style-thank-you-botanical .ix-progress,.ix-style-thank-you-botanical .ix-travel,.ix-style-thank-you-botanical .ix-shimmer,.ix-style-thank-you-botanical .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-thank-you-botanical .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-thank-you-botanical-draw 2880ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-late{animation-delay:1620ms}
+.ix-style-thank-you-botanical .ix-pop,.ix-style-thank-you-botanical .ix-stamp{animation:ix-thank-you-botanical-pop 1080ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-slam{animation:ix-thank-you-botanical-slam 630ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-slide{animation:ix-thank-you-botanical-slide 1440ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-flip{animation:ix-thank-you-botanical-flip 900ms steps(4) both}
+.ix-style-thank-you-botanical .ix-type{animation:ix-thank-you-botanical-type 900ms steps(6) both}
+.ix-style-thank-you-botanical .ix-snap{animation:ix-thank-you-botanical-pop 540ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-travel{animation:ix-thank-you-botanical-travel 4320ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-thank-you-botanical .ix-pulse,.ix-style-thank-you-botanical .ix-flicker{animation:ix-thank-you-botanical-flicker 5400ms ease-in-out infinite}
+.ix-style-thank-you-botanical .ix-blink{animation:ix-thank-you-botanical-blink 1s steps(2) infinite}
+.ix-style-thank-you-botanical .ix-breathe,.ix-style-thank-you-botanical .ix-swell{animation:ix-thank-you-botanical-breathe 10800ms ease-in-out infinite}
+.ix-style-thank-you-botanical .ix-drift,.ix-style-thank-you-botanical .ix-bloom{animation:ix-thank-you-botanical-drift 25200ms ease-in-out infinite alternate}
+.ix-style-thank-you-botanical .ix-sway{animation:ix-thank-you-botanical-sway 9000ms ease-in-out infinite alternate}
+.ix-style-thank-you-botanical .ix-push{animation:ix-thank-you-botanical-push 21600ms linear both}
+.ix-style-thank-you-botanical .ix-bleed{animation:ix-thank-you-botanical-bleed 4320ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-shimmer{animation:ix-thank-you-botanical-shimmer 7200ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-thank-you-botanical .ix-scan{animation:ix-thank-you-botanical-scan 10800ms linear infinite}
+.ix-style-thank-you-botanical .ix-flow{animation:ix-thank-you-botanical-flow 2160ms linear infinite}
+.ix-style-thank-you-botanical .ix-nudge{animation:ix-thank-you-botanical-nudge 2880ms ease-in-out infinite alternate}
+.ix-style-thank-you-botanical .ix-progress{transform-origin:left;animation:ix-thank-you-botanical-grow 12s linear infinite}
+@keyframes ix-thank-you-botanical-draw{to{stroke-dashoffset:0}}
+@keyframes ix-thank-you-botanical-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-thank-you-botanical-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-thank-you-botanical-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-thank-you-botanical-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-thank-you-botanical-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-thank-you-botanical-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-thank-you-botanical-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-thank-you-botanical-blink{50%{opacity:0}}
+@keyframes ix-thank-you-botanical-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-thank-you-botanical-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-thank-you-botanical-sway{to{transform:translateY(6px)}}
+@keyframes ix-thank-you-botanical-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-thank-you-botanical-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-thank-you-botanical-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-thank-you-botanical-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-thank-you-botanical-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-thank-you-botanical-nudge{to{transform:translateX(18px)}}
+@keyframes ix-thank-you-botanical-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-thank-you-botanical svg *{animation:none}}

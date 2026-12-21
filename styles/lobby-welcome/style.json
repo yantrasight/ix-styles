@@ -1,0 +1,66 @@
+{
+  "id": "lobby-welcome",
+  "name": "Lobby Welcome",
+  "aka": [
+    "reception",
+    "welcome-screen"
+  ],
+  "uses": [
+    "Office lobby",
+    "Hotel reception",
+    "Campus screen"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "kiosk",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "lobby",
+    "welcome",
+    "clock",
+    "calm",
+    "dark"
+  ],
+  "summary": "The greeting fades between languages, the clock ticks, a slow light drifts.",
+  "palette": {
+    "ground": "#0f1a24",
+    "ink": "#f4f1ea",
+    "accent": "#e6b450",
+    "glow": "#2b5876"
+  },
+  "fonts": {
+    "display": "Sora",
+    "text": "Sora",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Small type; fast changes.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "signage",
+    "label": "Signage 1080p landscape",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "identity": {
+      "kind": "business-card",
+      "label": "Business card 3.5 x 2 in",
+      "width": 1050,
+      "height": 600,
+      "orientation": "landscape"
+    }
+  }
+}

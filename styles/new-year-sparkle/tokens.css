@@ -1,0 +1,48 @@
+.ix-style-new-year-sparkle{--ix-ground:#0b0f24;--ix-ink:#f4efe3;--ix-accent:#d8b45a;--ix-glow:#9fb4ff;--ix-font-display:'Bodoni Moda',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.25,.1,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-new-year-sparkle h1,.ix-style-new-year-sparkle h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-new-year-sparkle .ix-accent{color:var(--ix-accent)}
+.ix-style-new-year-sparkle .ix-enter{animation:ix-new-year-sparkle-enter 700ms var(--ix-ease) both}
+@keyframes ix-new-year-sparkle-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-new-year-sparkle .ix-enter{animation:none}}
+.ix-style-new-year-sparkle .ix-enter,.ix-style-new-year-sparkle .ix-pop,.ix-style-new-year-sparkle .ix-stamp,.ix-style-new-year-sparkle .ix-slam,.ix-style-new-year-sparkle .ix-slide,.ix-style-new-year-sparkle .ix-flip,.ix-style-new-year-sparkle .ix-snap,.ix-style-new-year-sparkle .ix-breathe,.ix-style-new-year-sparkle .ix-swell,.ix-style-new-year-sparkle .ix-drift,.ix-style-new-year-sparkle .ix-bloom,.ix-style-new-year-sparkle .ix-sway,.ix-style-new-year-sparkle .ix-push,.ix-style-new-year-sparkle .ix-bleed,.ix-style-new-year-sparkle .ix-nudge,.ix-style-new-year-sparkle .ix-progress,.ix-style-new-year-sparkle .ix-travel,.ix-style-new-year-sparkle .ix-shimmer,.ix-style-new-year-sparkle .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-new-year-sparkle .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-new-year-sparkle-draw 2400ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-new-year-sparkle .ix-late{animation-delay:1350ms}
+.ix-style-new-year-sparkle .ix-pop,.ix-style-new-year-sparkle .ix-stamp{animation:ix-new-year-sparkle-pop 900ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-new-year-sparkle .ix-slam{animation:ix-new-year-sparkle-slam 525ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-new-year-sparkle .ix-slide{animation:ix-new-year-sparkle-slide 1200ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-new-year-sparkle .ix-flip{animation:ix-new-year-sparkle-flip 750ms steps(4) both}
+.ix-style-new-year-sparkle .ix-type{animation:ix-new-year-sparkle-type 750ms steps(6) both}
+.ix-style-new-year-sparkle .ix-snap{animation:ix-new-year-sparkle-pop 450ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-new-year-sparkle .ix-travel{animation:ix-new-year-sparkle-travel 3600ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-new-year-sparkle .ix-pulse,.ix-style-new-year-sparkle .ix-flicker{animation:ix-new-year-sparkle-flicker 4500ms ease-in-out infinite}
+.ix-style-new-year-sparkle .ix-blink{animation:ix-new-year-sparkle-blink 1s steps(2) infinite}
+.ix-style-new-year-sparkle .ix-breathe,.ix-style-new-year-sparkle .ix-swell{animation:ix-new-year-sparkle-breathe 9000ms ease-in-out infinite}
+.ix-style-new-year-sparkle .ix-drift,.ix-style-new-year-sparkle .ix-bloom{animation:ix-new-year-sparkle-drift 21000ms ease-in-out infinite alternate}
+.ix-style-new-year-sparkle .ix-sway{animation:ix-new-year-sparkle-sway 7500ms ease-in-out infinite alternate}
+.ix-style-new-year-sparkle .ix-push{animation:ix-new-year-sparkle-push 18000ms linear both}
+.ix-style-new-year-sparkle .ix-bleed{animation:ix-new-year-sparkle-bleed 3600ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-new-year-sparkle .ix-shimmer{animation:ix-new-year-sparkle-shimmer 6000ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-new-year-sparkle .ix-scan{animation:ix-new-year-sparkle-scan 9000ms linear infinite}
+.ix-style-new-year-sparkle .ix-flow{animation:ix-new-year-sparkle-flow 1800ms linear infinite}
+.ix-style-new-year-sparkle .ix-nudge{animation:ix-new-year-sparkle-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-new-year-sparkle .ix-progress{transform-origin:left;animation:ix-new-year-sparkle-grow 12s linear infinite}
+@keyframes ix-new-year-sparkle-draw{to{stroke-dashoffset:0}}
+@keyframes ix-new-year-sparkle-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-new-year-sparkle-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-new-year-sparkle-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-new-year-sparkle-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-new-year-sparkle-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-new-year-sparkle-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-new-year-sparkle-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-new-year-sparkle-blink{50%{opacity:0}}
+@keyframes ix-new-year-sparkle-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-new-year-sparkle-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-new-year-sparkle-sway{to{transform:translateY(6px)}}
+@keyframes ix-new-year-sparkle-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-new-year-sparkle-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-new-year-sparkle-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-new-year-sparkle-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-new-year-sparkle-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-new-year-sparkle-nudge{to{transform:translateX(18px)}}
+@keyframes ix-new-year-sparkle-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-new-year-sparkle svg *{animation:none}}

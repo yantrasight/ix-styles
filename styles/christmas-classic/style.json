@@ -1,0 +1,55 @@
+{
+  "id": "christmas-classic",
+  "name": "Christmas Classic",
+  "aka": [
+    "xmas",
+    "holiday-card"
+  ],
+  "uses": [
+    "Christmas card",
+    "Season's greetings",
+    "Holiday party invite"
+  ],
+  "fits": [],
+  "category": "greetings",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "christmas",
+    "western",
+    "festive",
+    "snow",
+    "classic"
+  ],
+  "summary": "Snow drifts down, the star shimmers once, the ribbon draws.",
+  "palette": {
+    "ground": "#133a2b",
+    "ink": "#f8f1e4",
+    "accent": "#c8102e",
+    "glow": "#e3b04b"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "text": "Lora",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Neon; too many ornaments.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "greeting-card",
+    "label": "Greeting card 5 x 7 in",
+    "width": 1500,
+    "height": 2100,
+    "orientation": "portrait"
+  }
+}

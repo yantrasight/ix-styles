@@ -1,0 +1,48 @@
+.ix-style-garden-floral{--ix-ground:#fdf7f4;--ix-ink:#3c2a34;--ix-accent:#d9708e;--ix-glow:#6f9a6b;--ix-font-display:'Playfair Display',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-garden-floral h1,.ix-style-garden-floral h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-garden-floral .ix-accent{color:var(--ix-accent)}
+.ix-style-garden-floral .ix-enter{animation:ix-garden-floral-enter 700ms var(--ix-ease) both}
+@keyframes ix-garden-floral-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-garden-floral .ix-enter{animation:none}}
+.ix-style-garden-floral .ix-enter,.ix-style-garden-floral .ix-pop,.ix-style-garden-floral .ix-stamp,.ix-style-garden-floral .ix-slam,.ix-style-garden-floral .ix-slide,.ix-style-garden-floral .ix-flip,.ix-style-garden-floral .ix-snap,.ix-style-garden-floral .ix-breathe,.ix-style-garden-floral .ix-swell,.ix-style-garden-floral .ix-drift,.ix-style-garden-floral .ix-bloom,.ix-style-garden-floral .ix-sway,.ix-style-garden-floral .ix-push,.ix-style-garden-floral .ix-bleed,.ix-style-garden-floral .ix-nudge,.ix-style-garden-floral .ix-progress,.ix-style-garden-floral .ix-travel,.ix-style-garden-floral .ix-shimmer,.ix-style-garden-floral .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-garden-floral .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-garden-floral-draw 1760ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-garden-floral .ix-late{animation-delay:990ms}
+.ix-style-garden-floral .ix-pop,.ix-style-garden-floral .ix-stamp{animation:ix-garden-floral-pop 660ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-garden-floral .ix-slam{animation:ix-garden-floral-slam 385ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-garden-floral .ix-slide{animation:ix-garden-floral-slide 880ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-garden-floral .ix-flip{animation:ix-garden-floral-flip 550ms steps(4) both}
+.ix-style-garden-floral .ix-type{animation:ix-garden-floral-type 550ms steps(6) both}
+.ix-style-garden-floral .ix-snap{animation:ix-garden-floral-pop 330ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-garden-floral .ix-travel{animation:ix-garden-floral-travel 2640ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-garden-floral .ix-pulse,.ix-style-garden-floral .ix-flicker{animation:ix-garden-floral-flicker 3300ms ease-in-out infinite}
+.ix-style-garden-floral .ix-blink{animation:ix-garden-floral-blink 1s steps(2) infinite}
+.ix-style-garden-floral .ix-breathe,.ix-style-garden-floral .ix-swell{animation:ix-garden-floral-breathe 6600ms ease-in-out infinite}
+.ix-style-garden-floral .ix-drift,.ix-style-garden-floral .ix-bloom{animation:ix-garden-floral-drift 15400ms ease-in-out infinite alternate}
+.ix-style-garden-floral .ix-sway{animation:ix-garden-floral-sway 5500ms ease-in-out infinite alternate}
+.ix-style-garden-floral .ix-push{animation:ix-garden-floral-push 13200ms linear both}
+.ix-style-garden-floral .ix-bleed{animation:ix-garden-floral-bleed 2640ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-garden-floral .ix-shimmer{animation:ix-garden-floral-shimmer 4400ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-garden-floral .ix-scan{animation:ix-garden-floral-scan 6600ms linear infinite}
+.ix-style-garden-floral .ix-flow{animation:ix-garden-floral-flow 1320ms linear infinite}
+.ix-style-garden-floral .ix-nudge{animation:ix-garden-floral-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-garden-floral .ix-progress{transform-origin:left;animation:ix-garden-floral-grow 12s linear infinite}
+@keyframes ix-garden-floral-draw{to{stroke-dashoffset:0}}
+@keyframes ix-garden-floral-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-garden-floral-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-garden-floral-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-garden-floral-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-garden-floral-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-garden-floral-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-garden-floral-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-garden-floral-blink{50%{opacity:0}}
+@keyframes ix-garden-floral-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-garden-floral-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-garden-floral-sway{to{transform:translateY(6px)}}
+@keyframes ix-garden-floral-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-garden-floral-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-garden-floral-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-garden-floral-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-garden-floral-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-garden-floral-nudge{to{transform:translateX(18px)}}
+@keyframes ix-garden-floral-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-garden-floral svg *{animation:none}}

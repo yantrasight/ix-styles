@@ -1,0 +1,48 @@
+.ix-style-halloween-night{--ix-ground:#160f1f;--ix-ink:#f6eedd;--ix-accent:#ff7a1a;--ix-glow:#8a5cf6;--ix-font-display:Cinzel,Trajan,'Times New Roman',serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-halloween-night h1,.ix-style-halloween-night h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-halloween-night .ix-accent{color:var(--ix-accent)}
+.ix-style-halloween-night .ix-enter{animation:ix-halloween-night-enter 700ms var(--ix-ease) both}
+@keyframes ix-halloween-night-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-halloween-night .ix-enter{animation:none}}
+.ix-style-halloween-night .ix-enter,.ix-style-halloween-night .ix-pop,.ix-style-halloween-night .ix-stamp,.ix-style-halloween-night .ix-slam,.ix-style-halloween-night .ix-slide,.ix-style-halloween-night .ix-flip,.ix-style-halloween-night .ix-snap,.ix-style-halloween-night .ix-breathe,.ix-style-halloween-night .ix-swell,.ix-style-halloween-night .ix-drift,.ix-style-halloween-night .ix-bloom,.ix-style-halloween-night .ix-sway,.ix-style-halloween-night .ix-push,.ix-style-halloween-night .ix-bleed,.ix-style-halloween-night .ix-nudge,.ix-style-halloween-night .ix-progress,.ix-style-halloween-night .ix-travel,.ix-style-halloween-night .ix-shimmer,.ix-style-halloween-night .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-halloween-night .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-halloween-night-draw 1920ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-halloween-night .ix-late{animation-delay:1080ms}
+.ix-style-halloween-night .ix-pop,.ix-style-halloween-night .ix-stamp{animation:ix-halloween-night-pop 720ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-halloween-night .ix-slam{animation:ix-halloween-night-slam 420ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-halloween-night .ix-slide{animation:ix-halloween-night-slide 960ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-halloween-night .ix-flip{animation:ix-halloween-night-flip 600ms steps(4) both}
+.ix-style-halloween-night .ix-type{animation:ix-halloween-night-type 600ms steps(6) both}
+.ix-style-halloween-night .ix-snap{animation:ix-halloween-night-pop 360ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-halloween-night .ix-travel{animation:ix-halloween-night-travel 2880ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-halloween-night .ix-pulse,.ix-style-halloween-night .ix-flicker{animation:ix-halloween-night-flicker 3600ms ease-in-out infinite}
+.ix-style-halloween-night .ix-blink{animation:ix-halloween-night-blink 1s steps(2) infinite}
+.ix-style-halloween-night .ix-breathe,.ix-style-halloween-night .ix-swell{animation:ix-halloween-night-breathe 7200ms ease-in-out infinite}
+.ix-style-halloween-night .ix-drift,.ix-style-halloween-night .ix-bloom{animation:ix-halloween-night-drift 16800ms ease-in-out infinite alternate}
+.ix-style-halloween-night .ix-sway{animation:ix-halloween-night-sway 6000ms ease-in-out infinite alternate}
+.ix-style-halloween-night .ix-push{animation:ix-halloween-night-push 14400ms linear both}
+.ix-style-halloween-night .ix-bleed{animation:ix-halloween-night-bleed 2880ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-halloween-night .ix-shimmer{animation:ix-halloween-night-shimmer 4800ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-halloween-night .ix-scan{animation:ix-halloween-night-scan 7200ms linear infinite}
+.ix-style-halloween-night .ix-flow{animation:ix-halloween-night-flow 1440ms linear infinite}
+.ix-style-halloween-night .ix-nudge{animation:ix-halloween-night-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-halloween-night .ix-progress{transform-origin:left;animation:ix-halloween-night-grow 12s linear infinite}
+@keyframes ix-halloween-night-draw{to{stroke-dashoffset:0}}
+@keyframes ix-halloween-night-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-halloween-night-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-halloween-night-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-halloween-night-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-halloween-night-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-halloween-night-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-halloween-night-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-halloween-night-blink{50%{opacity:0}}
+@keyframes ix-halloween-night-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-halloween-night-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-halloween-night-sway{to{transform:translateY(6px)}}
+@keyframes ix-halloween-night-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-halloween-night-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-halloween-night-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-halloween-night-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-halloween-night-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-halloween-night-nudge{to{transform:translateX(18px)}}
+@keyframes ix-halloween-night-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-halloween-night svg *{animation:none}}

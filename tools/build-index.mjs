@@ -5,7 +5,7 @@ const cats = JSON.parse(fs.readFileSync(path.join(root, 'categories.json'), 'utf
 const styles = listStyles(root).map(id => {
   const dir = path.join(root, 'styles', id), meta = JSON.parse(fs.readFileSync(path.join(dir, 'style.json'), 'utf8'));
   const files = fs.readdirSync(dir).sort().map(f => { const b = fs.readFileSync(path.join(dir, f)); return { path: `styles/${id}/${f}`, sha256: sha256(b), bytes: b.length }; });
-  return { id, name: meta.name, aka: meta.aka || [], uses: meta.uses || [], category: meta.category, fits: meta.fits || [], version: meta.version, tags: meta.tags, summary: meta.summary, palette: meta.palette, author: meta.author, status: meta.status || 'community',
+  return { id, name: meta.name, aka: meta.aka || [], uses: meta.uses || [], category: meta.category, fits: meta.fits || [], frame: meta.frame, variants: meta.variants || {}, version: meta.version, tags: meta.tags, summary: meta.summary, palette: meta.palette, author: meta.author, status: meta.status || 'community',
     hash: sha256(files.map(f => `${f.path}:${f.sha256}`).join('\n')), files };
 });
 const index = { format: 'ix-styles-index/1', generated: new Date().toISOString(), keyId: 'ix-styles-2', categories: cats.categories, revoked: JSON.parse(fs.existsSync(path.join(root, 'revoked.json')) ? fs.readFileSync(path.join(root, 'revoked.json'), 'utf8') : '[]'), styles };

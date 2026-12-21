@@ -1,0 +1,48 @@
+.ix-style-wayfinding{--ix-ground:#0a2a43;--ix-ink:#ffffff;--ix-accent:#ffd100;--ix-glow:#3cb371;--ix-font-display:'Atkinson Hyperlegible','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Atkinson Hyperlegible','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-wayfinding h1,.ix-style-wayfinding h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-wayfinding .ix-accent{color:var(--ix-accent)}
+.ix-style-wayfinding .ix-enter{animation:ix-wayfinding-enter 700ms var(--ix-ease) both}
+@keyframes ix-wayfinding-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-wayfinding .ix-enter{animation:none}}
+.ix-style-wayfinding .ix-enter,.ix-style-wayfinding .ix-pop,.ix-style-wayfinding .ix-stamp,.ix-style-wayfinding .ix-slam,.ix-style-wayfinding .ix-slide,.ix-style-wayfinding .ix-flip,.ix-style-wayfinding .ix-snap,.ix-style-wayfinding .ix-breathe,.ix-style-wayfinding .ix-swell,.ix-style-wayfinding .ix-drift,.ix-style-wayfinding .ix-bloom,.ix-style-wayfinding .ix-sway,.ix-style-wayfinding .ix-push,.ix-style-wayfinding .ix-bleed,.ix-style-wayfinding .ix-nudge,.ix-style-wayfinding .ix-progress,.ix-style-wayfinding .ix-travel,.ix-style-wayfinding .ix-shimmer,.ix-style-wayfinding .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-wayfinding .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-wayfinding-draw 1440ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-late{animation-delay:810ms}
+.ix-style-wayfinding .ix-pop,.ix-style-wayfinding .ix-stamp{animation:ix-wayfinding-pop 540ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-slam{animation:ix-wayfinding-slam 315ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-slide{animation:ix-wayfinding-slide 720ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-flip{animation:ix-wayfinding-flip 450ms steps(4) both}
+.ix-style-wayfinding .ix-type{animation:ix-wayfinding-type 450ms steps(6) both}
+.ix-style-wayfinding .ix-snap{animation:ix-wayfinding-pop 270ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-travel{animation:ix-wayfinding-travel 2160ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-wayfinding .ix-pulse,.ix-style-wayfinding .ix-flicker{animation:ix-wayfinding-flicker 2700ms ease-in-out infinite}
+.ix-style-wayfinding .ix-blink{animation:ix-wayfinding-blink 1s steps(2) infinite}
+.ix-style-wayfinding .ix-breathe,.ix-style-wayfinding .ix-swell{animation:ix-wayfinding-breathe 5400ms ease-in-out infinite}
+.ix-style-wayfinding .ix-drift,.ix-style-wayfinding .ix-bloom{animation:ix-wayfinding-drift 12600ms ease-in-out infinite alternate}
+.ix-style-wayfinding .ix-sway{animation:ix-wayfinding-sway 4500ms ease-in-out infinite alternate}
+.ix-style-wayfinding .ix-push{animation:ix-wayfinding-push 10800ms linear both}
+.ix-style-wayfinding .ix-bleed{animation:ix-wayfinding-bleed 2160ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-shimmer{animation:ix-wayfinding-shimmer 3600ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-wayfinding .ix-scan{animation:ix-wayfinding-scan 5400ms linear infinite}
+.ix-style-wayfinding .ix-flow{animation:ix-wayfinding-flow 1080ms linear infinite}
+.ix-style-wayfinding .ix-nudge{animation:ix-wayfinding-nudge 1440ms ease-in-out infinite alternate}
+.ix-style-wayfinding .ix-progress{transform-origin:left;animation:ix-wayfinding-grow 12s linear infinite}
+@keyframes ix-wayfinding-draw{to{stroke-dashoffset:0}}
+@keyframes ix-wayfinding-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-wayfinding-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-wayfinding-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-wayfinding-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-wayfinding-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-wayfinding-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-wayfinding-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-wayfinding-blink{50%{opacity:0}}
+@keyframes ix-wayfinding-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-wayfinding-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-wayfinding-sway{to{transform:translateY(6px)}}
+@keyframes ix-wayfinding-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-wayfinding-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-wayfinding-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-wayfinding-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-wayfinding-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-wayfinding-nudge{to{transform:translateX(18px)}}
+@keyframes ix-wayfinding-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-wayfinding svg *{animation:none}}

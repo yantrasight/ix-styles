@@ -45,5 +45,12 @@
   "avoid": "Proportional fonts; heavy glow; more than eight rows.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "signage",
+    "label": "Signage 1080p landscape",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
   }
 }

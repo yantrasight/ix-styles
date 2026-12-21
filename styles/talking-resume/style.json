@@ -1,0 +1,56 @@
+{
+  "id": "talking-resume",
+  "name": "Talking Resume",
+  "aka": [
+    "cv",
+    "video-resume",
+    "talking-cv"
+  ],
+  "uses": [
+    "Talking resume",
+    "Job application",
+    "Personal intro"
+  ],
+  "fits": [],
+  "category": "identity",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "resume",
+    "talking",
+    "narrated",
+    "portrait",
+    "a4"
+  ],
+  "summary": "Each part lights up on the word that names it, the ring glows while speaking, numbers count up.",
+  "palette": {
+    "ground": "#0b1220",
+    "ink": "#e8eef5",
+    "accent": "#ff2d7a",
+    "glow": "#60a5fa"
+  },
+  "fonts": {
+    "display": "Sora",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.22,1,.36,1)",
+    "tempo": "measured"
+  },
+  "avoid": "Text before it is spoken; a second accent.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "page",
+    "label": "A4 resume page",
+    "width": 2480,
+    "height": 3508,
+    "orientation": "portrait"
+  }
+}

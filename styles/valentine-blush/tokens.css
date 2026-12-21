@@ -1,0 +1,48 @@
+.ix-style-valentine-blush{--ix-ground:#fff0f2;--ix-ink:#4a1626;--ix-accent:#e0315a;--ix-glow:#ffb3c1;--ix-font-display:'Playfair Display',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-valentine-blush h1,.ix-style-valentine-blush h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-valentine-blush .ix-accent{color:var(--ix-accent)}
+.ix-style-valentine-blush .ix-enter{animation:ix-valentine-blush-enter 700ms var(--ix-ease) both}
+@keyframes ix-valentine-blush-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-valentine-blush .ix-enter{animation:none}}
+.ix-style-valentine-blush .ix-enter,.ix-style-valentine-blush .ix-pop,.ix-style-valentine-blush .ix-stamp,.ix-style-valentine-blush .ix-slam,.ix-style-valentine-blush .ix-slide,.ix-style-valentine-blush .ix-flip,.ix-style-valentine-blush .ix-snap,.ix-style-valentine-blush .ix-breathe,.ix-style-valentine-blush .ix-swell,.ix-style-valentine-blush .ix-drift,.ix-style-valentine-blush .ix-bloom,.ix-style-valentine-blush .ix-sway,.ix-style-valentine-blush .ix-push,.ix-style-valentine-blush .ix-bleed,.ix-style-valentine-blush .ix-nudge,.ix-style-valentine-blush .ix-progress,.ix-style-valentine-blush .ix-travel,.ix-style-valentine-blush .ix-shimmer,.ix-style-valentine-blush .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-valentine-blush .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-valentine-blush-draw 1760ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-late{animation-delay:990ms}
+.ix-style-valentine-blush .ix-pop,.ix-style-valentine-blush .ix-stamp{animation:ix-valentine-blush-pop 660ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-slam{animation:ix-valentine-blush-slam 385ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-slide{animation:ix-valentine-blush-slide 880ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-flip{animation:ix-valentine-blush-flip 550ms steps(4) both}
+.ix-style-valentine-blush .ix-type{animation:ix-valentine-blush-type 550ms steps(6) both}
+.ix-style-valentine-blush .ix-snap{animation:ix-valentine-blush-pop 330ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-travel{animation:ix-valentine-blush-travel 2640ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-valentine-blush .ix-pulse,.ix-style-valentine-blush .ix-flicker{animation:ix-valentine-blush-flicker 3300ms ease-in-out infinite}
+.ix-style-valentine-blush .ix-blink{animation:ix-valentine-blush-blink 1s steps(2) infinite}
+.ix-style-valentine-blush .ix-breathe,.ix-style-valentine-blush .ix-swell{animation:ix-valentine-blush-breathe 6600ms ease-in-out infinite}
+.ix-style-valentine-blush .ix-drift,.ix-style-valentine-blush .ix-bloom{animation:ix-valentine-blush-drift 15400ms ease-in-out infinite alternate}
+.ix-style-valentine-blush .ix-sway{animation:ix-valentine-blush-sway 5500ms ease-in-out infinite alternate}
+.ix-style-valentine-blush .ix-push{animation:ix-valentine-blush-push 13200ms linear both}
+.ix-style-valentine-blush .ix-bleed{animation:ix-valentine-blush-bleed 2640ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-shimmer{animation:ix-valentine-blush-shimmer 4400ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-valentine-blush .ix-scan{animation:ix-valentine-blush-scan 6600ms linear infinite}
+.ix-style-valentine-blush .ix-flow{animation:ix-valentine-blush-flow 1320ms linear infinite}
+.ix-style-valentine-blush .ix-nudge{animation:ix-valentine-blush-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-valentine-blush .ix-progress{transform-origin:left;animation:ix-valentine-blush-grow 12s linear infinite}
+@keyframes ix-valentine-blush-draw{to{stroke-dashoffset:0}}
+@keyframes ix-valentine-blush-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-valentine-blush-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-valentine-blush-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-valentine-blush-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-valentine-blush-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-valentine-blush-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-valentine-blush-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-valentine-blush-blink{50%{opacity:0}}
+@keyframes ix-valentine-blush-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-valentine-blush-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-valentine-blush-sway{to{transform:translateY(6px)}}
+@keyframes ix-valentine-blush-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-valentine-blush-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-valentine-blush-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-valentine-blush-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-valentine-blush-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-valentine-blush-nudge{to{transform:translateX(18px)}}
+@keyframes ix-valentine-blush-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-valentine-blush svg *{animation:none}}

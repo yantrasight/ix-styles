@@ -1,0 +1,48 @@
+.ix-style-birthday-confetti{--ix-ground:#fff7ec;--ix-ink:#2b1d3a;--ix-accent:#ff4f7b;--ix-glow:#ffc531;--ix-font-display:'Baloo 2','Arial Rounded MT Bold',sans-serif;--ix-font-text:'Nunito','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,1.4,.5,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-birthday-confetti h1,.ix-style-birthday-confetti h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-birthday-confetti .ix-accent{color:var(--ix-accent)}
+.ix-style-birthday-confetti .ix-enter{animation:ix-birthday-confetti-enter 700ms var(--ix-ease) both}
+@keyframes ix-birthday-confetti-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-birthday-confetti .ix-enter{animation:none}}
+.ix-style-birthday-confetti .ix-enter,.ix-style-birthday-confetti .ix-pop,.ix-style-birthday-confetti .ix-stamp,.ix-style-birthday-confetti .ix-slam,.ix-style-birthday-confetti .ix-slide,.ix-style-birthday-confetti .ix-flip,.ix-style-birthday-confetti .ix-snap,.ix-style-birthday-confetti .ix-breathe,.ix-style-birthday-confetti .ix-swell,.ix-style-birthday-confetti .ix-drift,.ix-style-birthday-confetti .ix-bloom,.ix-style-birthday-confetti .ix-sway,.ix-style-birthday-confetti .ix-push,.ix-style-birthday-confetti .ix-bleed,.ix-style-birthday-confetti .ix-nudge,.ix-style-birthday-confetti .ix-progress,.ix-style-birthday-confetti .ix-travel,.ix-style-birthday-confetti .ix-shimmer,.ix-style-birthday-confetti .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-birthday-confetti .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-birthday-confetti-draw 1600ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-birthday-confetti .ix-late{animation-delay:900ms}
+.ix-style-birthday-confetti .ix-pop,.ix-style-birthday-confetti .ix-stamp{animation:ix-birthday-confetti-pop 600ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-birthday-confetti .ix-slam{animation:ix-birthday-confetti-slam 350ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-birthday-confetti .ix-slide{animation:ix-birthday-confetti-slide 800ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-birthday-confetti .ix-flip{animation:ix-birthday-confetti-flip 500ms steps(4) both}
+.ix-style-birthday-confetti .ix-type{animation:ix-birthday-confetti-type 500ms steps(6) both}
+.ix-style-birthday-confetti .ix-snap{animation:ix-birthday-confetti-pop 300ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-birthday-confetti .ix-travel{animation:ix-birthday-confetti-travel 2400ms cubic-bezier(.3,1.4,.5,1) infinite}
+.ix-style-birthday-confetti .ix-pulse,.ix-style-birthday-confetti .ix-flicker{animation:ix-birthday-confetti-flicker 3000ms ease-in-out infinite}
+.ix-style-birthday-confetti .ix-blink{animation:ix-birthday-confetti-blink 1s steps(2) infinite}
+.ix-style-birthday-confetti .ix-breathe,.ix-style-birthday-confetti .ix-swell{animation:ix-birthday-confetti-breathe 6000ms ease-in-out infinite}
+.ix-style-birthday-confetti .ix-drift,.ix-style-birthday-confetti .ix-bloom{animation:ix-birthday-confetti-drift 14000ms ease-in-out infinite alternate}
+.ix-style-birthday-confetti .ix-sway{animation:ix-birthday-confetti-sway 5000ms ease-in-out infinite alternate}
+.ix-style-birthday-confetti .ix-push{animation:ix-birthday-confetti-push 12000ms linear both}
+.ix-style-birthday-confetti .ix-bleed{animation:ix-birthday-confetti-bleed 2400ms cubic-bezier(.3,1.4,.5,1) both}
+.ix-style-birthday-confetti .ix-shimmer{animation:ix-birthday-confetti-shimmer 4000ms cubic-bezier(.3,1.4,.5,1) infinite}
+.ix-style-birthday-confetti .ix-scan{animation:ix-birthday-confetti-scan 6000ms linear infinite}
+.ix-style-birthday-confetti .ix-flow{animation:ix-birthday-confetti-flow 1200ms linear infinite}
+.ix-style-birthday-confetti .ix-nudge{animation:ix-birthday-confetti-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-birthday-confetti .ix-progress{transform-origin:left;animation:ix-birthday-confetti-grow 12s linear infinite}
+@keyframes ix-birthday-confetti-draw{to{stroke-dashoffset:0}}
+@keyframes ix-birthday-confetti-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-birthday-confetti-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-birthday-confetti-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-birthday-confetti-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-birthday-confetti-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-birthday-confetti-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-birthday-confetti-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-birthday-confetti-blink{50%{opacity:0}}
+@keyframes ix-birthday-confetti-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-birthday-confetti-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-birthday-confetti-sway{to{transform:translateY(6px)}}
+@keyframes ix-birthday-confetti-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-birthday-confetti-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-birthday-confetti-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-birthday-confetti-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-birthday-confetti-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-birthday-confetti-nudge{to{transform:translateX(18px)}}
+@keyframes ix-birthday-confetti-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-birthday-confetti svg *{animation:none}}

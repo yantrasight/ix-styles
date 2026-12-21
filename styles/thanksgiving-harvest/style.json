@@ -1,0 +1,67 @@
+{
+  "id": "thanksgiving-harvest",
+  "name": "Thanksgiving Harvest",
+  "aka": [
+    "thanksgiving",
+    "autumn",
+    "fall"
+  ],
+  "uses": [
+    "Thanksgiving dinner",
+    "Friendsgiving",
+    "Autumn party"
+  ],
+  "fits": [
+    "greetings"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "western",
+    "thanksgiving",
+    "autumn",
+    "harvest",
+    "dinner"
+  ],
+  "summary": "Leaves drift down, the wreath draws in, the text settles.",
+  "palette": {
+    "ground": "#f6ead7",
+    "ink": "#3d2314",
+    "accent": "#c4561d",
+    "glow": "#d99a2b"
+  },
+  "fonts": {
+    "display": "Fraunces",
+    "text": "Karla",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "warm"
+  },
+  "avoid": "Cartoon turkeys; cold colours.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "greetings": {
+      "kind": "card",
+      "label": "Card 4:5",
+      "width": 1080,
+      "height": 1350,
+      "orientation": "portrait"
+    }
+  }
+}

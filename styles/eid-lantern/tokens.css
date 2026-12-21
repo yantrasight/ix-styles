@@ -1,0 +1,48 @@
+.ix-style-eid-lantern{--ix-ground:#0c3b3a;--ix-ink:#f7f0e1;--ix-accent:#e7c46a;--ix-glow:#7fc7b5;--ix-font-display:Amiri,Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-eid-lantern h1,.ix-style-eid-lantern h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-eid-lantern .ix-accent{color:var(--ix-accent)}
+.ix-style-eid-lantern .ix-enter{animation:ix-eid-lantern-enter 700ms var(--ix-ease) both}
+@keyframes ix-eid-lantern-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-eid-lantern .ix-enter{animation:none}}
+.ix-style-eid-lantern .ix-enter,.ix-style-eid-lantern .ix-pop,.ix-style-eid-lantern .ix-stamp,.ix-style-eid-lantern .ix-slam,.ix-style-eid-lantern .ix-slide,.ix-style-eid-lantern .ix-flip,.ix-style-eid-lantern .ix-snap,.ix-style-eid-lantern .ix-breathe,.ix-style-eid-lantern .ix-swell,.ix-style-eid-lantern .ix-drift,.ix-style-eid-lantern .ix-bloom,.ix-style-eid-lantern .ix-sway,.ix-style-eid-lantern .ix-push,.ix-style-eid-lantern .ix-bleed,.ix-style-eid-lantern .ix-nudge,.ix-style-eid-lantern .ix-progress,.ix-style-eid-lantern .ix-travel,.ix-style-eid-lantern .ix-shimmer,.ix-style-eid-lantern .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-eid-lantern .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-eid-lantern-draw 2400ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-eid-lantern .ix-late{animation-delay:1350ms}
+.ix-style-eid-lantern .ix-pop,.ix-style-eid-lantern .ix-stamp{animation:ix-eid-lantern-pop 900ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-eid-lantern .ix-slam{animation:ix-eid-lantern-slam 525ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-eid-lantern .ix-slide{animation:ix-eid-lantern-slide 1200ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-eid-lantern .ix-flip{animation:ix-eid-lantern-flip 750ms steps(4) both}
+.ix-style-eid-lantern .ix-type{animation:ix-eid-lantern-type 750ms steps(6) both}
+.ix-style-eid-lantern .ix-snap{animation:ix-eid-lantern-pop 450ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-eid-lantern .ix-travel{animation:ix-eid-lantern-travel 3600ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-eid-lantern .ix-pulse,.ix-style-eid-lantern .ix-flicker{animation:ix-eid-lantern-flicker 4500ms ease-in-out infinite}
+.ix-style-eid-lantern .ix-blink{animation:ix-eid-lantern-blink 1s steps(2) infinite}
+.ix-style-eid-lantern .ix-breathe,.ix-style-eid-lantern .ix-swell{animation:ix-eid-lantern-breathe 9000ms ease-in-out infinite}
+.ix-style-eid-lantern .ix-drift,.ix-style-eid-lantern .ix-bloom{animation:ix-eid-lantern-drift 21000ms ease-in-out infinite alternate}
+.ix-style-eid-lantern .ix-sway{animation:ix-eid-lantern-sway 7500ms ease-in-out infinite alternate}
+.ix-style-eid-lantern .ix-push{animation:ix-eid-lantern-push 18000ms linear both}
+.ix-style-eid-lantern .ix-bleed{animation:ix-eid-lantern-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-eid-lantern .ix-shimmer{animation:ix-eid-lantern-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-eid-lantern .ix-scan{animation:ix-eid-lantern-scan 9000ms linear infinite}
+.ix-style-eid-lantern .ix-flow{animation:ix-eid-lantern-flow 1800ms linear infinite}
+.ix-style-eid-lantern .ix-nudge{animation:ix-eid-lantern-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-eid-lantern .ix-progress{transform-origin:left;animation:ix-eid-lantern-grow 12s linear infinite}
+@keyframes ix-eid-lantern-draw{to{stroke-dashoffset:0}}
+@keyframes ix-eid-lantern-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-eid-lantern-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-eid-lantern-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-eid-lantern-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-eid-lantern-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-eid-lantern-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-eid-lantern-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-eid-lantern-blink{50%{opacity:0}}
+@keyframes ix-eid-lantern-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-eid-lantern-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-eid-lantern-sway{to{transform:translateY(6px)}}
+@keyframes ix-eid-lantern-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-eid-lantern-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-eid-lantern-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-eid-lantern-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-eid-lantern-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-eid-lantern-nudge{to{transform:translateX(18px)}}
+@keyframes ix-eid-lantern-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-eid-lantern svg *{animation:none}}

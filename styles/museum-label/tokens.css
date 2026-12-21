@@ -1,0 +1,48 @@
+.ix-style-museum-label{--ix-ground:#1b1b1b;--ix-ink:#ece7dd;--ix-accent:#b89c6a;--ix-glow:transparent;--ix-font-display:'EB Garamond',Garamond,Georgia,serif;--ix-font-text:'Work Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-museum-label h1,.ix-style-museum-label h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-museum-label .ix-accent{color:var(--ix-accent)}
+.ix-style-museum-label .ix-enter{animation:ix-museum-label-enter 700ms var(--ix-ease) both}
+@keyframes ix-museum-label-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-museum-label .ix-enter{animation:none}}
+.ix-style-museum-label .ix-enter,.ix-style-museum-label .ix-pop,.ix-style-museum-label .ix-stamp,.ix-style-museum-label .ix-slam,.ix-style-museum-label .ix-slide,.ix-style-museum-label .ix-flip,.ix-style-museum-label .ix-snap,.ix-style-museum-label .ix-breathe,.ix-style-museum-label .ix-swell,.ix-style-museum-label .ix-drift,.ix-style-museum-label .ix-bloom,.ix-style-museum-label .ix-sway,.ix-style-museum-label .ix-push,.ix-style-museum-label .ix-bleed,.ix-style-museum-label .ix-nudge,.ix-style-museum-label .ix-progress,.ix-style-museum-label .ix-travel,.ix-style-museum-label .ix-shimmer,.ix-style-museum-label .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-museum-label .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-museum-label-draw 2880ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-late{animation-delay:1620ms}
+.ix-style-museum-label .ix-pop,.ix-style-museum-label .ix-stamp{animation:ix-museum-label-pop 1080ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-slam{animation:ix-museum-label-slam 630ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-slide{animation:ix-museum-label-slide 1440ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-flip{animation:ix-museum-label-flip 900ms steps(4) both}
+.ix-style-museum-label .ix-type{animation:ix-museum-label-type 900ms steps(6) both}
+.ix-style-museum-label .ix-snap{animation:ix-museum-label-pop 540ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-travel{animation:ix-museum-label-travel 4320ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-museum-label .ix-pulse,.ix-style-museum-label .ix-flicker{animation:ix-museum-label-flicker 5400ms ease-in-out infinite}
+.ix-style-museum-label .ix-blink{animation:ix-museum-label-blink 1s steps(2) infinite}
+.ix-style-museum-label .ix-breathe,.ix-style-museum-label .ix-swell{animation:ix-museum-label-breathe 10800ms ease-in-out infinite}
+.ix-style-museum-label .ix-drift,.ix-style-museum-label .ix-bloom{animation:ix-museum-label-drift 25200ms ease-in-out infinite alternate}
+.ix-style-museum-label .ix-sway{animation:ix-museum-label-sway 9000ms ease-in-out infinite alternate}
+.ix-style-museum-label .ix-push{animation:ix-museum-label-push 21600ms linear both}
+.ix-style-museum-label .ix-bleed{animation:ix-museum-label-bleed 4320ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-shimmer{animation:ix-museum-label-shimmer 7200ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-museum-label .ix-scan{animation:ix-museum-label-scan 10800ms linear infinite}
+.ix-style-museum-label .ix-flow{animation:ix-museum-label-flow 2160ms linear infinite}
+.ix-style-museum-label .ix-nudge{animation:ix-museum-label-nudge 2880ms ease-in-out infinite alternate}
+.ix-style-museum-label .ix-progress{transform-origin:left;animation:ix-museum-label-grow 12s linear infinite}
+@keyframes ix-museum-label-draw{to{stroke-dashoffset:0}}
+@keyframes ix-museum-label-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-museum-label-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-museum-label-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-museum-label-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-museum-label-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-museum-label-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-museum-label-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-museum-label-blink{50%{opacity:0}}
+@keyframes ix-museum-label-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-museum-label-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-museum-label-sway{to{transform:translateY(6px)}}
+@keyframes ix-museum-label-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-museum-label-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-museum-label-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-museum-label-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-museum-label-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-museum-label-nudge{to{transform:translateX(18px)}}
+@keyframes ix-museum-label-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-museum-label svg *{animation:none}}

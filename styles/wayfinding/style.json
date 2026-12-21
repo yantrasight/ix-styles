@@ -1,0 +1,56 @@
+{
+  "id": "wayfinding",
+  "name": "Wayfinding",
+  "aka": [
+    "signage",
+    "directions",
+    "hospital-sign"
+  ],
+  "uses": [
+    "Hospital directions",
+    "Campus map screen",
+    "Venue wayfinding"
+  ],
+  "fits": [],
+  "category": "kiosk",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "wayfinding",
+    "hospital",
+    "signage",
+    "accessible",
+    "directions"
+  ],
+  "summary": "Rows slide in, the urgent row pulses gently, arrows nudge their way.",
+  "palette": {
+    "ground": "#0a2a43",
+    "ink": "#ffffff",
+    "accent": "#ffd100",
+    "glow": "#3cb371"
+  },
+  "fonts": {
+    "display": "Atkinson Hyperlegible",
+    "text": "Atkinson Hyperlegible",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "steady"
+  },
+  "avoid": "Small text; colour as the only cue.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "signage",
+    "label": "Signage 1080p landscape",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  }
+}

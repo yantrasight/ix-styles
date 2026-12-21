@@ -46,5 +46,21 @@
   "avoid": "Thin type; muted palette.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "vertical-video",
+    "label": "Vertical video 9:16",
+    "width": 1080,
+    "height": 1920,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "present": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
   }
 }

@@ -1,0 +1,66 @@
+{
+  "id": "valentine-blush",
+  "name": "Valentine Blush",
+  "aka": [
+    "valentines",
+    "love-note"
+  ],
+  "uses": [
+    "Valentine's card",
+    "Date invite",
+    "Anniversary note"
+  ],
+  "fits": [
+    "greetings"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "western",
+    "valentine",
+    "love",
+    "pink",
+    "dinner"
+  ],
+  "summary": "The heart draws itself, small hearts float up, the message fades in.",
+  "palette": {
+    "ground": "#fff0f2",
+    "ink": "#4a1626",
+    "accent": "#e0315a",
+    "glow": "#ffb3c1"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "gentle"
+  },
+  "avoid": "Too much red; glitter.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "greetings": {
+      "kind": "card",
+      "label": "Card 4:5",
+      "width": 1080,
+      "height": 1350,
+      "orientation": "portrait"
+    }
+  }
+}

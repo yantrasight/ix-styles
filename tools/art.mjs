@@ -11,11 +11,16 @@ const FAM = {
   'Shippori Mincho': "'Shippori Mincho','Yu Mincho',Georgia,serif", 'Noto Serif JP': "'Noto Serif JP','Yu Mincho',Georgia,serif", 'EB Garamond': "'EB Garamond',Garamond,Georgia,serif", 'Source Serif 4': "'Source Serif 4',Georgia,serif",
   'Poiret One': "'Poiret One','Century Gothic',sans-serif", Limelight: "Limelight,'Copperplate',Georgia,serif", Shrikhand: "Shrikhand,'Cooper Black',Georgia,serif", Righteous: "Righteous,'Arial Rounded MT Bold',sans-serif",
   Kalam: "Kalam,'Segoe Print','Comic Sans MS',cursive", 'Gochi Hand': "'Gochi Hand','Segoe Print','Comic Sans MS',cursive", 'Share Tech Mono': "'Share Tech Mono',Consolas,'Lucida Console',monospace",
+  'Bodoni Moda': "'Bodoni Moda',Didot,'Bodoni MT',Georgia,serif", 'IBM Plex Serif': "'IBM Plex Serif',Georgia,serif", Cinzel: "Cinzel,Trajan,'Times New Roman',serif",
+  'Baloo 2': "'Baloo 2','Arial Rounded MT Bold',sans-serif",
 };
 export const fam = n => FAM[n] || `'${n}','Segoe UI',system-ui,Helvetica,Arial,sans-serif`;
 const T = (x, y, s, txt, o = {}) => `<text x="${x}" y="${y}" font-size="${s}"${o.f ? ` font-family="${o.f}"` : ''}${o.w ? ` font-weight="${o.w}"` : ''}${o.fill ? ` fill="${o.fill}"` : ''}${o.ls ? ` letter-spacing="${o.ls}"` : ''}${o.a ? ` text-anchor="${o.a}"` : ''}${o.st ? ` font-style="${o.st}"` : ''}${o.op ? ` opacity="${o.op}"` : ''}${o.c ? ` class="${o.c}"` : ''}${o.d ? ` style="animation-delay:${o.d}ms"` : ''}>${esc(txt)}</text>`;
 const R = (x, y, w, h, fill, o = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" ${o}/>`;
-const phone = (g, inner, notes, stage = '#0b0b0c') => `${R(0, 0, 1280, 720, stage)}<g transform="translate(437 0)"><clipPath id="ph"><rect width="405" height="720" rx="0"/></clipPath><g clip-path="url(#ph)">${R(0, 0, 405, 720, g)}${inner}</g></g>${notes}`;
+let MODE = 'landscape'; export let phoneUsed = false;
+export const setMode = m => { MODE = m; phoneUsed = false; };
+// In portrait mode a phone style is drawn as the 9:16 frame itself (405x720), without the stage and notes.
+const phone = (g, inner, notes, stage = '#0b0b0c') => (phoneUsed = true, MODE === 'portrait') ? `${R(0, 0, 405, 720, g)}${inner}` : `${R(0, 0, 1280, 720, stage)}<g transform="translate(437 0)"><clipPath id="ph"><rect width="405" height="720" rx="0"/></clipPath><g clip-path="url(#ph)">${R(0, 0, 405, 720, g)}${inner}</g></g>${notes}`;
 const note = (x, y, t) => T(x, y, 15, t, { fill: '#8a8f98', f: fam('Inter'), ls: 1.5 });
 
 export const ART = {

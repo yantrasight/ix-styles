@@ -1,0 +1,75 @@
+{
+  "id": "estate-brochure",
+  "name": "Estate Brochure",
+  "aka": [
+    "real-estate",
+    "property",
+    "resort"
+  ],
+  "uses": [
+    "Property brochure",
+    "Resort brochure",
+    "Architecture portfolio"
+  ],
+  "fits": [
+    "occasion",
+    "identity"
+  ],
+  "category": "document",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "real-estate",
+    "luxury",
+    "hospitality",
+    "architecture",
+    "brochure"
+  ],
+  "summary": "The picture window reveals slowly, specs fade in one by one.",
+  "palette": {
+    "ground": "#efe9df",
+    "ink": "#232521",
+    "accent": "#8a6a3b",
+    "glow": "#5d6b57"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Manrope",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Starbursts; bright colours.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "page",
+    "label": "A4 page",
+    "width": 2480,
+    "height": 3508,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "occasion": {
+      "kind": "card",
+      "label": "Card 4:5",
+      "width": 1080,
+      "height": 1350,
+      "orientation": "portrait"
+    },
+    "identity": {
+      "kind": "business-card",
+      "label": "Business card 3.5 x 2 in",
+      "width": 1050,
+      "height": 600,
+      "orientation": "landscape"
+    }
+  }
+}

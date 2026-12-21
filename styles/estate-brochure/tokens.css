@@ -1,0 +1,48 @@
+.ix-style-estate-brochure{--ix-ground:#efe9df;--ix-ink:#232521;--ix-accent:#8a6a3b;--ix-glow:#5d6b57;--ix-font-display:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-font-text:'Manrope','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.25,.1,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-estate-brochure h1,.ix-style-estate-brochure h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-estate-brochure .ix-accent{color:var(--ix-accent)}
+.ix-style-estate-brochure .ix-enter{animation:ix-estate-brochure-enter 700ms var(--ix-ease) both}
+@keyframes ix-estate-brochure-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-estate-brochure .ix-enter{animation:none}}
+.ix-style-estate-brochure .ix-enter,.ix-style-estate-brochure .ix-pop,.ix-style-estate-brochure .ix-stamp,.ix-style-estate-brochure .ix-slam,.ix-style-estate-brochure .ix-slide,.ix-style-estate-brochure .ix-flip,.ix-style-estate-brochure .ix-snap,.ix-style-estate-brochure .ix-breathe,.ix-style-estate-brochure .ix-swell,.ix-style-estate-brochure .ix-drift,.ix-style-estate-brochure .ix-bloom,.ix-style-estate-brochure .ix-sway,.ix-style-estate-brochure .ix-push,.ix-style-estate-brochure .ix-bleed,.ix-style-estate-brochure .ix-nudge,.ix-style-estate-brochure .ix-progress,.ix-style-estate-brochure .ix-travel,.ix-style-estate-brochure .ix-shimmer,.ix-style-estate-brochure .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-estate-brochure .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-estate-brochure-draw 2880ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-estate-brochure .ix-late{animation-delay:1620ms}
+.ix-style-estate-brochure .ix-pop,.ix-style-estate-brochure .ix-stamp{animation:ix-estate-brochure-pop 1080ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-estate-brochure .ix-slam{animation:ix-estate-brochure-slam 630ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-estate-brochure .ix-slide{animation:ix-estate-brochure-slide 1440ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-estate-brochure .ix-flip{animation:ix-estate-brochure-flip 900ms steps(4) both}
+.ix-style-estate-brochure .ix-type{animation:ix-estate-brochure-type 900ms steps(6) both}
+.ix-style-estate-brochure .ix-snap{animation:ix-estate-brochure-pop 540ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-estate-brochure .ix-travel{animation:ix-estate-brochure-travel 4320ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-estate-brochure .ix-pulse,.ix-style-estate-brochure .ix-flicker{animation:ix-estate-brochure-flicker 5400ms ease-in-out infinite}
+.ix-style-estate-brochure .ix-blink{animation:ix-estate-brochure-blink 1s steps(2) infinite}
+.ix-style-estate-brochure .ix-breathe,.ix-style-estate-brochure .ix-swell{animation:ix-estate-brochure-breathe 10800ms ease-in-out infinite}
+.ix-style-estate-brochure .ix-drift,.ix-style-estate-brochure .ix-bloom{animation:ix-estate-brochure-drift 25200ms ease-in-out infinite alternate}
+.ix-style-estate-brochure .ix-sway{animation:ix-estate-brochure-sway 9000ms ease-in-out infinite alternate}
+.ix-style-estate-brochure .ix-push{animation:ix-estate-brochure-push 21600ms linear both}
+.ix-style-estate-brochure .ix-bleed{animation:ix-estate-brochure-bleed 4320ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-estate-brochure .ix-shimmer{animation:ix-estate-brochure-shimmer 7200ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-estate-brochure .ix-scan{animation:ix-estate-brochure-scan 10800ms linear infinite}
+.ix-style-estate-brochure .ix-flow{animation:ix-estate-brochure-flow 2160ms linear infinite}
+.ix-style-estate-brochure .ix-nudge{animation:ix-estate-brochure-nudge 2880ms ease-in-out infinite alternate}
+.ix-style-estate-brochure .ix-progress{transform-origin:left;animation:ix-estate-brochure-grow 12s linear infinite}
+@keyframes ix-estate-brochure-draw{to{stroke-dashoffset:0}}
+@keyframes ix-estate-brochure-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-estate-brochure-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-estate-brochure-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-estate-brochure-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-estate-brochure-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-estate-brochure-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-estate-brochure-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-estate-brochure-blink{50%{opacity:0}}
+@keyframes ix-estate-brochure-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-estate-brochure-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-estate-brochure-sway{to{transform:translateY(6px)}}
+@keyframes ix-estate-brochure-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-estate-brochure-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-estate-brochure-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-estate-brochure-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-estate-brochure-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-estate-brochure-nudge{to{transform:translateX(18px)}}
+@keyframes ix-estate-brochure-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-estate-brochure svg *{animation:none}}

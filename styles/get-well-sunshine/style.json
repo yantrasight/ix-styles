@@ -1,0 +1,55 @@
+{
+  "id": "get-well-sunshine",
+  "name": "Get Well Sunshine",
+  "aka": [
+    "get-well-soon",
+    "feel-better"
+  ],
+  "uses": [
+    "Get well soon",
+    "Thinking of you",
+    "Recovery wish"
+  ],
+  "fits": [],
+  "category": "greetings",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "get-well",
+    "sunny",
+    "kind",
+    "soft",
+    "bright"
+  ],
+  "summary": "The sun rises and breathes, clouds drift, the message settles.",
+  "palette": {
+    "ground": "#fffbe8",
+    "ink": "#2d3142",
+    "accent": "#f4a300",
+    "glow": "#7cc6d6"
+  },
+  "fonts": {
+    "display": "Fredoka",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.34,1.4,.64,1)",
+    "tempo": "gentle"
+  },
+  "avoid": "Medical icons; dark colours.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "greeting-card",
+    "label": "Greeting card 5 x 7 in",
+    "width": 1500,
+    "height": 2100,
+    "orientation": "portrait"
+  }
+}

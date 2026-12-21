@@ -45,5 +45,12 @@
   "avoid": "Centred text; a second accent; off-grid placement.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "page",
+    "label": "A4 page",
+    "width": 2480,
+    "height": 3508,
+    "orientation": "portrait"
   }
 }

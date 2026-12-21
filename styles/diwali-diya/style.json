@@ -1,0 +1,55 @@
+{
+  "id": "diwali-diya",
+  "name": "Diwali Diya",
+  "aka": [
+    "deepavali",
+    "diya"
+  ],
+  "uses": [
+    "Diwali wishes",
+    "Festival greeting",
+    "Corporate Diwali card"
+  ],
+  "fits": [],
+  "category": "greetings",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "diwali",
+    "festival",
+    "indian",
+    "lamps",
+    "night"
+  ],
+  "summary": "Flames flicker, the rangoli draws in dots, the wish fades up.",
+  "palette": {
+    "ground": "#1a0d2e",
+    "ink": "#fff1d6",
+    "accent": "#ffb43a",
+    "glow": "#ff6a3d"
+  },
+  "fonts": {
+    "display": "Yatra One",
+    "text": "Mukta",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "warm"
+  },
+  "avoid": "Crackers everywhere; text on flames.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "greeting-card",
+    "label": "Greeting card 5 x 7 in",
+    "width": 1500,
+    "height": 2100,
+    "orientation": "portrait"
+  }
+}

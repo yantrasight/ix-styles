@@ -10,9 +10,7 @@
     "Wellness talk",
     "Clinic screen"
   ],
-  "fits": [
-    "document"
-  ],
+  "fits": [],
   "category": "teach",
   "version": "1.0.0",
   "status": "verified",
@@ -46,5 +44,12 @@
   "avoid": "Red everywhere; dense charts.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
   }
 }

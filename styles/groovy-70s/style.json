@@ -47,5 +47,21 @@
   "avoid": "Neon; thin type.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "vertical-video",
+    "label": "Vertical video 9:16",
+    "width": 1080,
+    "height": 1920,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "occasion": {
+      "kind": "card",
+      "label": "Phone card 9:16",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "portrait"
+    }
   }
 }

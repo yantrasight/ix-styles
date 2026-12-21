@@ -1,0 +1,66 @@
+{
+  "id": "new-year-sparkle",
+  "name": "New Year Sparkle",
+  "aka": [
+    "nye",
+    "new-years-eve"
+  ],
+  "uses": [
+    "New Year party",
+    "New Year wishes",
+    "Countdown invite"
+  ],
+  "fits": [
+    "greetings"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "western",
+    "new-year",
+    "party",
+    "gold",
+    "night"
+  ],
+  "summary": "Fireworks bloom, sparkles twinkle, the year counts in.",
+  "palette": {
+    "ground": "#0b0f24",
+    "ink": "#f4efe3",
+    "accent": "#d8b45a",
+    "glow": "#9fb4ff"
+  },
+  "fonts": {
+    "display": "Bodoni Moda",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Neon; text on the bursts.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "greetings": {
+      "kind": "card",
+      "label": "Card 4:5",
+      "width": 1080,
+      "height": 1350,
+      "orientation": "portrait"
+    }
+  }
+}

@@ -44,5 +44,12 @@
   "avoid": "Perfect vector lines; dense text.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
   }
 }

@@ -1,0 +1,55 @@
+{
+  "id": "thank-you-botanical",
+  "name": "Thank You Botanical",
+  "aka": [
+    "thanks",
+    "gratitude"
+  ],
+  "uses": [
+    "Thank-you card",
+    "Client thank-you",
+    "Teacher thank-you"
+  ],
+  "fits": [],
+  "category": "greetings",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "thank-you",
+    "botanical",
+    "minimal",
+    "note",
+    "calm"
+  ],
+  "summary": "The stem draws itself, leaves unfold, the words fade in.",
+  "palette": {
+    "ground": "#f4f1ea",
+    "ink": "#26332b",
+    "accent": "#5f7f52",
+    "glow": "#d9a38b"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Lato",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Bouquets; long text.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "greeting-card",
+    "label": "Greeting card 5 x 7 in",
+    "width": 1500,
+    "height": 2100,
+    "orientation": "portrait"
+  }
+}

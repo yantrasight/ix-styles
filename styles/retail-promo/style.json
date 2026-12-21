@@ -1,0 +1,56 @@
+{
+  "id": "retail-promo",
+  "name": "Retail Promo",
+  "aka": [
+    "sale",
+    "shop-window",
+    "offer"
+  ],
+  "uses": [
+    "Shop window",
+    "Sale promo",
+    "Store screen"
+  ],
+  "fits": [],
+  "category": "kiosk",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "retail",
+    "sale",
+    "window",
+    "loud",
+    "loop"
+  ],
+  "summary": "The offer slams in, the price stamp spins and lands, then the loop resets.",
+  "palette": {
+    "ground": "#c8001f",
+    "ink": "#ffffff",
+    "accent": "#ffe14d",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Archivo Black",
+    "text": "Archivo",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.2,.9,.3,1.2)",
+    "tempo": "fast"
+  },
+  "avoid": "More than one offer; fine print that matters.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "signage",
+    "label": "Signage 1080p landscape",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  }
+}

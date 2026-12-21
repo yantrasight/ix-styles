@@ -11,8 +11,7 @@
     "Event promo"
   ],
   "fits": [
-    "kiosk",
-    "social"
+    "kiosk"
   ],
   "category": "present",
   "version": "1.0.0",
@@ -46,5 +45,21 @@
   "avoid": "More than two colours; soft easing.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "kiosk": {
+      "kind": "signage",
+      "label": "Signage 1080p landscape",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
   }
 }

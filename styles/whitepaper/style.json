@@ -1,0 +1,66 @@
+{
+  "id": "whitepaper",
+  "name": "Whitepaper",
+  "aka": [
+    "white-paper",
+    "research-paper"
+  ],
+  "uses": [
+    "Whitepaper",
+    "Research brief",
+    "Policy paper"
+  ],
+  "fits": [
+    "teach"
+  ],
+  "category": "document",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "research",
+    "technical",
+    "policy",
+    "figures",
+    "light"
+  ],
+  "summary": "Figures draw line by line, the callout slides in last.",
+  "palette": {
+    "ground": "#ffffff",
+    "ink": "#1a2433",
+    "accent": "#2a5bd7",
+    "glow": "#e8eefc"
+  },
+  "fonts": {
+    "display": "IBM Plex Serif",
+    "text": "IBM Plex Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "calm"
+  },
+  "avoid": "Decorative icons; claims without sources.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "page",
+    "label": "A4 page",
+    "width": 2480,
+    "height": 3508,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "teach": {
+      "kind": "slide",
+      "label": "Slide 16:9",
+      "width": 1920,
+      "height": 1080,
+      "orientation": "landscape"
+    }
+  }
+}

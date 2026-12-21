@@ -10,10 +10,7 @@
     "Portfolio",
     "Luxury brand"
   ],
-  "fits": [
-    "occasion",
-    "document"
-  ],
+  "fits": [],
   "category": "identity",
   "version": "1.0.0",
   "status": "verified",
@@ -46,5 +43,12 @@
   "avoid": "Extra colour; busy motion.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "business-card",
+    "label": "Business card 3.5 x 2 in",
+    "width": 1050,
+    "height": 600,
+    "orientation": "landscape"
   }
 }

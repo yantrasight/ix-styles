@@ -11,8 +11,7 @@
     "Step-by-step lesson"
   ],
   "fits": [
-    "story-book",
-    "document"
+    "story-book"
   ],
   "category": "teach",
   "version": "1.0.0",
@@ -46,5 +45,21 @@
   "avoid": "Gradients; glow.",
   "requires": {
     "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  },
+  "variants": {
+    "story-book": {
+      "kind": "spread",
+      "label": "Picture-book spread, two 8 x 8 in pages",
+      "width": 2400,
+      "height": 1200,
+      "orientation": "landscape"
+    }
   }
 }
