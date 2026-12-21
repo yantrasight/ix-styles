@@ -1,0 +1,6 @@
+.ix-style-watercolor-dusk{--ix-ground:#f4f1ea;--ix-ink:#2f3a4a;--ix-accent:#c4577a;--ix-glow:#7aa6c9;--ix-font-display:"Caveat",serif;--ix-font-text:"Quicksand",sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-watercolor-dusk h1,.ix-style-watercolor-dusk h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-watercolor-dusk .ix-accent{color:var(--ix-accent)}
+.ix-style-watercolor-dusk .ix-enter{animation:ix-watercolor-dusk-enter 700ms var(--ix-ease) both}
+@keyframes ix-watercolor-dusk-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-watercolor-dusk .ix-enter{animation:none}}

@@ -1,0 +1,49 @@
+{
+  "id": "riso-duotone",
+  "name": "Riso Duotone",
+  "aka": [
+    "riso",
+    "risograph",
+    "zine"
+  ],
+  "uses": [
+    "Portfolio",
+    "Personal intro",
+    "Creative profile"
+  ],
+  "fits": [],
+  "category": "identity",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "print",
+    "zine",
+    "playful",
+    "duotone"
+  ],
+  "summary": "Two inks stamp on cream stock with a small misregistration; halftone dots grow into images.",
+  "palette": {
+    "ground": "#f5efe3",
+    "ink": "#1f2a7a",
+    "accent": "#ff4f64",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Bricolage Grotesque",
+    "text": "DM Sans",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.2,.5,1)",
+    "tempo": "playful"
+  },
+  "avoid": "A third ink; smooth gradients.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

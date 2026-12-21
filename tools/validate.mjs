@@ -11,6 +11,9 @@ for (const c of cats) {
   if (new Set(sl).size !== sl.length) { console.error(`categories.json: ${c.id} shortlist has duplicates`); bad++; }
   for (const id of sl) if (!meta[id]) { console.error(`categories.json: ${c.id} shortlist names unknown style ${id}`); bad++; }
 }
+const lum = h => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255].map(c => { c /= 255; return c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4; }).reduce((a, c, i) => a + c * [.2126, .7152, .0722][i], 0); };
+const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+for (const [id, m] of Object.entries(meta)) { const p = m.palette || {}; if (p.ink && p.ground && ratio(p.ink, p.ground) < 4.5) { console.error(`${id}: ink on ground contrast ${ratio(p.ink, p.ground).toFixed(2)} is below 4.5`); bad++; } }
 for (const [id, m] of Object.entries(meta)) {
   const sl = cats.find(c => c.id === m.category)?.shortlist || [];
   if (!sl.includes(id)) { console.error(`${id}: not in the shortlist of its primary category ${m.category}`); bad++; }

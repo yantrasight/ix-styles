@@ -1,0 +1,49 @@
+{
+  "id": "departure-board",
+  "name": "Departure Board",
+  "aka": [
+    "flipboard",
+    "split-flap",
+    "station"
+  ],
+  "uses": [
+    "Event schedule",
+    "Lobby info",
+    "Venue loop"
+  ],
+  "fits": [],
+  "category": "kiosk",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "dark",
+    "board",
+    "signage",
+    "loop",
+    "mono"
+  ],
+  "summary": "Rows flip character by character, hold, then reset on a clean loop.",
+  "palette": {
+    "ground": "#0b0d10",
+    "ink": "#ffb000",
+    "accent": "#ffffff",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Share Tech Mono",
+    "text": "Share Tech Mono",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "stepped"
+  },
+  "avoid": "Proportional fonts; heavy glow; more than eight rows.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

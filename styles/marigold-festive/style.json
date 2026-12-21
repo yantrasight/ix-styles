@@ -1,0 +1,49 @@
+{
+  "id": "marigold-festive",
+  "name": "Marigold Festive",
+  "aka": [
+    "marigold",
+    "rangoli",
+    "festive"
+  ],
+  "uses": [
+    "Wedding invitation",
+    "Festival greeting",
+    "Housewarming"
+  ],
+  "fits": [],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "warm",
+    "festive",
+    "saffron",
+    "wedding",
+    "ornament"
+  ],
+  "summary": "Rangoli motifs bloom outward, garlands sway, lamps light one by one.",
+  "palette": {
+    "ground": "#fff3d6",
+    "ink": "#4a1d0a",
+    "accent": "#e8590c",
+    "glow": "#f2a900"
+  },
+  "fonts": {
+    "display": "Yatra One",
+    "text": "Mukta",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "warm"
+  },
+  "avoid": "Random clip-art motifs; cold blues.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

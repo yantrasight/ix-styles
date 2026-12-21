@@ -1,0 +1,6 @@
+.ix-style-data-ledger{--ix-ground:#f7f4ec;--ix-ink:#1b1f27;--ix-accent:#0b6e4f;--ix-glow:transparent;--ix-font-display:"DM Serif Display",serif;--ix-font-text:"IBM Plex Sans",sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-data-ledger h1,.ix-style-data-ledger h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-data-ledger .ix-accent{color:var(--ix-accent)}
+.ix-style-data-ledger .ix-enter{animation:ix-data-ledger-enter 700ms var(--ix-ease) both}
+@keyframes ix-data-ledger-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-data-ledger .ix-enter{animation:none}}

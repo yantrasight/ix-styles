@@ -1,0 +1,49 @@
+{
+  "id": "whiteboard-marker",
+  "name": "Whiteboard Marker",
+  "aka": [
+    "whiteboard",
+    "marker",
+    "sketch-explainer"
+  ],
+  "uses": [
+    "Onboarding",
+    "Training",
+    "Concept explainer"
+  ],
+  "fits": [],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "explainer",
+    "hand-drawn",
+    "teaching",
+    "friendly"
+  ],
+  "summary": "Lines draw as the voice explains, arrows follow, an eraser wipe clears the board.",
+  "palette": {
+    "ground": "#fbfbf8",
+    "ink": "#1d2b3a",
+    "accent": "#1f77d0",
+    "glow": "#2e9e5b"
+  },
+  "fonts": {
+    "display": "Caveat",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "human"
+  },
+  "avoid": "Perfect vector lines; more than three marker colours.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

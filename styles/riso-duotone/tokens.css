@@ -1,0 +1,6 @@
+.ix-style-riso-duotone{--ix-ground:#f5efe3;--ix-ink:#1f2a7a;--ix-accent:#ff4f64;--ix-glow:transparent;--ix-font-display:"Bricolage Grotesque",serif;--ix-font-text:"DM Sans",sans-serif;--ix-ease:cubic-bezier(.3,1.2,.5,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-riso-duotone h1,.ix-style-riso-duotone h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-riso-duotone .ix-accent{color:var(--ix-accent)}
+.ix-style-riso-duotone .ix-enter{animation:ix-riso-duotone-enter 700ms var(--ix-ease) both}
+@keyframes ix-riso-duotone-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-riso-duotone .ix-enter{animation:none}}

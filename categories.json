@@ -10,6 +10,7 @@
       "defaultStyle": "heritage-ornate",
       "shortlist": [
         "heritage-ornate",
+        "marigold-festive",
         "soft-pastel",
         "luxe-minimal",
         "storybook-paper"
@@ -23,6 +24,7 @@
       "defaultStyle": "storybook-paper",
       "shortlist": [
         "storybook-paper",
+        "watercolor-dusk",
         "paper-craft",
         "soft-pastel",
         "heritage-ornate"
@@ -36,6 +38,7 @@
       "defaultStyle": "editorial-quiet",
       "shortlist": [
         "editorial-quiet",
+        "swiss-grid",
         "luxe-minimal",
         "paper-craft"
       ]
@@ -48,6 +51,7 @@
       "defaultStyle": "luxe-minimal",
       "shortlist": [
         "luxe-minimal",
+        "riso-duotone",
         "editorial-quiet",
         "cinematic-noir",
         "glass-aurora"
@@ -61,6 +65,7 @@
       "defaultStyle": "kiosk-bold",
       "shortlist": [
         "kiosk-bold",
+        "departure-board",
         "glass-aurora",
         "kinetic-type",
         "neon-terminal"
@@ -74,6 +79,7 @@
       "defaultStyle": "soft-pastel",
       "shortlist": [
         "soft-pastel",
+        "whiteboard-marker",
         "paper-craft",
         "blueprint-night",
         "neon-terminal"
@@ -87,6 +93,7 @@
       "defaultStyle": "blueprint-night",
       "shortlist": [
         "blueprint-night",
+        "data-ledger",
         "cinematic-noir",
         "kinetic-type",
         "glass-aurora",

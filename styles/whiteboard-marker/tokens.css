@@ -1,0 +1,6 @@
+.ix-style-whiteboard-marker{--ix-ground:#fbfbf8;--ix-ink:#1d2b3a;--ix-accent:#1f77d0;--ix-glow:#2e9e5b;--ix-font-display:"Caveat",serif;--ix-font-text:"Nunito",sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-whiteboard-marker h1,.ix-style-whiteboard-marker h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-whiteboard-marker .ix-accent{color:var(--ix-accent)}
+.ix-style-whiteboard-marker .ix-enter{animation:ix-whiteboard-marker-enter 700ms var(--ix-ease) both}
+@keyframes ix-whiteboard-marker-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-whiteboard-marker .ix-enter{animation:none}}
