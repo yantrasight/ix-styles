@@ -5,6 +5,11 @@
     "papercraft",
     "cutout"
   ],
+  "uses": [
+    "How it works",
+    "Workshop",
+    "Step-by-step lesson"
+  ],
   "category": "teach",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

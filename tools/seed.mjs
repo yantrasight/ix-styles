@@ -28,8 +28,9 @@ const S = [
 for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,avoid,tags] of S) {
   const d = path.join('styles', id); fs.mkdirSync(d, { recursive: true });
   const scope = `.ix-style-${id}`;
+  const USES = {"blueprint-night":["Technical pitch","Architecture walk-through","Trust-building strategy"],"editorial-quiet":["Meeting recap","Annual report","Briefing"],"cinematic-noir":["Keynote opener","Mood piece","Case study"],"kinetic-type":["Launch teaser","Feature slam","Event promo"],"heritage-ornate":["Wedding invitation","Certificate","Anniversary"],"soft-pastel":["Kids lesson","Friendly explainer","Onboarding"],"glass-aurora":["Product tour","App launch","Lobby loop"],"paper-craft":["How it works","Workshop","Step-by-step lesson"],"neon-terminal":["Developer talk","API launch","Hackathon demo"],"luxe-minimal":["Talking resume","Portfolio","Luxury brand"],"storybook-paper":["Children's story","Fable","Illustrated tale"],"kiosk-bold":["Lobby screen","Event loop","Signage"]};
   const AKA = {"blueprint-night":["blueprint","technical-dark"],"editorial-quiet":["editorial","magazine"],"cinematic-noir":["noir","film-dark"],"kinetic-type":["kinetic","typographic"],"heritage-ornate":["ornate","royal"],"soft-pastel":["pastel","soft"],"glass-aurora":["aurora","glassmorphism"],"paper-craft":["papercraft","cutout"],"neon-terminal":["terminal","hacker"],"luxe-minimal":["luxe","luxury"],"storybook-paper":["storybook","picture-book"],"kiosk-bold":["kiosk","signage"]};
-  const meta = { id, name, aka: AKA[id], category, version: '1.0.0', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
+  const meta = { id, name, aka: AKA[id], uses: USES[id], category, version: '1.0.0', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
     summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL (bundle the files in the deck media)' },
     motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
   fs.writeFileSync(path.join(d, 'style.json'), JSON.stringify(meta, null, 2) + '\n');
@@ -40,7 +41,16 @@ ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
 @keyframes ix-${id}-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){${scope} .ix-enter{animation:none}}
 `);
-  fs.writeFileSync(path.join(d, 'art-direction.md'), `# ${name}\n\nMood: ${tempo} tempo. ${motion}\n\nUse it for ${category} decks. Ground ${ground}, ink ${ink}, accent ${accent}${glow ? `, glow ${glow}` : ', no glow'}. Display face ${disp}, text face ${text}; both are OFL, bundle the files in the deck.\n\nEntrances use one curve, cubic-bezier(${ease}); keep a different curve for the single hero moment. Change the accent or one type choice so no two decks match.\n\nAvoid: ${avoid}\n`);
+  fs.writeFileSync(path.join(d, 'art-direction.md'), [
+    `# ${name}`,
+    `## Essence\n${motion} Tempo: ${tempo}. Good for: ${USES[id].join(', ').toLowerCase()}. It sets the mood; it does not tell the story, so write the story separately.`,
+    `## Not this\n${avoid}`,
+    `## Colour\nGround ${ground}, ink ${ink}, accent ${accent}${glow ? `, glow ${glow}` : ', no glow'}. Ink on ground must stay at least 4.5:1. Use the accent for one idea per slide; the glow, if any, only on the hero.`,
+    `## Type\nDisplay ${disp} for titles, ${text} for reading text. Both are OFL, so bundle the files in the deck. Keep one size jump of at least 2x between title and body.`,
+    `## Motion\nEntrances use one curve, cubic-bezier(${ease}), at a ${tempo} tempo. Give the single hero moment a different curve. Honour reduced motion: the tokens already switch entrance animations off.`,
+    `## Pitfalls\n${avoid} Do not mix this style's palette with another style's.`,
+    `## Variation\nChange the accent or one type choice so no two decks look alike. Keep the ground and ink pair, since the contrast is tuned.`,
+  ].join('\n\n') + '\n');
   fs.writeFileSync(path.join(d, 'sample.slide.html'), `<section class="ix-style-${id}" style="width:1280px;height:720px;display:flex;flex-direction:column;justify-content:center;padding:96px;box-sizing:border-box"><p class="ix-accent ix-enter" style="letter-spacing:.2em;text-transform:uppercase;font-size:20px">${category}</p><h1 class="ix-enter" style="font-size:96px;margin:16px 0">${name}</h1><h2 class="ix-enter" style="font-size:32px;font-weight:400;opacity:.8">${motion}</h2></section>\n`);
   fs.writeFileSync(path.join(d, 'preview.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="${ground}"/><rect x="48" y="56" width="64" height="6" fill="${accent}"/><text x="48" y="180" font-size="52" fill="${ink}" font-family="serif">${name}</text><text x="48" y="224" font-size="18" fill="${accent}" font-family="sans-serif">${category}</text>${glow ? `<circle cx="560" cy="80" r="36" fill="${glow}" opacity=".55"/>` : ''}</svg>\n`);
 }

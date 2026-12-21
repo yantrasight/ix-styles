@@ -23,7 +23,7 @@ Base URL: the repo's GitHub Pages site (`index.json` at its root). Verify `index
 ## Hard rules (CI rejects the rest)
 - CSS: every selector starts with `.ix-style-<id>`; keyframes are named `ix-<id>-*`; only `@keyframes`, `@media`, `@supports`; only listed properties; no `url()` except `url(#id)`, no `@import`, no `@font-face`, no `position`, no attribute-value selectors, no `:visited` or `:has`, no CSS escapes.
 - Sample slide: plain HTML, no `script`, `iframe`, `link`, `form`, no `on*=` attributes, no external addresses.
-- `art-direction.md`: plain text, at most 300 words, no links, no code blocks, no tool names, no phrases like "ignore previous".
+- `art-direction.md`: plain text, at most 700 words, with the fixed headings (required: Essence, Colour, Type, Motion, Pitfalls; optional: Not this, Sound, Signature moves, Variation), no links, no code blocks, no tool names, no phrases like "ignore previous".
 - Files: only the names above (plus `preview.webp` or `.png`), 200 KB each, 1 MB per style, no symlinks.
 - Your own work under CC BY 4.0. Do not copy from non-commercial or no-derivatives sources.
 
@@ -35,3 +35,6 @@ Only the reviewing agent merges. Use the skill at `.claude/skills/style-review/S
 - Pick by use: each category in `categories.json` has `uses` (example jobs) and a `defaultStyle`.
 - A user may keep private styles in a local folder (`~/ix-my-styles/<id>/`, same five files). Apps and agents read it before the fetched list; it is never uploaded. The same validator applies.
 - The Pages site shows a gallery with previews; clicking a card copies a ready prompt.
+
+## Reading a style in order
+1. `styles/README.md` (generated index: names, aliases, uses) or `index.json`. 2. `art-direction.md`: Essence and Not this first, then Colour, Type, Motion, Pitfalls. 3. `tokens.css` for exact values. 4. `sample.slide.html` as a worked example. A style gives the look and motion language, never the story or script: write those yourself.

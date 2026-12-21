@@ -5,6 +5,11 @@
     "editorial",
     "magazine"
   ],
+  "uses": [
+    "Meeting recap",
+    "Annual report",
+    "Briefing"
+  ],
   "category": "document",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

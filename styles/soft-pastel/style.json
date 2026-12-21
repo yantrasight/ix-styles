@@ -5,6 +5,11 @@
     "pastel",
     "soft"
   ],
+  "uses": [
+    "Kids lesson",
+    "Friendly explainer",
+    "Onboarding"
+  ],
   "category": "teach",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

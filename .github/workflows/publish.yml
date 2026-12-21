@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node tools/validate.mjs && node tools/test.mjs
+      - run: node tools/validate.mjs && node tools/test.mjs && node tools/build-readme.mjs
       - name: Build and sign the index (only this job holds the key)
         env: { IX_STYLES_SIGNING_KEY: "${{ secrets.IX_STYLES_SIGNING_KEY }}" }
         run: node tools/build-index.mjs && node tools/verify-index.mjs . keys/ix-styles-1.pub.pem

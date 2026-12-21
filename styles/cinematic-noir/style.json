@@ -5,6 +5,11 @@
     "noir",
     "film-dark"
   ],
+  "uses": [
+    "Keynote opener",
+    "Mood piece",
+    "Case study"
+  ],
   "category": "present",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

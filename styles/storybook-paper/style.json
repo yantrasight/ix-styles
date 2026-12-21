@@ -5,6 +5,11 @@
     "storybook",
     "picture-book"
   ],
+  "uses": [
+    "Children's story",
+    "Fable",
+    "Illustrated tale"
+  ],
   "category": "story-book",
   "version": "1.0.0",
   "license": "CC-BY-4.0",

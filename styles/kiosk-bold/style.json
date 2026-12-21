@@ -5,6 +5,11 @@
     "kiosk",
     "signage"
   ],
+  "uses": [
+    "Lobby screen",
+    "Event loop",
+    "Signage"
+  ],
   "category": "kiosk",
   "version": "1.0.0",
   "license": "CC-BY-4.0",
