@@ -77,7 +77,7 @@ for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,
   const AKA = {'shorts-punch':['shorts','punch','tiktok-caption'],'reel-sunset':['reel','sunset','lifestyle-reel'],'caption-clean':['captions','clean-vertical','tip-card'],'marigold-festive':['marigold','rangoli','festive'],'watercolor-dusk':['watercolor','watercolour','dusk'],'swiss-grid':['swiss','international-style','grid'],'riso-duotone':['riso','risograph','zine'],'departure-board':['flipboard','split-flap','station'],'whiteboard-marker':['whiteboard','marker','sketch-explainer'],'data-ledger':['ledger','data-story','annual-report'],"blueprint-night":["blueprint","technical-dark"],"editorial-quiet":["editorial","magazine"],"cinematic-noir":["noir","film-dark"],"kinetic-type":["kinetic","typographic"],"heritage-ornate":["ornate","royal"],"soft-pastel":["pastel","soft"],"glass-aurora":["aurora","glassmorphism"],"paper-craft":["papercraft","cutout"],"neon-terminal":["terminal","hacker"],"luxe-minimal":["luxe","luxury"],"storybook-paper":["storybook","picture-book"],"kiosk-bold":["kiosk","signage"]};
   if (X[id]) { USES[id] = X[id].uses; AKA[id] = X[id].aka; }
   const meta = { id, name, aka: AKA[id], uses: USES[id], fits: Object.keys(SHORT).filter(k => k !== category && SHORT[k].includes(id)), category, version: '1.0.0', status: 'verified', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
-    summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL (bundle the files in the deck media)' },
+    summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL, bundled in fonts/' },
     motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
   fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:${fam(disp)};--ix-font-text:${fam(text)};--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 ${scope} h1,${scope} h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
@@ -92,7 +92,7 @@ ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
     `## Essence\n${c.essence} Tempo: ${tempo}. Good for: ${USES[id].join(', ').toLowerCase()}. It sets the mood; it does not tell the story, so write the story separately.`,
     `## Not this\n${c.notThis}`,
     `## Colour\nGround ${ground}, ink ${ink}, accent ${accent}${glow ? `, glow ${glow}` : ', no glow'}. ${c.colour} Ink on ground must stay at least 4.5:1.`,
-    `## Type\nDisplay ${disp}, text ${text}, both OFL, so bundle the files in the deck. ${c.type}`,
+    `## Type\nDisplay ${disp}, text ${text}, both OFL and bundled with the style, so they show offline. ${c.type}`,
     `## Motion\nCurve cubic-bezier(${ease}), ${tempo} tempo. ${c.motion} Give the single hero moment a different curve. Reduced motion is honoured by the tokens.`,
     `## Sound\n${c.sound}`,
     `## Signature moves\n${list(c.signature)}`,

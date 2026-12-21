@@ -10,7 +10,7 @@ Not a rainbow. Two colours, one direction, grain on top.
 Ground #141414, ink #ffffff, accent #c6ff3d, glow #ff2fb3. Charcoal ground, white ink, acid green accent, magenta glow. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Unbounded, text IBM Plex Mono, both OFL, so bundle the files in the deck. A wide grotesque for titles, a mono for details.
+Display Unbounded, text IBM Plex Mono, both OFL and bundled with the style, so they show offline. A wide grotesque for titles, a mono for details.
 
 ## Motion
 Curve cubic-bezier(.2,.9,.3,1.1), fast tempo. Gradients flow slowly, title stretches in, grain shimmers. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

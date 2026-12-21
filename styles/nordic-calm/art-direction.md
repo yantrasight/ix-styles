@@ -10,7 +10,7 @@ Not bland. Warm clay accents and generous radius keep it human.
 Ground #eef0ec, ink #22302c, accent #b85f36, glow #8fa89b. Light grey ground, deep green ink, clay accent, sage second colour. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Manrope, text Manrope, both OFL, so bundle the files in the deck. A rounded geometric sans throughout, medium weights.
+Display Manrope, text Manrope, both OFL and bundled with the style, so they show offline. A rounded geometric sans throughout, medium weights.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), calm tempo. Cards rise gently, numbers count up, nothing bounces hard. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

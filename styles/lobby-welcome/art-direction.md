@@ -10,7 +10,7 @@ Not a slideshow of photos. One greeting, one clock, one message, slowly rotating
 Ground #0f1a24, ink #f4f1ea, accent #e6b450, glow #2b5876. Deep navy ground, warm white ink, a gold accent for the time and dividers, blue glow at the edge. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Sora, text Sora, both OFL, so bundle the files in the deck. A geometric sans for the greeting and time, the same family for small text.
+Display Sora, text Sora, both OFL and bundled with the style, so they show offline. A geometric sans for the greeting and time, the same family for small text.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), very slow tempo. The greeting fades between languages, the clock ticks, a slow light drifts across. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

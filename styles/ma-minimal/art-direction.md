@@ -10,7 +10,7 @@ Not empty for its own sake. Every slide has one deliberate focus.
 Ground #f5f2eb, ink #1a1a1a, accent #b0322a, no glow. Washi white ground, ink black text, a single red accent. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Noto Serif JP, text Noto Sans, both OFL, so bundle the files in the deck. A delicate serif for titles, a quiet sans for text; small sizes, wide spacing.
+Display Noto Serif JP, text Noto Sans, both OFL and bundled with the style, so they show offline. A delicate serif for titles, a quiet sans for text; small sizes, wide spacing.
 
 ## Motion
 Curve cubic-bezier(.25,.1,.25,1), very slow tempo. One element at a time, long holds, a slow fade. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

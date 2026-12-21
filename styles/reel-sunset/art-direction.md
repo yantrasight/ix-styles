@@ -10,7 +10,7 @@ Not a rainbow of gradients. Use one gradient direction, no stacked glows, and ne
 Ground #2a0a3d, ink #fff4ea, accent #ff7a59, glow #ff3d81. Violet ground, warm cream ink, coral accent, a pink glow behind the hero shape only. Keep the lightest area of the gradient away from text, and give long captions a soft dark band behind them. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Poppins, text Inter, both OFL, so bundle the files in the deck. A rounded geometric display face at large size for the hook, a clean sans for supporting lines. Left or centre aligned, three lines at most, generous line spacing.
+Display Poppins, text Inter, both OFL and bundled with the style, so they show offline. A rounded geometric display face at large size for the hook, a clean sans for supporting lines. Left or centre aligned, three lines at most, generous line spacing.
 
 ## Motion
 Curve cubic-bezier(.22,1,.36,1), drift tempo. Drift and bloom. The frame pushes in slowly over the whole clip, the glow swells on the key line, captions rise a few pixels while fading in over 400 ms. Cuts are soft dissolves or quick whip pans on the beat. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

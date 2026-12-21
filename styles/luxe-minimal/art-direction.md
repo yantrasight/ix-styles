@@ -10,7 +10,7 @@ Not decorative luxury. Extra colour, busy motion and crowded layouts cheapen it 
 Ground #0c0b0a, ink #efe7d8, accent #c9a96a, no glow. Black ground, ivory ink, a muted gold only for a hairline or the single most important word. No glow, no gradient. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Cormorant Garamond, text Inter, both OFL, so bundle the files in the deck. An elegant high-contrast serif for large names and titles, a quiet sans for details. Wide margins; a title often stands alone on the slide.
+Display Cormorant Garamond, text Inter, both OFL and bundled with the style, so they show offline. An elegant high-contrast serif for large names and titles, a quiet sans for details. Wide margins; a title often stands alone on the slide.
 
 ## Motion
 Curve cubic-bezier(.25,.1,.25,1), very slow tempo. Very slow. Elements fade up over 1.2 s with a tiny rise, a single shimmer sweeps across gold once, holds are long. Almost nothing moves at the same time. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

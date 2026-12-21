@@ -37,7 +37,7 @@
   "fonts": {
     "display": "Space Mono",
     "text": "Space Mono",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(0,0,1,1)",

@@ -37,7 +37,7 @@
   "fonts": {
     "display": "Lora",
     "text": "Nunito",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.34,1.2,.64,1)",

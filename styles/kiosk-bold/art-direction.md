@@ -10,7 +10,7 @@ Not a small-type brochure on a screen. Low contrast, more than one accent or par
 Ground #000000, ink #ffffff, accent #ffe600, no glow. Black ground, white ink, yellow as the only accent for the key word or number. Contrast must be at least 7:1 for everything. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Anton, text Inter, both OFL, so bundle the files in the deck. A condensed, heavy sans for display at sizes that fill the frame, a clean sans for the rare supporting line. Minimum body size is a tenth of the screen height.
+Display Anton, text Inter, both OFL and bundled with the style, so they show offline. A condensed, heavy sans for display at sizes that fill the frame, a clean sans for the rare supporting line. Minimum body size is a tenth of the screen height.
 
 ## Motion
 Curve cubic-bezier(.2,0,0,1), steady tempo. Steady and legible. Words cut in or slide up over 0.4 s and hold for 3 to 5 s; the loop is 20 to 40 s with a clear restart. A slow background drift keeps the screen alive without distracting. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

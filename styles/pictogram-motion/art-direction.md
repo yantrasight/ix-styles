@@ -10,7 +10,7 @@ Not decorative icons. Every figure is a unit of data.
 Ground #f4f1ea, ink #1d1d1b, accent #e4572e, glow #2e86ab. Warm paper ground, black ink, one red for the counted figures and a blue for secondary series. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Archivo, text Inter, both OFL, so bundle the files in the deck. A strong grotesque for headlines, a plain sans for the scale note.
+Display Archivo, text Inter, both OFL and bundled with the style, so they show offline. A strong grotesque for headlines, a plain sans for the scale note.
 
 ## Motion
 Curve cubic-bezier(.5,0,.1,1), exact tempo. Figures pop in rows, the counted ones turn red, an icon travels across to make the point. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

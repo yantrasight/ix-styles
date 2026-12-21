@@ -10,7 +10,7 @@ Not Kathakali clip art. Murals use five natural pigments and strong outline; kee
 Ground #e8b23a, ink #1a1208, accent #b5261e, glow #1f5c3a. Ochre yellow ground, near-black ink, vermilion red accent, deep green second colour. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Gotu, text Mukta, both OFL, so bundle the files in the deck. A strong serif display for titles, a clean sans for text, all in black on ochre.
+Display Gotu, text Mukta, both OFL and bundled with the style, so they show offline. A strong serif display for titles, a clean sans for text, all in black on ochre.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), grand tempo. Outline draws, pigment fills, a lamp glow pulses on the central figure. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

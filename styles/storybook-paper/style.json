@@ -35,7 +35,7 @@
   "fonts": {
     "display": "Patrick Hand",
     "text": "Nunito",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.34,1.3,.64,1)",

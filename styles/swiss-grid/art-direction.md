@@ -10,7 +10,7 @@ Not minimal by laziness. Every element must sit on the grid; random spacing, cen
 Ground #f2f2ee, ink #111111, accent #d4001a, no glow. Light grey-white ground, near-black ink, one signal red for the single thing to notice. Black bars and rules do the structuring; no tints beyond a light grey. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Archivo, text Inter, both OFL, so bundle the files in the deck. One grotesque family in two or three weights. Headlines large and tight, body small and measured, numbers oversized. Align everything flush left to a visible column grid.
+Display Archivo, text Inter, both OFL and bundled with the style, so they show offline. One grotesque family in two or three weights. Headlines large and tight, body small and measured, numbers oversized. Align everything flush left to a visible column grid.
 
 ## Motion
 Curve cubic-bezier(.5,0,.1,1), exact tempo. Mechanical and exact. Elements slide along grid lines over 0.5 s with a crisp ease and stop precisely; rules extend to their length; numbers count to their value. Staggers follow reading order. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

@@ -10,7 +10,7 @@ Not a dark theme with everything visible. The light decides what is seen.
 Ground #0a0a0f, ink #f4efe6, accent #ffd27a, glow #6b5cff. Near-black ground, warm white ink, a soft gold light and a violet for secondary glow. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Fraunces, text Inter, both OFL, so bundle the files in the deck. A warm serif for the key line, a plain sans for labels.
+Display Fraunces, text Inter, both OFL and bundled with the style, so they show offline. A warm serif for the key line, a plain sans for labels.
 
 ## Motion
 Curve cubic-bezier(.65,0,.35,1), measured tempo. The light sweeps, settles, and the lit item rises slightly; the others stay dim. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

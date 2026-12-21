@@ -36,7 +36,7 @@
   "fonts": {
     "display": "Noto Serif JP",
     "text": "Noto Sans",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.25,.1,.25,1)",

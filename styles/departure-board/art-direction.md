@@ -10,7 +10,7 @@ Not a decorative retro piece. Every character must be readable at distance; effe
 Ground #0b0d10, ink #ffb000, accent #ffffff, no glow. Black ground, amber ink for the board, white for the highest-priority line, a small green or red status dot where meaning needs it. Contrast stays above 10:1. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Share Tech Mono, text Share Tech Mono, both OFL, so bundle the files in the deck. A condensed monospace or board-style face in capitals, set on a fixed character grid. Rows align in columns: time, place, status. Letter size is a tenth of the screen height or more.
+Display Share Tech Mono, text Share Tech Mono, both OFL and bundled with the style, so they show offline. A condensed monospace or board-style face in capitals, set on a fixed character grid. Rows align in columns: time, place, status. Letter size is a tenth of the screen height or more.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), stepped tempo. Rows flip character by character over 0.4 to 0.8 s, one row after another, then hold for 4 to 6 s. The loop runs 30 to 60 s and ends with a clean reset. No other motion competes. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

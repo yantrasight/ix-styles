@@ -10,7 +10,7 @@ Not a hospital stock photo deck. Numbers and ranges are drawn clearly and kindly
 Ground #f7fafb, ink #1e2d3a, accent #e2574c, glow #2a9d8f. Clinical white ground, deep slate ink, coral accent for warnings, calm teal as the safe zone. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Nunito Sans, text Nunito Sans, both OFL, so bundle the files in the deck. A friendly sans throughout, big numbers in semibold.
+Display Nunito Sans, text Nunito Sans, both OFL and bundled with the style, so they show offline. A friendly sans throughout, big numbers in semibold.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), calm tempo. The pulse line traces, the gauge needle settles, ranges fill left to right. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

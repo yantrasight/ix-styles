@@ -10,7 +10,7 @@ Not empty. The monogram and type pairing carry it.
 Ground #fbf6ec, ink #3b2a1a, accent #b8913a, no glow. Ivory ground, warm brown ink, gold accent. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Cormorant Garamond, text Lato, both OFL, so bundle the files in the deck. An elegant high-contrast serif for names, a refined sans for details in small caps.
+Display Cormorant Garamond, text Lato, both OFL and bundled with the style, so they show offline. An elegant high-contrast serif for names, a refined sans for details in small caps.
 
 ## Motion
 Curve cubic-bezier(.25,.1,.25,1), very slow tempo. Foil shimmer passes once over the monogram, details fade in slowly. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

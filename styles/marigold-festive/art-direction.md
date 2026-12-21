@@ -10,7 +10,7 @@ Not a generic Indian-themed clip-art sheet. Do not scatter random motifs; every 
 Ground #fff3d6, ink #4a1d0a, accent #e8590c, glow #f2a900. Cream-saffron ground, deep brown ink, saffron orange for headings and borders, marigold yellow only for flowers, lamps and light. Keep brown for all reading text. One strong colour field per slide, never several. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Yatra One, text Mukta, both OFL, so bundle the files in the deck. A sturdy display face with calligraphic character for names and blessings, a friendly humanist sans for details. Names are the largest element; dates and venues go in a quieter size with space around them.
+Display Yatra One, text Mukta, both OFL and bundled with the style, so they show offline. A sturdy display face with calligraphic character for names and blessings, a friendly humanist sans for details. Names are the largest element; dates and venues go in a quieter size with space around them.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), warm tempo. Bloom and sway. A centre motif opens petal by petal over 1.2 s, borders draw around it, garlands swing slowly on a 5 to 7 s loop, small lamps flicker. Reveals follow a clockwise path so the eye travels the page. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

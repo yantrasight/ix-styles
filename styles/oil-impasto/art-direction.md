@@ -10,7 +10,7 @@ Not a photo filter. Shapes stay simple so the strokes carry the texture.
 Ground #2b2118, ink #f2e6cf, accent #e0a43a, glow #6c8fb0. Umber ground, cream ink, amber light and one cool blue for water and sky. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Cormorant Garamond, text Lora, both OFL, so bundle the files in the deck. A classical serif for titles, a book serif for the line under it.
+Display Cormorant Garamond, text Lora, both OFL and bundled with the style, so they show offline. A classical serif for titles, a book serif for the line under it.
 
 ## Motion
 Curve cubic-bezier(.33,0,.15,1), slow tempo. Slow pushes into the light, reflections shimmer, a boat rocks. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

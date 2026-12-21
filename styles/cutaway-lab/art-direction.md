@@ -10,7 +10,7 @@ Not a dark theme with icons. The cutaway diagram is the hero and the camera move
 Ground #060d16, ink #e9f1f8, accent #ffb347, glow #4db8ff. Deep navy ground, steel-white ink, hot amber accent for the active part, coolant blue as the second colour. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display IBM Plex Sans, text Source Serif 4, both OFL, so bundle the files in the deck. A clean sans for labels in caps, a serif for the one-line step caption.
+Display IBM Plex Sans, text Source Serif 4, both OFL and bundled with the style, so they show offline. A clean sans for labels in caps, a serif for the one-line step caption.
 
 ## Motion
 Curve cubic-bezier(.45,0,.25,1), measured tempo. Flow lines dash along pipes, the active part glows, the view zooms to each numbered step. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

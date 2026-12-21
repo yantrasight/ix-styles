@@ -10,7 +10,7 @@ Not a horror trailer and not a flat dark mode. Bright fills, bounce and decorati
 Ground #0a0a0c, ink #ece6da, accent #e0a458, glow #3f6f7a. Black ground, bone ink, amber as the one practical light, a cold teal in the shadows. Imagine one lamp in a dark room: only the important thing is lit. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Bebas Neue, text Inter, both OFL, so bundle the files in the deck. Tall condensed capitals for titles with wide tracking, a quiet sans for supporting lines. Titles are short, a few words, like a film card.
+Display Bebas Neue, text Inter, both OFL and bundled with the style, so they show offline. Tall condensed capitals for titles with wide tracking, a quiet sans for supporting lines. Titles are short, a few words, like a film card.
 
 ## Motion
 Curve cubic-bezier(.65,0,.35,1), measured tempo. Dolly pushes of 1.25x to 1.6x over 6 to 10 s on key frames, cuts rather than fades between scenes, a fine grain overlay always on. Text arrives by a slow focus pull, not a slide. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

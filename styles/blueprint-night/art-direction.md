@@ -10,7 +10,7 @@ Not a sci-fi dashboard and not a glowing neon city. Filled boxes, heavy shadows 
 Ground #0d1321, ink #f1ead8, accent #f2b84b, glow #5ec8c0. Navy ground carries almost everything. Warm paper ink for text, amber only for the line or number that matters on that slide, teal for a single moving pulse. Hairlines at 1.5 to 2 px read as drawn; thicker reads as cartoon. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Poppins, text Inter, both OFL, so bundle the files in the deck. A geometric display face in italic for titles, a clean grotesque for labels and body. Labels sit in small caps with generous tracking, like a title block on a drawing.
+Display Poppins, text Inter, both OFL and bundled with the style, so they show offline. A geometric display face in italic for titles, a clean grotesque for labels and body. Labels sit in small caps with generous tracking, like a title block on a drawing.
 
 ## Motion
 Curve cubic-bezier(.45,0,.25,1), calm tempo. Lines draw on over 0.8 to 1.4 s, nodes pop at the end of their line with a tiny settle, one pulse travels the finished diagram. Stagger by 120 ms along the reading path so the eye is led. Nothing bounces. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

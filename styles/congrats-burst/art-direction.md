@@ -10,7 +10,7 @@ Not a corporate award slide. Loud, happy and quick.
 Ground #111111, ink #ffffff, accent #ffd23f, glow #7b61ff. Black ground, white ink, gold burst and a violet streamer. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Archivo Black, text Archivo, both OFL, so bundle the files in the deck. A heavy display face for the shout, a plain sans for the details.
+Display Archivo Black, text Archivo, both OFL and bundled with the style, so they show offline. A heavy display face for the shout, a plain sans for the details.
 
 ## Motion
 Curve cubic-bezier(.2,.9,.3,1.2), fast tempo. The burst spins in, the word slams, streamers fall. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

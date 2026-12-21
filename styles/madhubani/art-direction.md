@@ -10,7 +10,7 @@ Not a random paisley wallpaper. Figures need the double outline and cross-hatche
 Ground #f6ead2, ink #2a1a12, accent #c8102e, glow #1f6f5c. Rice-paper ground, lamp-black ink for all lines and text, vermilion for hero shapes, leaf green for the second colour. Keep reading text on a plain panel. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Rozha One, text Hind, both OFL, so bundle the files in the deck. A bold Devanagari-friendly display face for names, a clean humanist sans for details. Titles can sit in a bordered cartouche.
+Display Rozha One, text Hind, both OFL and bundled with the style, so they show offline. A bold Devanagari-friendly display face for names, a clean humanist sans for details. Titles can sit in a bordered cartouche.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), warm tempo. Lines draw first in black, then colour fills each shape in turn, then the border of fish and vines grows around the frame. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

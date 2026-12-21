@@ -10,7 +10,7 @@ Not a heavy ornate card. Calm, modern and botanical.
 Ground #f7f6f1, ink #2f3a33, accent #7d957c, glow #c9b79c. Off-white ground, deep green-grey ink, sage leaves and a warm sand accent. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Cormorant Garamond, text Lato, both OFL, so bundle the files in the deck. An elegant serif for names, a light tracked sans for details.
+Display Cormorant Garamond, text Lato, both OFL and bundled with the style, so they show offline. An elegant serif for names, a light tracked sans for details.
 
 ## Motion
 Curve cubic-bezier(.25,.1,.25,1), very slow tempo. Eucalyptus sprigs grow in, names fade up slowly, long holds. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

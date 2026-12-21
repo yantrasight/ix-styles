@@ -10,7 +10,7 @@ Not a casino and not a theatre poster. Neon, sans-serif display faces and flat m
 Ground #3a0f1c, ink #f5e6c8, accent #d9a441, glow #ffcf70. Wine ground, cream ink, gold for ornament and the key line, a brighter gold glow only on flames and highlights. Gold is jewellery: use it sparingly and it reads rich. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Playfair Display, text Lora, both OFL, so bundle the files in the deck. A refined italic serif for names and titles, a warm text serif for the reading line. Names get the largest size on the slide; dates in small caps with tracking.
+Display Playfair Display, text Lora, both OFL and bundled with the style, so they show offline. A refined italic serif for names and titles, a warm text serif for the reading line. Names get the largest size on the slide; dates in small caps with tracking.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), slow tempo. Slow, ceremonial. Borders and flourishes unfurl over 1.5 to 2.5 s, lamps flicker softly at 3 to 5 percent, gold shimmers once across a name. Long holds let people read the names. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

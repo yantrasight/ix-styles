@@ -10,7 +10,7 @@ Not a slick gradient or a full-colour photo. A third ink, smooth blends and perf
 Ground #f5efe3, ink #1f2a7a, accent #ff4f64, no glow. Cream stock ground, deep blue ink for text and main shapes, fluorescent pink as the second ink. Where they overlap they make a dark violet; let that happen. Use halftone dots for tones instead of gradients. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Bricolage Grotesque, text DM Sans, both OFL, so bundle the files in the deck. A characterful grotesque in heavy weight for headlines, a simple sans for text. Tight tracking, big sizes, shapes that overlap and bleed off the edge.
+Display Bricolage Grotesque, text DM Sans, both OFL and bundled with the style, so they show offline. A characterful grotesque in heavy weight for headlines, a simple sans for text. Tight tracking, big sizes, shapes that overlap and bleed off the edge.
 
 ## Motion
 Curve cubic-bezier(.3,1.2,.5,1), playful tempo. Print-like. Layers stamp in one ink at a time with a slight offset that settles, halftone dots grow to form an image, a single paper-shake on impact. Hold frames; do not drift. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

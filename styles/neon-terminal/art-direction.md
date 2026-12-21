@@ -10,7 +10,7 @@ Not a glitch music video. Long glitches, gradients and decorative neon spoil the
 Ground #05070a, ink #c9f4d0, accent #39ff88, glow #0f5132. Near-black ground, pale green ink for text, bright green only for the cursor, a prompt or one key output, a dark green for dividers. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display JetBrains Mono, text JetBrains Mono, both OFL, so bundle the files in the deck. One monospace face everywhere. Titles are just larger, same family. Align on a character grid and keep lines short.
+Display JetBrains Mono, text JetBrains Mono, both OFL and bundled with the style, so they show offline. One monospace face everywhere. Titles are just larger, same family. Align on a character grid and keep lines short.
 
 ## Motion
 Curve cubic-bezier(.45,0,.25,1), stepped tempo. Stepped, not smooth: type-on at 30 to 60 characters per second, a blinking block cursor, one scan line across the frame every few seconds. Output appears line by line like real command results. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

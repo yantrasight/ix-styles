@@ -10,7 +10,7 @@ Not a sales flyer. No starbursts, no price slashes; the space and the light sell
 Ground #efe9df, ink #232521, accent #8a6a3b, glow #5d6b57. Linen ground, charcoal ink, bronze accent for rules and numbers, sage as the second colour. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Cormorant Garamond, text Manrope, both OFL, so bundle the files in the deck. An elegant serif for names, a light sans in tracked caps for specs.
+Display Cormorant Garamond, text Manrope, both OFL and bundled with the style, so they show offline. An elegant serif for names, a light sans in tracked caps for specs.
 
 ## Motion
 Curve cubic-bezier(.25,.1,.25,1), very slow tempo. The image area reveals slowly, specs fade in one by one, long holds. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

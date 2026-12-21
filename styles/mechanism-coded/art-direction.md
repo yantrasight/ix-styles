@@ -10,7 +10,7 @@ Not a parts catalogue. Colour tells the story of the force.
 Ground #101418, ink #eef1f4, accent #ffb000, glow #22c3a6. Dark ground, light ink, amber for input, teal for transfer and coral for output. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display IBM Plex Sans, text IBM Plex Sans, both OFL, so bundle the files in the deck. A technical sans for everything.
+Display IBM Plex Sans, text IBM Plex Sans, both OFL and bundled with the style, so they show offline. A technical sans for everything.
 
 ## Motion
 Curve cubic-bezier(.45,0,.25,1), steady tempo. The input gear pulses, force flows along dashed lines, the legend lights in order. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

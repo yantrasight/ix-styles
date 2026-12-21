@@ -10,7 +10,7 @@ Not a photo filter and not a neon gradient. Hard vector edges, strong shadows an
 Ground #f4f1ea, ink #2f3a4a, accent #c4577a, glow #7aa6c9. Warm paper ground, slate ink for text and line, a rose accent, a wash of dusty blue behind scenes. Colours bleed into one another at the edges; keep them transparent so paper shows through. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Caveat, text Quicksand, both OFL, so bundle the files in the deck. A relaxed handwritten display face for titles, a soft rounded serif or sans for narration. Text sits on clear paper patches, never on dense colour.
+Display Caveat, text Quicksand, both OFL and bundled with the style, so they show offline. A relaxed handwritten display face for titles, a soft rounded serif or sans for narration. Text sits on clear paper patches, never on dense colour.
 
 ## Motion
 Curve cubic-bezier(.3,0,.2,1), slow tempo. Slow and wet. Washes spread outward over 2 to 4 s, pencil lines draw first and colour follows, objects fade in as if the paint is drying. Scenes dissolve into each other rather than cutting. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

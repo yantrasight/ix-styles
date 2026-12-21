@@ -10,7 +10,7 @@ Not a stock city photo. Blocks and light carry it.
 Ground #0e1116, ink #f5f1e8, accent #ff5a36, glow #3fb6ff. Night ground, warm white ink, a red-orange accent for the tram and beats, one blue for sound. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Bebas Neue, text Inter, both OFL, so bundle the files in the deck. A tall condensed display face, a plain sans for notes.
+Display Bebas Neue, text Inter, both OFL and bundled with the style, so they show offline. A tall condensed display face, a plain sans for notes.
 
 ## Motion
 Curve cubic-bezier(.4,0,.2,1), rhythmic tempo. Windows blink on the beat, the tram travels, bars pulse. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

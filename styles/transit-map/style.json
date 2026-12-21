@@ -38,7 +38,7 @@
   "fonts": {
     "display": "Overpass",
     "text": "Overpass",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.5,0,.1,1)",

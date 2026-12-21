@@ -10,7 +10,7 @@ Not a nightclub flyer. Elegant first, sparkle second.
 Ground #0b0f24, ink #f4efe3, accent #d8b45a, glow #9fb4ff. Midnight ground, warm white ink, gold and a cool blue sparkle. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Bodoni Moda, text Inter, both OFL, so bundle the files in the deck. A high-contrast didone for the year, a clean sans for details.
+Display Bodoni Moda, text Inter, both OFL and bundled with the style, so they show offline. A high-contrast didone for the year, a clean sans for details.
 
 ## Motion
 Curve cubic-bezier(.25,.1,.25,1), slow tempo. Fireworks bloom, sparkles twinkle, the year counts in. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.

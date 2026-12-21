@@ -38,7 +38,7 @@
   "fonts": {
     "display": "Sora",
     "text": "JetBrains Mono",
-    "license": "OFL (bundle the files in the deck media)"
+    "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.22,1,.36,1)",
