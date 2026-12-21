@@ -1,22 +1,32 @@
 # Paper Craft
 
 ## Essence
-Paper layers fold and slide with a soft shadow. Tempo: tactile. Good for: how it works, workshop, step-by-step lesson. It sets the mood; it does not tell the story, so write the story separately.
+A pop-up book on a workshop table. Layers of cut paper fold, slide and cast soft shadows. Tactile and cheerful; ideal for step-by-step lessons and how it works pieces. Tempo: tactile. Good for: how it works, workshop, step-by-step lesson. It sets the mood; it does not tell the story, so write the story separately.
 
 ## Not this
-Gradients; glow.
+Not a glossy interface. Gradients and glow remove the handmade, physical feel.
 
 ## Colour
-Ground #f4e9d8, ink #2b2118, accent #e4572e, no glow. Ink on ground must stay at least 4.5:1. Use the accent for one idea per slide; the glow, if any, only on the hero.
+Ground #f4e9d8, ink #2b2118, accent #e4572e, no glow. Kraft-cream ground, brown ink, a warm vermilion accent, secondary paper colours for layers. Every shape has a flat fill and a soft contact shadow. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Rubik for titles, Rubik for reading text. Both are OFL, so bundle the files in the deck. Keep one size jump of at least 2x between title and body.
+Display Rubik, text Rubik, both OFL, so bundle the files in the deck. A friendly rounded sans for both title and body, set big. Labels look like cut-out tags.
 
 ## Motion
-Entrances use one curve, cubic-bezier(.3,1.3,.5,1), at a tactile tempo. Give the single hero moment a different curve. Honour reduced motion: the tokens already switch entrance animations off.
+Curve cubic-bezier(.3,1.3,.5,1), tactile tempo. Tactile and slightly springy. Layers fold open over 0.6 s, slide with a small overshoot, settle with a shadow that tightens. Steps appear in the order of the lesson. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.
+
+## Sound
+Paper rustle and soft taps, light wooden percussion, a small chime when a step completes.
+
+## Signature moves
+- Fold open: a paper layer unfolds to reveal the next step.
+- Slide tab: a tag slides out from behind a card.
+- Shadow settle: elements land and their shadow tightens.
 
 ## Pitfalls
-Gradients; glow. Do not mix this style's palette with another style's.
+- Gradients or glow.
+- Perfect geometric edges everywhere: add small imperfections.
+- Shadows that are too hard or too dark.
 
 ## Variation
-Change the accent or one type choice so no two decks look alike. Keep the ground and ink pair, since the contrast is tuned.
+Change the accent to teal or mustard and the kraft to white card stock; keep flat fills and soft shadows.

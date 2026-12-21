@@ -1,22 +1,32 @@
 # Glass Aurora
 
 ## Essence
-Refraction sweeps, slow parallax, two glows at most. Tempo: drift. Good for: product tour, app launch, lobby loop. It sets the mood; it does not tell the story, so write the story separately.
+Light through frosted glass over a night sky. Translucent panels float above slow colour clouds. Modern, polished and calm; made for product tours and screens that must look premium from a distance. Tempo: drift. Good for: product tour, app launch, lobby loop. It sets the mood; it does not tell the story, so write the story separately.
 
 ## Not this
-Flat colour; a third glow.
+Not a rainbow gradient wallpaper. Flat colour, more than two glows or opaque heavy boxes lose the glass depth.
 
 ## Colour
-Ground #0b1030, ink #eef2ff, accent #6ee7f9, glow #c084fc. Ink on ground must stay at least 4.5:1. Use the accent for one idea per slide; the glow, if any, only on the hero.
+Ground #0b1030, ink #eef2ff, accent #6ee7f9, glow #c084fc. Deep indigo ground, near-white ink, cyan as the guiding accent, violet as the second glow. Panels are translucent white at 8 to 14 percent with a hairline edge. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Sora for titles, Inter for reading text. Both are OFL, so bundle the files in the deck. Keep one size jump of at least 2x between title and body.
+Display Sora, text Inter, both OFL, so bundle the files in the deck. A clean geometric display face for titles, a neutral sans for text. Keep titles to one or two lines; panels are the stage for body.
 
 ## Motion
-Entrances use one curve, cubic-bezier(.22,1,.36,1), at a drift tempo. Give the single hero moment a different curve. Honour reduced motion: the tokens already switch entrance animations off.
+Curve cubic-bezier(.22,1,.36,1), drift tempo. Drift. Panels float with slow parallax at three depths, refraction sweeps cross a panel once every 6 to 10 s, entrances ease out over 0.9 s with no overshoot. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.
+
+## Sound
+Airy pad, soft chimes for panel arrivals, a smooth sweep on a section change. Keep it spacious.
+
+## Signature moves
+- Glass panel: a frosted card slides in and settles with a light sweep.
+- Parallax drift: background glows move slower than foreground.
+- Aurora wash: a cyan to violet band slowly crosses the frame.
 
 ## Pitfalls
-Flat colour; a third glow. Do not mix this style's palette with another style's.
+- A third glow colour.
+- Opaque panels that hide the background.
+- Tiny text on a moving background: keep it large.
 
 ## Variation
-Change the accent or one type choice so no two decks look alike. Keep the ground and ink pair, since the contrast is tuned.
+Tilt the glow pair toward green and teal or orange and pink; keep the dark ground and glass panels.

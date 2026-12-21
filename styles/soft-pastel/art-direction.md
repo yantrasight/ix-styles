@@ -1,22 +1,32 @@
 # Soft Pastel
 
 ## Essence
-Blobs breathe, shapes settle with a small overshoot. Tempo: floaty. Good for: kids lesson, friendly explainer, onboarding. It sets the mood; it does not tell the story, so write the story separately.
+A friendly classroom wall. Rounded shapes, gentle colour and playful motion make hard things feel easy. Use it for explainers, lessons and onboarding where warmth lowers the barrier. Tempo: floaty. Good for: kids lesson, friendly explainer, onboarding. It sets the mood; it does not tell the story, so write the story separately.
 
 ## Not this
-Hard black; sharp angles.
+Not babyish and not washed out. Hard black, sharp angles and tiny type make it feel cold; low contrast makes it unreadable.
 
 ## Colour
-Ground #fdf0ee, ink #4a3b47, accent #e58aa0, glow #b9e0d0. Ink on ground must stay at least 4.5:1. Use the accent for one idea per slide; the glow, if any, only on the hero.
+Ground #fdf0ee, ink #4a3b47, accent #e58aa0, glow #b9e0d0. Blush ground, plum ink for strong contrast, a rose accent, a mint secondary. Shapes are flat or very softly shaded; plum, not black, for every line of text. Ink on ground must stay at least 4.5:1.
 
 ## Type
-Display Fredoka for titles, Nunito for reading text. Both are OFL, so bundle the files in the deck. Keep one size jump of at least 2x between title and body.
+Display Fredoka, text Nunito, both OFL, so bundle the files in the deck. A rounded display face for titles, a soft humanist sans for reading. Generous line height and large sizes; short sentences.
 
 ## Motion
-Entrances use one curve, cubic-bezier(.34,1.4,.64,1), at a floaty tempo. Give the single hero moment a different curve. Honour reduced motion: the tokens already switch entrance animations off.
+Curve cubic-bezier(.34,1.4,.64,1), floaty tempo. Floaty with a slight overshoot of about 8 percent. Shapes breathe on a 4 to 6 s loop, items pop in one by one over 0.5 s, characters nod with the narration. Give the single hero moment a different curve. Reduced motion is honoured by the tokens.
+
+## Sound
+Light plucks, soft marimba or ukulele, small pops for each item. Cheerful but quiet under the voice.
+
+## Signature moves
+- Blob breathe: background shapes slowly swell and relax.
+- Pop-in list: each step bounces into place in turn.
+- Friendly pointer: a small shape glides to what is being explained.
 
 ## Pitfalls
-Hard black; sharp angles. Do not mix this style's palette with another style's.
+- Pure black text.
+- Sharp corners and hard shadows.
+- Pastel on pastel with low contrast.
 
 ## Variation
-Change the accent or one type choice so no two decks look alike. Keep the ground and ink pair, since the contrast is tuned.
+Shift the pastel family to sky, lemon or lavender; keep plum or another deep ink for text.

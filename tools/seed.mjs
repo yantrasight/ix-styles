@@ -1,5 +1,5 @@
 // One-off: writes the first ten styles (ported from the ImpressDeck skill's craft/styles.md, our own text).
-import fs from 'node:fs'; import path from 'node:path';
+import C from './content.mjs'; import fs from 'node:fs'; import path from 'node:path';
 const cats = [
   ['occasion', 'Occasion', 'Weddings, invitations, certificates, cards, celebrations.', 'heritage-ornate'],
   ['story-book', 'Story book', 'Picture-book narratives: cream paper, hand-drawn line, flat colour.', 'storybook-paper'],
@@ -41,15 +41,18 @@ ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
 @keyframes ix-${id}-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){${scope} .ix-enter{animation:none}}
 `);
+  const c = C[id]; const list = a => a.map(x => '- ' + x).join('\n');
   fs.writeFileSync(path.join(d, 'art-direction.md'), [
     `# ${name}`,
-    `## Essence\n${motion} Tempo: ${tempo}. Good for: ${USES[id].join(', ').toLowerCase()}. It sets the mood; it does not tell the story, so write the story separately.`,
-    `## Not this\n${avoid}`,
-    `## Colour\nGround ${ground}, ink ${ink}, accent ${accent}${glow ? `, glow ${glow}` : ', no glow'}. Ink on ground must stay at least 4.5:1. Use the accent for one idea per slide; the glow, if any, only on the hero.`,
-    `## Type\nDisplay ${disp} for titles, ${text} for reading text. Both are OFL, so bundle the files in the deck. Keep one size jump of at least 2x between title and body.`,
-    `## Motion\nEntrances use one curve, cubic-bezier(${ease}), at a ${tempo} tempo. Give the single hero moment a different curve. Honour reduced motion: the tokens already switch entrance animations off.`,
-    `## Pitfalls\n${avoid} Do not mix this style's palette with another style's.`,
-    `## Variation\nChange the accent or one type choice so no two decks look alike. Keep the ground and ink pair, since the contrast is tuned.`,
+    `## Essence\n${c.essence} Tempo: ${tempo}. Good for: ${USES[id].join(', ').toLowerCase()}. It sets the mood; it does not tell the story, so write the story separately.`,
+    `## Not this\n${c.notThis}`,
+    `## Colour\nGround ${ground}, ink ${ink}, accent ${accent}${glow ? `, glow ${glow}` : ', no glow'}. ${c.colour} Ink on ground must stay at least 4.5:1.`,
+    `## Type\nDisplay ${disp}, text ${text}, both OFL, so bundle the files in the deck. ${c.type}`,
+    `## Motion\nCurve cubic-bezier(${ease}), ${tempo} tempo. ${c.motion} Give the single hero moment a different curve. Reduced motion is honoured by the tokens.`,
+    `## Sound\n${c.sound}`,
+    `## Signature moves\n${list(c.signature)}`,
+    `## Pitfalls\n${list(c.pitfalls)}`,
+    `## Variation\n${c.variation}`,
   ].join('\n\n') + '\n');
   fs.writeFileSync(path.join(d, 'sample.slide.html'), `<section class="ix-style-${id}" style="width:1280px;height:720px;display:flex;flex-direction:column;justify-content:center;padding:96px;box-sizing:border-box"><p class="ix-accent ix-enter" style="letter-spacing:.2em;text-transform:uppercase;font-size:20px">${category}</p><h1 class="ix-enter" style="font-size:96px;margin:16px 0">${name}</h1><h2 class="ix-enter" style="font-size:32px;font-weight:400;opacity:.8">${motion}</h2></section>\n`);
   fs.writeFileSync(path.join(d, 'preview.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="${ground}"/><rect x="48" y="56" width="64" height="6" fill="${accent}"/><text x="48" y="180" font-size="52" fill="${ink}" font-family="serif">${name}</text><text x="48" y="224" font-size="18" fill="${accent}" font-family="sans-serif">${category}</text>${glow ? `<circle cx="560" cy="80" r="36" fill="${glow}" opacity=".55"/>` : ''}</svg>\n`);
