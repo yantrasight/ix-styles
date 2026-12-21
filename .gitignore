@@ -3,3 +3,4 @@ node_modules
 *.private.pem
 index.json
 index.json.sig
+seed.json

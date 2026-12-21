@@ -44,3 +44,6 @@ Only the reviewing agent merges. Use the skill at `.claude/skills/style-review/S
 - `categories.json` gives each category an ordered `shortlist` of style ids. The first is the `defaultStyle`. The skill's category files name a category id only, never a style.
 - To pick: take the brief's category, use the user's named style if any (match `id`, `name`, `aka`), otherwise the first shortlist entry; offer the next two as alternatives.
 - CI checks every id resolves, the default is first, and `fits` and shortlists agree.
+
+## Built-in seed (offline and fresh installs)
+`seed.json` (published next to `index.json`) bundles the signed index, its signature and the files of the top three shortlist styles of every category, so each category works offline. An app embeds the latest seed at each release; a newer signed online index overrides it. Build one with `node tools/build-seed.mjs --top 3`.
