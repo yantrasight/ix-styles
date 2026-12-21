@@ -1,0 +1,37 @@
+{
+  "id": "kiosk-bold",
+  "name": "Kiosk Bold",
+  "category": "kiosk",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "dark",
+    "huge-type",
+    "high-contrast",
+    "signage",
+    "loop"
+  ],
+  "summary": "Huge words cut in and hold; a slow loop keeps the screen alive from across a room.",
+  "palette": {
+    "ground": "#000000",
+    "ink": "#ffffff",
+    "accent": "#ffe600",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Anton",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.2,0,0,1)",
+    "tempo": "steady"
+  },
+  "avoid": "Small type; low contrast; more than one accent.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

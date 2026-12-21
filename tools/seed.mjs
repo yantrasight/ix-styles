@@ -2,10 +2,10 @@
 import fs from 'node:fs'; import path from 'node:path';
 const cats = [
   ['occasion', 'Occasion', 'Weddings, invitations, certificates, cards, celebrations.', 'heritage-ornate'],
-  ['story-book', 'Story book', 'Narrative pieces and films that carry a mood.', 'cinematic-noir'],
+  ['story-book', 'Story book', 'Picture-book narratives: cream paper, hand-drawn line, flat colour.', 'storybook-paper'],
   ['document', 'Document', 'Reports, recaps, briefings, brochures that are read.', 'editorial-quiet'],
   ['identity', 'Identity', 'Talking resumes, portfolios, personal and brand showcases.', 'luxe-minimal'],
-  ['kiosk', 'Kiosk', 'Unattended looping displays: lobbies, stands, signage.', 'glass-aurora'],
+  ['kiosk', 'Kiosk', 'Unattended looping displays: high contrast, dark, huge type.', 'kiosk-bold'],
   ['teach', 'Teach', 'Explainers and lessons: friendly, step by step.', 'soft-pastel'],
   ['present', 'Present', 'Live talks, pitches and launches with a presenter.', 'blueprint-night'],
 ];
@@ -14,13 +14,15 @@ fs.writeFileSync('categories.json', JSON.stringify({ version: 1, note: 'Category
 const S = [
  ['blueprint-night','Blueprint Night','present','#0d1321','#f1ead8','#f2b84b','#5ec8c0','Poppins','Inter','.45,0,.25,1','calm','Lines draw, nodes pop, one pulse rides along.','Glow on everything; filled boxes.',['technical','dark','diagram','trust']],
  ['editorial-quiet','Editorial Quiet','document','#f6f1e7','#1c1b19','#b3402a',null,'Fraunces','Inter','.33,0,.15,1','slow','Rules draw, headlines settle from a few pixels below.','Shadows, gradients, icons.',['light','serif','calm','print']],
- ['cinematic-noir','Cinematic Noir','story-book','#0a0a0c','#ece6da','#e0a458','#3f6f7a','Bebas Neue','Inter','.65,0,.35,1','measured','Slow dolly pushes, film grain overlay, long holds.','Bright fills; bounce.',['dark','film','moody','camera']],
+ ['cinematic-noir','Cinematic Noir','present','#0a0a0c','#ece6da','#e0a458','#3f6f7a','Bebas Neue','Inter','.65,0,.35,1','measured','Slow dolly pushes, film grain overlay, long holds.','Bright fills; bounce.',['dark','film','moody','camera']],
  ['kinetic-type','Kinetic Type','present','#ffd400','#111111','#ff3b30',null,'Archivo Black','Archivo','.7,0,.2,1','fast','Words slam and stretch, hard cuts every 0.4 s.','More than two colours; soft easing.',['bold','type','energy','light']],
  ['heritage-ornate','Heritage Ornate','occasion','#3a0f1c','#f5e6c8','#d9a441','#ffcf70','Playfair Display','Lora','.4,0,.2,1','slow','Borders unfurl, lamps flicker softly.','Neon; sans display faces.',['warm','serif','ornament','wedding']],
  ['soft-pastel','Soft Pastel','teach','#fdf0ee','#4a3b47','#e58aa0','#b9e0d0','Fredoka','Nunito','.34,1.4,.64,1','floaty','Blobs breathe, shapes settle with a small overshoot.','Hard black; sharp angles.',['friendly','light','rounded','playful']],
  ['glass-aurora','Glass Aurora','kiosk','#0b1030','#eef2ff','#6ee7f9','#c084fc','Sora','Inter','.22,1,.36,1','drift','Refraction sweeps, slow parallax, two glows at most.','Flat colour; a third glow.',['dark','glass','gradient','modern']],
  ['paper-craft','Paper Craft','teach','#f4e9d8','#2b2118','#e4572e',null,'Rubik','Rubik','.3,1.3,.5,1','tactile','Paper layers fold and slide with a soft shadow.','Gradients; glow.',['light','tactile','playful','layers']],
  ['neon-terminal','Neon Terminal','present','#05070a','#c9f4d0','#39ff88','#0f5132','JetBrains Mono','JetBrains Mono','.45,0,.25,1','stepped','Type-on in steps, a single scan line.','Glitch longer than 3 s; gradients.',['dark','mono','developer','retro']],
+ ['storybook-paper','Storybook Paper','story-book','#f7efdc','#3b2f2a','#d9623b','#7fb7a4','Patrick Hand','Nunito','.34,1.3,.64,1','gentle','Lines draw as if inked by hand, flat colour shapes pop in, pages turn.','Gradients; glow; photographic textures.',['light','hand-drawn','flat','children','narrative']],
+ ['kiosk-bold','Kiosk Bold','kiosk','#000000','#ffffff','#ffe600',null,'Anton','Inter','.2,0,0,1','steady','Huge words cut in and hold; a slow loop keeps the screen alive from across a room.','Small type; low contrast; more than one accent.',['dark','huge-type','high-contrast','signage','loop']],
  ['luxe-minimal','Luxe Minimal','identity','#0c0b0a','#efe7d8','#c9a96a',null,'Cormorant Garamond','Inter','.25,.1,.25,1','very slow','One shimmer sweeps once, long holds, nothing busy.','Extra colour; busy motion.',['dark','serif','luxury','minimal']],
 ];
 for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,avoid,tags] of S) {

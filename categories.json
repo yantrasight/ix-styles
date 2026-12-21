@@ -11,8 +11,8 @@
     {
       "id": "story-book",
       "name": "Story book",
-      "about": "Narrative pieces and films that carry a mood.",
-      "defaultStyle": "cinematic-noir"
+      "about": "Picture-book narratives: cream paper, hand-drawn line, flat colour.",
+      "defaultStyle": "storybook-paper"
     },
     {
       "id": "document",
@@ -29,8 +29,8 @@
     {
       "id": "kiosk",
       "name": "Kiosk",
-      "about": "Unattended looping displays: lobbies, stands, signage.",
-      "defaultStyle": "glass-aurora"
+      "about": "Unattended looping displays: high contrast, dark, huge type.",
+      "defaultStyle": "kiosk-bold"
     },
     {
       "id": "teach",
