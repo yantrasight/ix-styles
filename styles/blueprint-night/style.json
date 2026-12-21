@@ -1,0 +1,36 @@
+{
+  "id": "blueprint-night",
+  "name": "Blueprint Night",
+  "category": "pitch",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "technical",
+    "dark",
+    "diagram",
+    "trust"
+  ],
+  "summary": "Lines draw, nodes pop, one pulse rides along.",
+  "palette": {
+    "ground": "#0d1321",
+    "ink": "#f1ead8",
+    "accent": "#f2b84b",
+    "glow": "#5ec8c0"
+  },
+  "fonts": {
+    "display": "Poppins",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.45,0,.25,1)",
+    "tempo": "calm"
+  },
+  "avoid": "Glow on everything; filled boxes.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

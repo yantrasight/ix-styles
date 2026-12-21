@@ -1,0 +1,36 @@
+{
+  "id": "glass-aurora",
+  "name": "Glass Aurora",
+  "category": "product",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "dark",
+    "glass",
+    "gradient",
+    "modern"
+  ],
+  "summary": "Refraction sweeps, slow parallax, two glows at most.",
+  "palette": {
+    "ground": "#0b1030",
+    "ink": "#eef2ff",
+    "accent": "#6ee7f9",
+    "glow": "#c084fc"
+  },
+  "fonts": {
+    "display": "Sora",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.22,1,.36,1)",
+    "tempo": "drift"
+  },
+  "avoid": "Flat colour; a third glow.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

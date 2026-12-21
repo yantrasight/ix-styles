@@ -1,0 +1,2 @@
+{ "name": "ix-styles", "version": "1.0.0", "private": true, "type": "module", "license": "CC-BY-4.0",
+  "scripts": { "validate": "node tools/validate.mjs", "test": "node tools/test.mjs", "index": "node tools/build-index.mjs" } }

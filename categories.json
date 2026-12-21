@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "note": "Provisional ids: align with the skill categories before the first release.",
+  "categories": [
+    {
+      "id": "pitch",
+      "name": "Pitch",
+      "about": "Investor, sales and strategy decks: clear argument, one hero moment.",
+      "defaultStyle": "blueprint-night"
+    },
+    {
+      "id": "explainer",
+      "name": "Explainer",
+      "about": "Teaching and how-it-works pieces: friendly, step by step.",
+      "defaultStyle": "soft-pastel"
+    },
+    {
+      "id": "product",
+      "name": "Product",
+      "about": "Launch reels and feature tours: crisp, fast, modern.",
+      "defaultStyle": "glass-aurora"
+    },
+    {
+      "id": "celebration",
+      "name": "Celebration",
+      "about": "Weddings, invitations, certificates, cards.",
+      "defaultStyle": "heritage-ornate"
+    },
+    {
+      "id": "report",
+      "name": "Report",
+      "about": "Meeting recaps, briefings, reviews: calm and readable.",
+      "defaultStyle": "editorial-quiet"
+    },
+    {
+      "id": "story",
+      "name": "Story",
+      "about": "Films and talks that carry a mood or a narrative.",
+      "defaultStyle": "cinematic-noir"
+    },
+    {
+      "id": "showcase",
+      "name": "Showcase",
+      "about": "Brochures, portfolios, talking resumes, luxury.",
+      "defaultStyle": "luxe-minimal"
+    }
+  ]
+}

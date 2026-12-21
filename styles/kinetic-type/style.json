@@ -1,0 +1,36 @@
+{
+  "id": "kinetic-type",
+  "name": "Kinetic Type",
+  "category": "product",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "bold",
+    "type",
+    "energy",
+    "light"
+  ],
+  "summary": "Words slam and stretch, hard cuts every 0.4 s.",
+  "palette": {
+    "ground": "#ffd400",
+    "ink": "#111111",
+    "accent": "#ff3b30",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Archivo Black",
+    "text": "Archivo",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.7,0,.2,1)",
+    "tempo": "fast"
+  },
+  "avoid": "More than two colours; soft easing.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

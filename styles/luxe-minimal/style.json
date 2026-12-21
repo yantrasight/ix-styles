@@ -1,0 +1,36 @@
+{
+  "id": "luxe-minimal",
+  "name": "Luxe Minimal",
+  "category": "showcase",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "dark",
+    "serif",
+    "luxury",
+    "minimal"
+  ],
+  "summary": "One shimmer sweeps once, long holds, nothing busy.",
+  "palette": {
+    "ground": "#0c0b0a",
+    "ink": "#efe7d8",
+    "accent": "#c9a96a",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "very slow"
+  },
+  "avoid": "Extra colour; busy motion.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

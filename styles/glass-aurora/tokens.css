@@ -1,0 +1,6 @@
+.ix-style-glass-aurora{--ix-ground:#0b1030;--ix-ink:#eef2ff;--ix-accent:#6ee7f9;--ix-glow:#c084fc;--ix-font-display:"Sora",serif;--ix-font-text:"Inter",sans-serif;--ix-ease:cubic-bezier(.22,1,.36,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-glass-aurora h1,.ix-style-glass-aurora h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-glass-aurora .ix-accent{color:var(--ix-accent)}
+.ix-style-glass-aurora .ix-enter{animation:ix-glass-aurora-enter 700ms var(--ix-ease) both}
+@keyframes ix-glass-aurora-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-glass-aurora .ix-enter{animation:none}}

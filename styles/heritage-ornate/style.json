@@ -1,0 +1,36 @@
+{
+  "id": "heritage-ornate",
+  "name": "Heritage Ornate",
+  "category": "celebration",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "warm",
+    "serif",
+    "ornament",
+    "wedding"
+  ],
+  "summary": "Borders unfurl, lamps flicker softly.",
+  "palette": {
+    "ground": "#3a0f1c",
+    "ink": "#f5e6c8",
+    "accent": "#d9a441",
+    "glow": "#ffcf70"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "text": "Lora",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.4,0,.2,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Neon; sans display faces.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

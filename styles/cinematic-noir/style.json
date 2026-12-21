@@ -1,0 +1,36 @@
+{
+  "id": "cinematic-noir",
+  "name": "Cinematic Noir",
+  "category": "story",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "dark",
+    "film",
+    "moody",
+    "camera"
+  ],
+  "summary": "Slow dolly pushes, film grain overlay, long holds.",
+  "palette": {
+    "ground": "#0a0a0c",
+    "ink": "#ece6da",
+    "accent": "#e0a458",
+    "glow": "#3f6f7a"
+  },
+  "fonts": {
+    "display": "Bebas Neue",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.65,0,.35,1)",
+    "tempo": "measured"
+  },
+  "avoid": "Bright fills; bounce.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

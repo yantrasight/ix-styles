@@ -1,0 +1,36 @@
+{
+  "id": "soft-pastel",
+  "name": "Soft Pastel",
+  "category": "explainer",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "friendly",
+    "light",
+    "rounded",
+    "playful"
+  ],
+  "summary": "Blobs breathe, shapes settle with a small overshoot.",
+  "palette": {
+    "ground": "#fdf0ee",
+    "ink": "#4a3b47",
+    "accent": "#e58aa0",
+    "glow": "#b9e0d0"
+  },
+  "fonts": {
+    "display": "Fredoka",
+    "text": "Nunito",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.34,1.4,.64,1)",
+    "tempo": "floaty"
+  },
+  "avoid": "Hard black; sharp angles.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

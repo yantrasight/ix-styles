@@ -1,0 +1,6 @@
+.ix-style-kinetic-type{--ix-ground:#ffd400;--ix-ink:#111111;--ix-accent:#ff3b30;--ix-glow:transparent;--ix-font-display:"Archivo Black",serif;--ix-font-text:"Archivo",sans-serif;--ix-ease:cubic-bezier(.7,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-kinetic-type h1,.ix-style-kinetic-type h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-kinetic-type .ix-accent{color:var(--ix-accent)}
+.ix-style-kinetic-type .ix-enter{animation:ix-kinetic-type-enter 700ms var(--ix-ease) both}
+@keyframes ix-kinetic-type-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-kinetic-type .ix-enter{animation:none}}

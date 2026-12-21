@@ -1,0 +1,36 @@
+{
+  "id": "editorial-quiet",
+  "name": "Editorial Quiet",
+  "category": "report",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "serif",
+    "calm",
+    "print"
+  ],
+  "summary": "Rules draw, headlines settle from a few pixels below.",
+  "palette": {
+    "ground": "#f6f1e7",
+    "ink": "#1c1b19",
+    "accent": "#b3402a",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Fraunces",
+    "text": "Inter",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Shadows, gradients, icons.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "paper-craft",
+  "name": "Paper Craft",
+  "category": "explainer",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "tactile",
+    "playful",
+    "layers"
+  ],
+  "summary": "Paper layers fold and slide with a soft shadow.",
+  "palette": {
+    "ground": "#f4e9d8",
+    "ink": "#2b2118",
+    "accent": "#e4572e",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Rubik",
+    "text": "Rubik",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,1.3,.5,1)",
+    "tempo": "tactile"
+  },
+  "avoid": "Gradients; glow.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

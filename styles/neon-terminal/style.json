@@ -1,0 +1,36 @@
+{
+  "id": "neon-terminal",
+  "name": "Neon Terminal",
+  "category": "product",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "dark",
+    "mono",
+    "developer",
+    "retro"
+  ],
+  "summary": "Type-on in steps, a single scan line.",
+  "palette": {
+    "ground": "#05070a",
+    "ink": "#c9f4d0",
+    "accent": "#39ff88",
+    "glow": "#0f5132"
+  },
+  "fonts": {
+    "display": "JetBrains Mono",
+    "text": "JetBrains Mono",
+    "license": "OFL (bundle the files in the deck media)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.45,0,.25,1)",
+    "tempo": "stepped"
+  },
+  "avoid": "Glitch longer than 3 s; gradients.",
+  "requires": {
+    "ix": "0.3"
+  }
+}

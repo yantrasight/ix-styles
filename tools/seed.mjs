@@ -1,0 +1,43 @@
+// One-off: writes the first ten styles (ported from the ImpressDeck skill's craft/styles.md, our own text).
+import fs from 'node:fs'; import path from 'node:path';
+const cats = [
+  ['pitch', 'Pitch', 'Investor, sales and strategy decks: clear argument, one hero moment.', 'blueprint-night'],
+  ['explainer', 'Explainer', 'Teaching and how-it-works pieces: friendly, step by step.', 'soft-pastel'],
+  ['product', 'Product', 'Launch reels and feature tours: crisp, fast, modern.', 'glass-aurora'],
+  ['celebration', 'Celebration', 'Weddings, invitations, certificates, cards.', 'heritage-ornate'],
+  ['report', 'Report', 'Meeting recaps, briefings, reviews: calm and readable.', 'editorial-quiet'],
+  ['story', 'Story', 'Films and talks that carry a mood or a narrative.', 'cinematic-noir'],
+  ['showcase', 'Showcase', 'Brochures, portfolios, talking resumes, luxury.', 'luxe-minimal'],
+];
+fs.writeFileSync('categories.json', JSON.stringify({ version: 1, note: 'Provisional ids: align with the skill categories before the first release.', categories: cats.map(([id, name, about, defaultStyle]) => ({ id, name, about, defaultStyle })) }, null, 2) + '\n');
+// id, name, category, ground, ink, accent, glow, display, text, ease, tempo, motion, avoid, tags
+const S = [
+ ['blueprint-night','Blueprint Night','pitch','#0d1321','#f1ead8','#f2b84b','#5ec8c0','Poppins','Inter','.45,0,.25,1','calm','Lines draw, nodes pop, one pulse rides along.','Glow on everything; filled boxes.',['technical','dark','diagram','trust']],
+ ['editorial-quiet','Editorial Quiet','report','#f6f1e7','#1c1b19','#b3402a',null,'Fraunces','Inter','.33,0,.15,1','slow','Rules draw, headlines settle from a few pixels below.','Shadows, gradients, icons.',['light','serif','calm','print']],
+ ['cinematic-noir','Cinematic Noir','story','#0a0a0c','#ece6da','#e0a458','#3f6f7a','Bebas Neue','Inter','.65,0,.35,1','measured','Slow dolly pushes, film grain overlay, long holds.','Bright fills; bounce.',['dark','film','moody','camera']],
+ ['kinetic-type','Kinetic Type','product','#ffd400','#111111','#ff3b30',null,'Archivo Black','Archivo','.7,0,.2,1','fast','Words slam and stretch, hard cuts every 0.4 s.','More than two colours; soft easing.',['bold','type','energy','light']],
+ ['heritage-ornate','Heritage Ornate','celebration','#3a0f1c','#f5e6c8','#d9a441','#ffcf70','Playfair Display','Lora','.4,0,.2,1','slow','Borders unfurl, lamps flicker softly.','Neon; sans display faces.',['warm','serif','ornament','wedding']],
+ ['soft-pastel','Soft Pastel','explainer','#fdf0ee','#4a3b47','#e58aa0','#b9e0d0','Fredoka','Nunito','.34,1.4,.64,1','floaty','Blobs breathe, shapes settle with a small overshoot.','Hard black; sharp angles.',['friendly','light','rounded','playful']],
+ ['glass-aurora','Glass Aurora','product','#0b1030','#eef2ff','#6ee7f9','#c084fc','Sora','Inter','.22,1,.36,1','drift','Refraction sweeps, slow parallax, two glows at most.','Flat colour; a third glow.',['dark','glass','gradient','modern']],
+ ['paper-craft','Paper Craft','explainer','#f4e9d8','#2b2118','#e4572e',null,'Rubik','Rubik','.3,1.3,.5,1','tactile','Paper layers fold and slide with a soft shadow.','Gradients; glow.',['light','tactile','playful','layers']],
+ ['neon-terminal','Neon Terminal','product','#05070a','#c9f4d0','#39ff88','#0f5132','JetBrains Mono','JetBrains Mono','.45,0,.25,1','stepped','Type-on in steps, a single scan line.','Glitch longer than 3 s; gradients.',['dark','mono','developer','retro']],
+ ['luxe-minimal','Luxe Minimal','showcase','#0c0b0a','#efe7d8','#c9a96a',null,'Cormorant Garamond','Inter','.25,.1,.25,1','very slow','One shimmer sweeps once, long holds, nothing busy.','Extra colour; busy motion.',['dark','serif','luxury','minimal']],
+];
+for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,avoid,tags] of S) {
+  const d = path.join('styles', id); fs.mkdirSync(d, { recursive: true });
+  const scope = `.ix-style-${id}`;
+  const meta = { id, name, category, version: '1.0.0', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
+    summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL (bundle the files in the deck media)' },
+    motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
+  fs.writeFileSync(path.join(d, 'style.json'), JSON.stringify(meta, null, 2) + '\n');
+  fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:"${disp}",serif;--ix-font-text:"${text}",sans-serif;--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+${scope} h1,${scope} h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+${scope} .ix-accent{color:var(--ix-accent)}
+${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
+@keyframes ix-${id}-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){${scope} .ix-enter{animation:none}}
+`);
+  fs.writeFileSync(path.join(d, 'art-direction.md'), `# ${name}\n\nMood: ${tempo} tempo. ${motion}\n\nUse it for ${category} decks. Ground ${ground}, ink ${ink}, accent ${accent}${glow ? `, glow ${glow}` : ', no glow'}. Display face ${disp}, text face ${text}; both are OFL, bundle the files in the deck.\n\nEntrances use one curve, cubic-bezier(${ease}); keep a different curve for the single hero moment. Change the accent or one type choice so no two decks match.\n\nAvoid: ${avoid}\n`);
+  fs.writeFileSync(path.join(d, 'sample.slide.html'), `<section class="ix-style-${id}" style="width:1280px;height:720px;display:flex;flex-direction:column;justify-content:center;padding:96px;box-sizing:border-box"><p class="ix-accent ix-enter" style="letter-spacing:.2em;text-transform:uppercase;font-size:20px">${category}</p><h1 class="ix-enter" style="font-size:96px;margin:16px 0">${name}</h1><h2 class="ix-enter" style="font-size:32px;font-weight:400;opacity:.8">${motion}</h2></section>\n`);
+  fs.writeFileSync(path.join(d, 'preview.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="${ground}"/><rect x="48" y="56" width="64" height="6" fill="${accent}"/><text x="48" y="180" font-size="52" fill="${ink}" font-family="serif">${name}</text><text x="48" y="224" font-size="18" fill="${accent}" font-family="sans-serif">${category}</text>${glow ? `<circle cx="560" cy="80" r="36" fill="${glow}" opacity=".55"/>` : ''}</svg>\n`);
+}
