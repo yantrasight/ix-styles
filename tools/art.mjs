@@ -5,7 +5,7 @@ const FAM = {
   Anton: "Anton,Impact,'Arial Narrow Bold',sans-serif", 'Bebas Neue': "'Bebas Neue',Impact,'Arial Narrow',sans-serif", 'Archivo Black': "'Archivo Black','Arial Black',Impact,sans-serif",
   'Playfair Display': "'Playfair Display',Didot,'Bodoni MT',Georgia,serif", Lora: "Lora,Georgia,serif", Fraunces: "Fraunces,Georgia,'Times New Roman',serif",
   'Cormorant Garamond': "'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif", 'DM Serif Display': "'DM Serif Display',Georgia,serif", 'Yatra One': "'Yatra One',Georgia,serif",
-  Caveat: "Caveat,'Segoe Print','Bradley Hand',cursive", 'Patrick Hand': "'Patrick Hand','Segoe Print','Comic Sans MS',cursive",
+  Caveat: "Caveat,'Segoe Print','Bradley Hand',cursive", 'Architects Daughter': "'Architects Daughter','Segoe Print','Bradley Hand',cursive", 'Patrick Hand': "'Patrick Hand','Segoe Print','Comic Sans MS',cursive",
   'JetBrains Mono': "'JetBrains Mono',Consolas,'SF Mono',monospace", 'Space Mono': "'Space Mono',Consolas,monospace", 'IBM Plex Mono': "'IBM Plex Mono',Consolas,monospace", 'Courier Prime': "'Courier Prime','Courier New',monospace",
   'Rozha One': "'Rozha One',Georgia,serif", Gotu: "Gotu,Georgia,serif", Amiri: "Amiri,Georgia,serif", Marcellus: "Marcellus,Georgia,serif", Bitter: "Bitter,Georgia,serif", 'Abril Fatface': "'Abril Fatface',Didot,Georgia,serif",
   'Shippori Mincho': "'Shippori Mincho','Yu Mincho',Georgia,serif", 'Noto Serif JP': "'Noto Serif JP','Yu Mincho',Georgia,serif", 'EB Garamond': "'EB Garamond',Garamond,Georgia,serif", 'Source Serif 4': "'Source Serif 4',Georgia,serif",

@@ -1,20 +1,23 @@
 {
   "id": "blueprint-night",
-  "name": "Blueprint Night",
+  "name": "Blueprint",
   "aka": [
     "blueprint",
-    "technical-dark"
+    "blueprint-night",
+    "cyanotype",
+    "retro-blueprint",
+    "architect"
   ],
   "uses": [
-    "Technical pitch",
-    "Architecture walk-through",
-    "Trust-building strategy"
+    "Architecture and property pitch",
+    "Engineering walk-through",
+    "How it is built"
   ],
   "fits": [
     "teach"
   ],
   "category": "present",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "verified",
   "license": "CC-BY-4.0",
   "author": {
@@ -22,27 +25,28 @@
   },
   "tags": [
     "technical",
-    "dark",
+    "retro",
+    "architecture",
     "diagram",
     "trust"
   ],
-  "summary": "Lines draw, nodes pop, one pulse rides along.",
+  "summary": "Prussian-blue drafting paper; white hand-drafted lines draw themselves, with dimension lines and hand-lettered notes.",
   "palette": {
-    "ground": "#0d1321",
-    "ink": "#f1ead8",
-    "accent": "#f2b84b",
-    "glow": "#5ec8c0"
+    "ground": "#1f4f8f",
+    "ink": "#f2f6fc",
+    "accent": "#ffe9a8",
+    "glow": "#a9c4e6"
   },
   "fonts": {
-    "display": "Poppins",
-    "text": "Inter",
+    "display": "Architects Daughter",
+    "text": "Courier Prime",
     "license": "OFL, bundled in fonts/"
   },
   "motion": {
     "ease": "cubic-bezier(.45,0,.25,1)",
     "tempo": "calm"
   },
-  "avoid": "Glow on everything; filled boxes.",
+  "avoid": "Neon glow; dark navy dashboards; clean vector icons.",
   "requires": {
     "ix": "0.3"
   },
