@@ -1,5 +1,5 @@
 // One-off: writes the first ten styles (ported from the ImpressDeck skill's craft/styles.md, our own text).
-import C1 from './content.mjs'; import C2 from './content2.mjs'; import C3 from './content3.mjs'; import C4 from './content4.mjs'; import C5 from './content5.mjs'; import C6 from './content6.mjs'; import C7 from './content7.mjs'; const C = { ...C1, ...C2, ...C3, ...C4, ...C5, ...C6, ...C7 }; import { ART6 } from './art6.mjs'; import { ART7 } from './art7.mjs'; import { GREET, OCC5, RESUME } from './art5.mjs'; import * as A1 from './art.mjs'; const { fam, motionCss } = A1; import { ART2 } from './art2.mjs'; import { ART3 } from './art3.mjs'; import { ART4 } from './art4.mjs'; import B5a from './batch5.mjs'; import B6 from './batch6.mjs'; import B7 from './batch7.mjs'; import B8 from './batch8.mjs'; const B5 = [...B5a, ...B6, ...B7, ...B8]; const ART = { ...A1.ART, ...ART2, ...ART3, ...ART6, ...ART7 }; import fs from 'node:fs'; import path from 'node:path';
+import C1 from './content.mjs'; import C2 from './content2.mjs'; import C3 from './content3.mjs'; import C4 from './content4.mjs'; import C5 from './content5.mjs'; import C6 from './content6.mjs'; import C7 from './content7.mjs'; const C = { ...C1, ...C2, ...C3, ...C4, ...C5, ...C6, ...C7 }; import { ART6 } from './art6.mjs'; import { ART7 } from './art7.mjs'; import { master, layoutsHtml } from './master.mjs'; import { GREET, OCC5, RESUME } from './art5.mjs'; import * as A1 from './art.mjs'; const { fam, motionCss } = A1; import { ART2 } from './art2.mjs'; import { ART3 } from './art3.mjs'; import { ART4 } from './art4.mjs'; import B5a from './batch5.mjs'; import B6 from './batch6.mjs'; import B7 from './batch7.mjs'; import B8 from './batch8.mjs'; const B5 = [...B5a, ...B6, ...B7, ...B8]; const ART = { ...A1.ART, ...ART2, ...ART3, ...ART6, ...ART7 }; import fs from 'node:fs'; import path from 'node:path';
 const SHORT = {"greetings":[],"occasion":["heritage-ornate","marigold-festive","soft-pastel","luxe-minimal","storybook-paper"],"story-book":["storybook-paper","watercolor-dusk","paper-craft","soft-pastel","heritage-ornate"],"document":["editorial-quiet","swiss-grid","luxe-minimal","paper-craft"],"identity":["luxe-minimal","riso-duotone","editorial-quiet","cinematic-noir","glass-aurora"],"kiosk":["kiosk-bold","departure-board","glass-aurora","kinetic-type","neon-terminal"],"teach":["whiteboard-marker","soft-pastel","paper-craft","blueprint-night","neon-terminal"],"social":["shorts-punch","reel-sunset","caption-clean","kinetic-type"],"present":["blueprint-night","data-ledger","cinematic-noir","kinetic-type","glass-aurora","neon-terminal","editorial-quiet"]};
 for (const [id, , cat, fits] of B5) for (const k of [cat, ...fits]) SHORT[k].push(id);
 for (const [k, id] of [['identity', 'talking-resume'], ['greetings', 'birthday-confetti']]) SHORT[k] = [id, ...SHORT[k].filter(x => x !== id)];
@@ -79,13 +79,15 @@ for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,
   const meta = { id, name, aka: AKA[id], uses: USES[id], fits: Object.keys(SHORT).filter(k => k !== category && SHORT[k].includes(id)), category, version: ({ 'blueprint-night': '1.1.0' })[id] || '1.0.0', status: 'verified', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
     summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL, bundled in fonts/' },
     motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
+  const M = master(id, { ground, ink, accent, glow }, disp, { content: C[id], tempo, avoid }); meta.master = M.json;
   fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:${fam(disp)};--ix-font-text:${fam(text)};--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 ${scope} h1,${scope} h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 ${scope} .ix-accent{color:var(--ix-accent)}
 ${scope} .ix-enter{animation:ix-${id}-enter 700ms var(--ix-ease) both}
 @keyframes ix-${id}-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){${scope} .ix-enter{animation:none}}
-` + motionCss(id, ease, tempo));
+` + motionCss(id, ease, tempo) + M.css);
+  fs.writeFileSync(path.join(d, 'layouts.html'), layoutsHtml(id, name, M.json));
   const c = C[id]; const list = a => a.map(x => '- ' + x).join('\n');
   fs.writeFileSync(path.join(d, 'art-direction.md'), [
     `# ${name}`,

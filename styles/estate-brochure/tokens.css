@@ -46,3 +46,27 @@
 @keyframes ix-estate-brochure-nudge{to{transform:translateX(18px)}}
 @keyframes ix-estate-brochure-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-estate-brochure svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-estate-brochure{--ix-muted:#60605a;--ix-on-accent:#ffffff;--ix-surface:#e1dbd2;--ix-rule:#c2beb5;--ix-series-1:#8a6a3b;--ix-series-2:#5d6b57;--ix-series-3:#6a6a64;--ix-series-4:#57482e;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-estate-brochure .ix-layout-title,.ix-style-estate-brochure .ix-layout-section,.ix-style-estate-brochure .ix-layout-content,.ix-style-estate-brochure .ix-layout-two-column,.ix-style-estate-brochure .ix-layout-image,.ix-style-estate-brochure .ix-layout-quote,.ix-style-estate-brochure .ix-layout-data,.ix-style-estate-brochure .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-estate-brochure .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-estate-brochure .ix-layout-title .ix-title,.ix-style-estate-brochure .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-estate-brochure .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-estate-brochure .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-estate-brochure .ix-body{max-width:42ch}.ix-style-estate-brochure .ix-body li{margin:.35em 0}
+.ix-style-estate-brochure .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-estate-brochure .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent);margin:0}
+.ix-style-estate-brochure .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent);margin:0}
+.ix-style-estate-brochure .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-estate-brochure .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-estate-brochure .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-estate-brochure .ix-media>img,.ix-style-estate-brochure .ix-media>svg,.ix-style-estate-brochure .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-estate-brochure .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-estate-brochure .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-estate-brochure .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-estate-brochure .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent)}.ix-style-estate-brochure .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-estate-brochure .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-estate-brochure .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-estate-brochure .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-estate-brochure .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-estate-brochure .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-estate-brochure .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-estate-brochure .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-estate-brochure .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-estate-brochure .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-estate-brochure .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-estate-brochure .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-estate-brochure .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-estate-brochure .ix-layout-image .ix-body{align-self:start}
+.ix-style-estate-brochure .ix-layout-quote{padding-inline:14cqw}.ix-style-estate-brochure .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-estate-brochure .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-estate-brochure .ix-layout-closing{text-align:center;justify-items:center}

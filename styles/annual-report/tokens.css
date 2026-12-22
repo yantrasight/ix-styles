@@ -46,3 +46,27 @@
 @keyframes ix-annual-report-nudge{to{transform:translateX(18px)}}
 @keyframes ix-annual-report-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-annual-report svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-annual-report{--ix-muted:#5b6169;--ix-on-accent:#ffffff;--ix-surface:#ebebe9;--ix-rule:#c9caca;--ix-series-1:#0a7c66;--ix-series-2:#b8c2c0;--ix-series-3:#666c73;--ix-series-4:#104e49;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-annual-report .ix-layout-title,.ix-style-annual-report .ix-layout-section,.ix-style-annual-report .ix-layout-content,.ix-style-annual-report .ix-layout-two-column,.ix-style-annual-report .ix-layout-image,.ix-style-annual-report .ix-layout-quote,.ix-style-annual-report .ix-layout-data,.ix-style-annual-report .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-annual-report .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-annual-report .ix-layout-title .ix-title,.ix-style-annual-report .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-annual-report .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-annual-report .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-annual-report .ix-body{max-width:42ch}.ix-style-annual-report .ix-body li{margin:.35em 0}
+.ix-style-annual-report .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-annual-report .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent);margin:0}
+.ix-style-annual-report .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent);margin:0}
+.ix-style-annual-report .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-annual-report .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-annual-report .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-annual-report .ix-media>img,.ix-style-annual-report .ix-media>svg,.ix-style-annual-report .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-annual-report .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-annual-report .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-annual-report .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-annual-report .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent)}.ix-style-annual-report .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-annual-report .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-annual-report .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-annual-report .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-annual-report .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-annual-report .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-annual-report .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-annual-report .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-annual-report .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-annual-report .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-annual-report .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-annual-report .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-annual-report .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-annual-report .ix-layout-image .ix-body{align-self:start}
+.ix-style-annual-report .ix-layout-quote{padding-inline:14cqw}.ix-style-annual-report .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-annual-report .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-annual-report .ix-layout-closing{text-align:center;justify-items:center}

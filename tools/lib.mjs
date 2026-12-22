@@ -1,7 +1,7 @@
 // Shared checks. Allowlist validator: anything not listed is rejected.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 export const CAPS = { file: 200 * 1024, style: 1024 * 1024, note: 5000, noteWords: 700 };
-export const FILE_OK = new Set(['style.json', 'tokens.css', 'art-direction.md', 'sample.slide.html', 'preview.svg', 'preview.webp', 'preview.png']);
+export const FILE_OK = new Set(['style.json', 'tokens.css', 'art-direction.md', 'sample.slide.html', 'preview.svg', 'preview.webp', 'preview.png', 'layouts.html']);
 export const VARIANT_RE = /^preview\.[a-z0-9]+(-[a-z0-9]+)*\.svg$/; // one preview per extra category the style fits, in that category's frame
 const FRAME_KINDS = new Set(['card', 'greeting-card', 'spread', 'page', 'business-card', 'signage', 'slide', 'vertical-video']);
 export function validateFrame(f, where) {
@@ -13,7 +13,7 @@ export function validateFrame(f, where) {
   return errs;
 }
 const AT_OK = new Set(['keyframes', 'media', 'supports']);
-const PROP_OK = /^(--[\w-]+|color|background(-[a-z]+)?|border(-[a-z]+)*|outline(-[a-z]+)*|box-shadow|text-shadow|opacity|filter|backdrop-filter|mix-blend-mode|transform(-[a-z]+)?|translate|rotate|scale|transition(-[a-z]+)?|animation(-[a-z]+)?|font(-[a-z]+)*|letter-spacing|line-height|text-(align|transform|decoration|indent|wrap)|word-spacing|white-space|margin(-[a-z]+)*|padding(-[a-z]+)*|display|flex(-[a-z]+)*|grid(-[a-z]+)*|gap|row-gap|column-gap|align-[a-z]+|justify-[a-z]+|place-[a-z]+|width|height|min-(width|height)|max-(width|height)|aspect-ratio|border-radius|clip-path|stroke(-[a-z]+)*|fill(-[a-z]+)?|stop-color|object-fit|overflow|z-index|stroke-dash(array|offset)|will-change)$/;
+const PROP_OK = /^(--[\w-]+|color|background(-[a-z]+)?|border(-[a-z]+)*|outline(-[a-z]+)*|box-shadow|text-shadow|opacity|filter|backdrop-filter|mix-blend-mode|transform(-[a-z]+)?|translate|rotate|scale|transition(-[a-z]+)?|animation(-[a-z]+)?|font(-[a-z]+)*|letter-spacing|line-height|text-(align|transform|decoration|indent|wrap)|word-spacing|white-space|margin(-[a-z]+)*|padding(-[a-z]+)*|display|box-sizing|container(-[a-z]+)?|list-style(-[a-z]+)?|flex(-[a-z]+)*|grid(-[a-z]+)*|gap|row-gap|column-gap|align-[a-z]+|justify-[a-z]+|place-[a-z]+|width|height|min-(width|height)|max-(width|height)|aspect-ratio|border-radius|clip-path|stroke(-[a-z]+)*|fill(-[a-z]+)?|stop-color|object-fit|overflow|z-index|stroke-dash(array|offset)|will-change)$/;
 const BAD_VALUE = [/url\s*\((?!\s*['"]?#)/i, /@import/i, /expression\s*\(/i, /behavior\s*:/i, /-moz-binding/i, /image-set\s*\(/i, /\bsrc\s*\(/i, /element\s*\(/i, /cross-fade\s*\(/i, /attr\s*\(/i, /javascript:/i, /<\s*\/?\s*(script|style|iframe|object|embed|link|meta)/i, /\\[0-9a-f]{1,6}\s?/i /* css escapes hide tokens */];
 const INJECT = /(ignore (all |any )?(previous|prior|above)|disregard|system prompt|you are now|new instructions|call (the )?(tool|function)|ix_[a-z_]+|run (this )?(command|script)|curl |https?:\/\/|<[a-z!\/])/i;
 export function stripComments(s) { return s.replace(/\/\*[\s\S]*?\*\//g, ''); }
@@ -126,6 +126,7 @@ export function validateStyle(root, id, categoryIds, categoryFrames) {
   for (const f of fs.readdirSync(dir).filter(n => VARIANT_RE.test(n))) { const k = f.slice(8, -4); if (!(meta.variants || {})[k]) errs.push(`${f}: no matching variant in style.json`); else errs.push(...validateSvg(rd(f)).map(e => `${f}: ` + e)); }
   errs.push(...validateCss(rd('tokens.css'), id).map(e => 'tokens.css: ' + e));
   errs.push(...validateNote(rd('art-direction.md')), ...validateSections(rd('art-direction.md')), ...validateSample(rd('sample.slide.html')));
+  if (fs.existsSync(path.join(dir, 'layouts.html'))) errs.push(...validateSample(rd('layouts.html')).map(e => 'layouts.html: ' + e));
   if (fs.existsSync(path.join(dir, 'preview.svg'))) errs.push(...validateSvg(rd('preview.svg')));
   return errs;
 }
