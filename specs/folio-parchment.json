@@ -1,0 +1,30 @@
+{
+  "id": "folio-parchment",
+  "name": "Folio Parchment",
+  "category": "teach",
+  "palette": { "ground": "#e9dcc3", "ink": "#2a2019", "accent": "#a8372b", "glow": "#b08a45" },
+  "fonts": { "display": "Bodoni Moda", "text": "Cormorant Garamond" },
+  "ease": ".33,0,.15,1",
+  "tempo": "slow",
+  "summary": "Sepia study lines ink themselves on warm parchment, a rust circle settles behind the drawing, notes fade in beside it.",
+  "avoid": "Bright colours; modern sans titles; photos pasted flat on the paper.",
+  "tags": ["parchment", "classical", "study", "light", "history"],
+  "uses": ["History lesson", "Art and science talk", "Museum guide"],
+  "aka": ["parchment", "codex", "study-sheet"],
+  "art_direction": {
+    "essence": "A light page from an old study notebook: warm parchment, sepia drawings of proportion and perspective, handwritten notes in the margins and one rust circle that marks the idea.",
+    "notThis": "Not a copy of any manuscript or painting. Drawings are our own simple studies: circles, squares, a figure of lines, a vanishing point.",
+    "colour": "Parchment ground, deep sepia ink, rust red for the circle and one key word, old gold for rules.",
+    "type": "A Bodoni-style display in capitals for titles, a Garamond-style text face for notes.",
+    "motion": "Study lines ink themselves slowly, the rust circle grows behind them, notes fade in one by one.",
+    "sound": "A quill scratch and a low cello.",
+    "signature": ["Sepia study drawing that inks itself.", "One rust circle behind the drawing.", "Margin notes beside the figure."],
+    "pitfalls": ["Too many drawings on one page.", "Notes over the drawing lines.", "Saturated colours."],
+    "variation": "A dark folio version with the same rust and gold."
+  },
+  "master": {
+    "type": { "title": { "case": "uppercase", "tracking": ".06em", "weight": 400 }, "kicker": { "color": "accent" } },
+    "background": { "texture": "warm parchment with darker edges", "css": "radial-gradient(ellipse at 50% 45%,rgba(255,250,235,.5),transparent 60%),radial-gradient(ellipse at 50% 50%,transparent 62%,rgba(90,60,30,.22))" },
+    "imagery": { "crop": "torn", "treatment": "sepia", "note": "Pictures are sepia studies on torn paper; one rust circle may sit behind the main one." }
+  }
+}
