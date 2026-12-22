@@ -249,7 +249,8 @@
         "colour-pencil",
         "sketch-note",
         "pictogram-motion",
-        "mechanism-coded"
+        "mechanism-coded",
+        "scrap-atlas"
       ]
     },
     {
@@ -320,7 +321,10 @@
         "mechanism-coded",
         "hologram-hud",
         "aura-glow",
-        "swiss-motion"
+        "swiss-motion",
+        "ember-block",
+        "renaissance-folio",
+        "studio-arc"
       ]
     }
   ]

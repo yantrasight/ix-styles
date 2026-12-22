@@ -1,0 +1,56 @@
+{
+  "id": "renaissance-folio",
+  "name": "Renaissance Folio",
+  "aka": [
+    "renaissance",
+    "classical-collage",
+    "old-masters"
+  ],
+  "uses": [
+    "Art history talk",
+    "Museum story",
+    "Culture essay"
+  ],
+  "fits": [],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "editorial",
+    "classical",
+    "art-history",
+    "dark",
+    "collage"
+  ],
+  "summary": "Torn parchment sketches and a rust circle settle into the dark, lines of a drawing ink themselves, a gold rule closes the page.",
+  "palette": {
+    "ground": "#16120f",
+    "ink": "#efe6d4",
+    "accent": "#a8372b",
+    "glow": "#c49a4a"
+  },
+  "fonts": {
+    "display": "Bodoni Moda",
+    "text": "Cormorant Garamond",
+    "license": "OFL, bundled in fonts/"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Bright colours; modern sans titles; clutter over the text.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  }
+}

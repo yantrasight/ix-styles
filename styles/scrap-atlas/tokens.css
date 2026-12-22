@@ -1,0 +1,48 @@
+.ix-style-scrap-atlas{--ix-ground:#ece4d8;--ix-ink:#2b2523;--ix-accent:#8a5a3b;--ix-glow:#9bb7b4;--ix-font-display:'Playfair Display',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-scrap-atlas h1,.ix-style-scrap-atlas h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-scrap-atlas .ix-accent{color:var(--ix-accent)}
+.ix-style-scrap-atlas .ix-enter{animation:ix-scrap-atlas-enter 700ms var(--ix-ease) both}
+@keyframes ix-scrap-atlas-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-scrap-atlas .ix-enter{animation:none}}
+.ix-style-scrap-atlas .ix-enter,.ix-style-scrap-atlas .ix-pop,.ix-style-scrap-atlas .ix-stamp,.ix-style-scrap-atlas .ix-slam,.ix-style-scrap-atlas .ix-slide,.ix-style-scrap-atlas .ix-flip,.ix-style-scrap-atlas .ix-snap,.ix-style-scrap-atlas .ix-breathe,.ix-style-scrap-atlas .ix-swell,.ix-style-scrap-atlas .ix-drift,.ix-style-scrap-atlas .ix-bloom,.ix-style-scrap-atlas .ix-sway,.ix-style-scrap-atlas .ix-push,.ix-style-scrap-atlas .ix-bleed,.ix-style-scrap-atlas .ix-nudge,.ix-style-scrap-atlas .ix-progress,.ix-style-scrap-atlas .ix-travel,.ix-style-scrap-atlas .ix-shimmer,.ix-style-scrap-atlas .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-scrap-atlas .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-scrap-atlas-draw 1760ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-late{animation-delay:990ms}
+.ix-style-scrap-atlas .ix-pop,.ix-style-scrap-atlas .ix-stamp{animation:ix-scrap-atlas-pop 660ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-slam{animation:ix-scrap-atlas-slam 385ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-slide{animation:ix-scrap-atlas-slide 880ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-flip{animation:ix-scrap-atlas-flip 550ms steps(4) both}
+.ix-style-scrap-atlas .ix-type{animation:ix-scrap-atlas-type 550ms steps(6) both}
+.ix-style-scrap-atlas .ix-snap{animation:ix-scrap-atlas-pop 330ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-travel{animation:ix-scrap-atlas-travel 2640ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-scrap-atlas .ix-pulse,.ix-style-scrap-atlas .ix-flicker{animation:ix-scrap-atlas-flicker 3300ms ease-in-out infinite}
+.ix-style-scrap-atlas .ix-blink{animation:ix-scrap-atlas-blink 1s steps(2) infinite}
+.ix-style-scrap-atlas .ix-breathe,.ix-style-scrap-atlas .ix-swell{animation:ix-scrap-atlas-breathe 6600ms ease-in-out infinite}
+.ix-style-scrap-atlas .ix-drift,.ix-style-scrap-atlas .ix-bloom{animation:ix-scrap-atlas-drift 15400ms ease-in-out infinite alternate}
+.ix-style-scrap-atlas .ix-sway{animation:ix-scrap-atlas-sway 5500ms ease-in-out infinite alternate}
+.ix-style-scrap-atlas .ix-push{animation:ix-scrap-atlas-push 13200ms linear both}
+.ix-style-scrap-atlas .ix-bleed{animation:ix-scrap-atlas-bleed 2640ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-shimmer{animation:ix-scrap-atlas-shimmer 4400ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-scrap-atlas .ix-scan{animation:ix-scrap-atlas-scan 6600ms linear infinite}
+.ix-style-scrap-atlas .ix-flow{animation:ix-scrap-atlas-flow 1320ms linear infinite}
+.ix-style-scrap-atlas .ix-nudge{animation:ix-scrap-atlas-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-scrap-atlas .ix-progress{transform-origin:left;animation:ix-scrap-atlas-grow 12s linear infinite}
+@keyframes ix-scrap-atlas-draw{to{stroke-dashoffset:0}}
+@keyframes ix-scrap-atlas-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-scrap-atlas-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-scrap-atlas-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-scrap-atlas-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-scrap-atlas-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-scrap-atlas-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-scrap-atlas-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-scrap-atlas-blink{50%{opacity:0}}
+@keyframes ix-scrap-atlas-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-scrap-atlas-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-scrap-atlas-sway{to{transform:translateY(6px)}}
+@keyframes ix-scrap-atlas-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-scrap-atlas-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-scrap-atlas-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-scrap-atlas-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-scrap-atlas-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-scrap-atlas-nudge{to{transform:translateX(18px)}}
+@keyframes ix-scrap-atlas-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-scrap-atlas svg *{animation:none}}

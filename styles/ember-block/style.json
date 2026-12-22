@@ -1,0 +1,56 @@
+{
+  "id": "ember-block",
+  "name": "Ember Block",
+  "aka": [
+    "commerce",
+    "orange-block",
+    "corporate-bold"
+  ],
+  "uses": [
+    "Business review",
+    "Sales kickoff",
+    "Company profile"
+  ],
+  "fits": [],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "corporate",
+    "bold",
+    "orange",
+    "dark",
+    "business"
+  ],
+  "summary": "A heavy word slams in, an orange block slides over a duotone picture, big section numbers lead each part.",
+  "palette": {
+    "ground": "#2b3341",
+    "ink": "#ffffff",
+    "accent": "#f2741f",
+    "glow": "#ffa94d"
+  },
+  "fonts": {
+    "display": "Archivo Black",
+    "text": "Inter",
+    "license": "OFL, bundled in fonts/"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.7,0,.2,1)",
+    "tempo": "confident"
+  },
+  "avoid": "Thin type; more than one accent; text on the busy picture.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  }
+}

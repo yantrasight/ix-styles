@@ -1,0 +1,48 @@
+.ix-style-renaissance-folio{--ix-ground:#16120f;--ix-ink:#efe6d4;--ix-accent:#a8372b;--ix-glow:#c49a4a;--ix-font-display:'Bodoni Moda',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-renaissance-folio h1,.ix-style-renaissance-folio h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-renaissance-folio .ix-accent{color:var(--ix-accent)}
+.ix-style-renaissance-folio .ix-enter{animation:ix-renaissance-folio-enter 700ms var(--ix-ease) both}
+@keyframes ix-renaissance-folio-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-renaissance-folio .ix-enter{animation:none}}
+.ix-style-renaissance-folio .ix-enter,.ix-style-renaissance-folio .ix-pop,.ix-style-renaissance-folio .ix-stamp,.ix-style-renaissance-folio .ix-slam,.ix-style-renaissance-folio .ix-slide,.ix-style-renaissance-folio .ix-flip,.ix-style-renaissance-folio .ix-snap,.ix-style-renaissance-folio .ix-breathe,.ix-style-renaissance-folio .ix-swell,.ix-style-renaissance-folio .ix-drift,.ix-style-renaissance-folio .ix-bloom,.ix-style-renaissance-folio .ix-sway,.ix-style-renaissance-folio .ix-push,.ix-style-renaissance-folio .ix-bleed,.ix-style-renaissance-folio .ix-nudge,.ix-style-renaissance-folio .ix-progress,.ix-style-renaissance-folio .ix-travel,.ix-style-renaissance-folio .ix-shimmer,.ix-style-renaissance-folio .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-renaissance-folio .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-renaissance-folio-draw 2400ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-renaissance-folio .ix-late{animation-delay:1350ms}
+.ix-style-renaissance-folio .ix-pop,.ix-style-renaissance-folio .ix-stamp{animation:ix-renaissance-folio-pop 900ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-renaissance-folio .ix-slam{animation:ix-renaissance-folio-slam 525ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-renaissance-folio .ix-slide{animation:ix-renaissance-folio-slide 1200ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-renaissance-folio .ix-flip{animation:ix-renaissance-folio-flip 750ms steps(4) both}
+.ix-style-renaissance-folio .ix-type{animation:ix-renaissance-folio-type 750ms steps(6) both}
+.ix-style-renaissance-folio .ix-snap{animation:ix-renaissance-folio-pop 450ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-renaissance-folio .ix-travel{animation:ix-renaissance-folio-travel 3600ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-renaissance-folio .ix-pulse,.ix-style-renaissance-folio .ix-flicker{animation:ix-renaissance-folio-flicker 4500ms ease-in-out infinite}
+.ix-style-renaissance-folio .ix-blink{animation:ix-renaissance-folio-blink 1s steps(2) infinite}
+.ix-style-renaissance-folio .ix-breathe,.ix-style-renaissance-folio .ix-swell{animation:ix-renaissance-folio-breathe 9000ms ease-in-out infinite}
+.ix-style-renaissance-folio .ix-drift,.ix-style-renaissance-folio .ix-bloom{animation:ix-renaissance-folio-drift 21000ms ease-in-out infinite alternate}
+.ix-style-renaissance-folio .ix-sway{animation:ix-renaissance-folio-sway 7500ms ease-in-out infinite alternate}
+.ix-style-renaissance-folio .ix-push{animation:ix-renaissance-folio-push 18000ms linear both}
+.ix-style-renaissance-folio .ix-bleed{animation:ix-renaissance-folio-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-renaissance-folio .ix-shimmer{animation:ix-renaissance-folio-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-renaissance-folio .ix-scan{animation:ix-renaissance-folio-scan 9000ms linear infinite}
+.ix-style-renaissance-folio .ix-flow{animation:ix-renaissance-folio-flow 1800ms linear infinite}
+.ix-style-renaissance-folio .ix-nudge{animation:ix-renaissance-folio-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-renaissance-folio .ix-progress{transform-origin:left;animation:ix-renaissance-folio-grow 12s linear infinite}
+@keyframes ix-renaissance-folio-draw{to{stroke-dashoffset:0}}
+@keyframes ix-renaissance-folio-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-renaissance-folio-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-renaissance-folio-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-renaissance-folio-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-renaissance-folio-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-renaissance-folio-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-renaissance-folio-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-renaissance-folio-blink{50%{opacity:0}}
+@keyframes ix-renaissance-folio-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-renaissance-folio-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-renaissance-folio-sway{to{transform:translateY(6px)}}
+@keyframes ix-renaissance-folio-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-renaissance-folio-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-renaissance-folio-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-renaissance-folio-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-renaissance-folio-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-renaissance-folio-nudge{to{transform:translateX(18px)}}
+@keyframes ix-renaissance-folio-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-renaissance-folio svg *{animation:none}}

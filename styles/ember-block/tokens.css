@@ -1,0 +1,48 @@
+.ix-style-ember-block{--ix-ground:#2b3341;--ix-ink:#ffffff;--ix-accent:#f2741f;--ix-glow:#ffa94d;--ix-font-display:'Archivo Black','Arial Black',Impact,sans-serif;--ix-font-text:'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.7,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-ember-block h1,.ix-style-ember-block h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-ember-block .ix-accent{color:var(--ix-accent)}
+.ix-style-ember-block .ix-enter{animation:ix-ember-block-enter 700ms var(--ix-ease) both}
+@keyframes ix-ember-block-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-ember-block .ix-enter{animation:none}}
+.ix-style-ember-block .ix-enter,.ix-style-ember-block .ix-pop,.ix-style-ember-block .ix-stamp,.ix-style-ember-block .ix-slam,.ix-style-ember-block .ix-slide,.ix-style-ember-block .ix-flip,.ix-style-ember-block .ix-snap,.ix-style-ember-block .ix-breathe,.ix-style-ember-block .ix-swell,.ix-style-ember-block .ix-drift,.ix-style-ember-block .ix-bloom,.ix-style-ember-block .ix-sway,.ix-style-ember-block .ix-push,.ix-style-ember-block .ix-bleed,.ix-style-ember-block .ix-nudge,.ix-style-ember-block .ix-progress,.ix-style-ember-block .ix-travel,.ix-style-ember-block .ix-shimmer,.ix-style-ember-block .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-ember-block .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-ember-block-draw 1600ms cubic-bezier(.7,0,.2,1) both}
+.ix-style-ember-block .ix-late{animation-delay:900ms}
+.ix-style-ember-block .ix-pop,.ix-style-ember-block .ix-stamp{animation:ix-ember-block-pop 600ms cubic-bezier(.7,0,.2,1) both}
+.ix-style-ember-block .ix-slam{animation:ix-ember-block-slam 350ms cubic-bezier(.7,0,.2,1) both}
+.ix-style-ember-block .ix-slide{animation:ix-ember-block-slide 800ms cubic-bezier(.7,0,.2,1) both}
+.ix-style-ember-block .ix-flip{animation:ix-ember-block-flip 500ms steps(4) both}
+.ix-style-ember-block .ix-type{animation:ix-ember-block-type 500ms steps(6) both}
+.ix-style-ember-block .ix-snap{animation:ix-ember-block-pop 300ms cubic-bezier(.7,0,.2,1) both}
+.ix-style-ember-block .ix-travel{animation:ix-ember-block-travel 2400ms cubic-bezier(.7,0,.2,1) infinite}
+.ix-style-ember-block .ix-pulse,.ix-style-ember-block .ix-flicker{animation:ix-ember-block-flicker 3000ms ease-in-out infinite}
+.ix-style-ember-block .ix-blink{animation:ix-ember-block-blink 1s steps(2) infinite}
+.ix-style-ember-block .ix-breathe,.ix-style-ember-block .ix-swell{animation:ix-ember-block-breathe 6000ms ease-in-out infinite}
+.ix-style-ember-block .ix-drift,.ix-style-ember-block .ix-bloom{animation:ix-ember-block-drift 14000ms ease-in-out infinite alternate}
+.ix-style-ember-block .ix-sway{animation:ix-ember-block-sway 5000ms ease-in-out infinite alternate}
+.ix-style-ember-block .ix-push{animation:ix-ember-block-push 12000ms linear both}
+.ix-style-ember-block .ix-bleed{animation:ix-ember-block-bleed 2400ms cubic-bezier(.7,0,.2,1) both}
+.ix-style-ember-block .ix-shimmer{animation:ix-ember-block-shimmer 4000ms cubic-bezier(.7,0,.2,1) infinite}
+.ix-style-ember-block .ix-scan{animation:ix-ember-block-scan 6000ms linear infinite}
+.ix-style-ember-block .ix-flow{animation:ix-ember-block-flow 1200ms linear infinite}
+.ix-style-ember-block .ix-nudge{animation:ix-ember-block-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-ember-block .ix-progress{transform-origin:left;animation:ix-ember-block-grow 12s linear infinite}
+@keyframes ix-ember-block-draw{to{stroke-dashoffset:0}}
+@keyframes ix-ember-block-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-ember-block-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-ember-block-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-ember-block-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-ember-block-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-ember-block-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-ember-block-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-ember-block-blink{50%{opacity:0}}
+@keyframes ix-ember-block-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-ember-block-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-ember-block-sway{to{transform:translateY(6px)}}
+@keyframes ix-ember-block-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-ember-block-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-ember-block-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-ember-block-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-ember-block-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-ember-block-nudge{to{transform:translateX(18px)}}
+@keyframes ix-ember-block-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-ember-block svg *{animation:none}}

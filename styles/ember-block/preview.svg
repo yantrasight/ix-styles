@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="640" height="360"><rect x="0" y="0" width="1280" height="720" fill="#2b3341" />
+<defs><linearGradient id="ebk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2741f"/><stop offset="1" stop-color="#ffa94d"/></linearGradient><clipPath id="ebp"><rect x="660" y="120" width="460" height="330"/></clipPath></defs>
+<g clip-path="url(#ebp)" class="ix-push"><rect x="660" y="120" width="460" height="330" fill="#c9d3de"/><g fill="#3a4352"><path d="M620 450 L770 120 L830 120 L834.8 450Z"/><path d="M945.2 450 L960 120 L1020 120 L1160 450Z"/></g>
+<g fill="#6b7686" opacity=".85"><path d="M798 450 L850 120 L900 120 L913 450Z"/></g>
+<g stroke="#c9d3de" stroke-opacity=".35" stroke-width="2"><path d="M660 186 L867 156 M1120 186 L913 156"/><path d="M660 252 L867 222 M1120 252 L913 222"/><path d="M660 318 L867 288 M1120 318 L913 288"/><path d="M660 384 L867 354 M1120 384 L913 354"/></g></g>
+<rect class="ix-slide" x="580" y="210" width="420" height="330" fill="url(#ebk)" opacity=".9"/>
+<text x="150" y="196" font-size="64" font-family="'Archivo Black','Arial Black',Impact,sans-serif" fill="#f2741f" class="ix-enter">01.</text>
+<text x="152" y="252" font-size="19" font-family="'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif" fill="#ffffff" opacity="0.82" class="ix-enter" style="animation-delay:200ms">Three moves that grow the business</text><text x="152" y="280" font-size="19" font-family="'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif" fill="#ffffff" opacity="0.82" class="ix-enter" style="animation-delay:260ms">this year, and what each one needs.</text>
+<text x="140" y="470" font-size="116" font-family="'Archivo Black','Arial Black',Impact,sans-serif" fill="#ffffff" letter-spacing="4" class="ix-slam" style="animation-delay:400ms">MOMENTUM</text>
+<text x="152" y="528" font-size="18" font-family="'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif" fill="#ffffff" letter-spacing="9" font-style="italic" class="ix-enter" style="animation-delay:700ms">STRATEGY REVIEW</text>
+<path d="M1196 92 h28 M1210 78 v28" stroke="#ffffff" stroke-width="6"/>
+<text transform="rotate(90 1210 160)" x="1210" y="160" font-size="14" font-family="'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif" fill="#ffffff" letter-spacing="10" opacity="0.7">GROWTH PLAN</text>
+<rect x="150" y="610" width="60" height="6" fill="#f2741f" class="ix-progress"/><text x="226" y="618" font-size="14" font-family="'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif" fill="#ffffff" letter-spacing="4" opacity="0.6">SECTION ONE OF FOUR</text></svg>

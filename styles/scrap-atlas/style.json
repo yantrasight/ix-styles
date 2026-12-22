@@ -1,0 +1,56 @@
+{
+  "id": "scrap-atlas",
+  "name": "Scrap Atlas",
+  "aka": [
+    "history-project",
+    "scrapbook",
+    "vintage-collage"
+  ],
+  "uses": [
+    "History project",
+    "Heritage tour",
+    "Culture lesson"
+  ],
+  "fits": [],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "history",
+    "collage",
+    "scrapbook",
+    "paper",
+    "school"
+  ],
+  "summary": "Torn map scraps and an old building settle in at the edge, the title writes in, dark pills list the parts.",
+  "palette": {
+    "ground": "#ece4d8",
+    "ink": "#2b2523",
+    "accent": "#8a5a3b",
+    "glow": "#9bb7b4"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "text": "Montserrat",
+    "license": "OFL, bundled in fonts/"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "gentle"
+  },
+  "avoid": "Clean vector icons; bright colours; collage behind the text.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  }
+}

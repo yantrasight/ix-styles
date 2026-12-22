@@ -1,0 +1,56 @@
+{
+  "id": "studio-arc",
+  "name": "Studio Arc",
+  "aka": [
+    "creative-studio",
+    "navy-arc",
+    "circle-crop"
+  ],
+  "uses": [
+    "Agency profile",
+    "Studio annual review",
+    "Client proposal"
+  ],
+  "fits": [],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "studio",
+    "clean",
+    "navy",
+    "circles",
+    "agency"
+  ],
+  "summary": "A navy arc sweeps in, a round picture slides into its frame, the arrow button pops, text rises in order.",
+  "palette": {
+    "ground": "#ffffff",
+    "ink": "#14233f",
+    "accent": "#1f3a64",
+    "glow": "#9fb3d9"
+  },
+  "fonts": {
+    "display": "Poppins",
+    "text": "Lato",
+    "license": "OFL, bundled in fonts/"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "smooth"
+  },
+  "avoid": "Busy gradients; more than one dark colour; square photo frames.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  }
+}
