@@ -46,3 +46,27 @@
 @keyframes ix-sage-wedding-nudge{to{transform:translateX(18px)}}
 @keyframes ix-sage-wedding-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.ix-style-sage-wedding svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-sage-wedding{--ix-muted:#6b726c;--ix-accent-text:#5e715f;--ix-on-accent:#111111;--ix-surface:#e9e9e4;--ix-rule:#cbcdc7;--ix-series-1:#7d957c;--ix-series-2:#c9b79c;--ix-series-3:#757c76;--ix-series-4:#566858;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-sage-wedding .ix-layout-title,.ix-style-sage-wedding .ix-layout-section,.ix-style-sage-wedding .ix-layout-content,.ix-style-sage-wedding .ix-layout-two-column,.ix-style-sage-wedding .ix-layout-image,.ix-style-sage-wedding .ix-layout-quote,.ix-style-sage-wedding .ix-layout-data,.ix-style-sage-wedding .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-sage-wedding .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-sage-wedding .ix-layout-title .ix-title,.ix-style-sage-wedding .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-sage-wedding .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-sage-wedding .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-sage-wedding .ix-body{max-width:42ch}.ix-style-sage-wedding .ix-body li{margin:.35em 0}
+.ix-style-sage-wedding .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-sage-wedding .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-sage-wedding .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-sage-wedding .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-sage-wedding .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-sage-wedding .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-sage-wedding .ix-media>img,.ix-style-sage-wedding .ix-media>svg,.ix-style-sage-wedding .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-sage-wedding .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-sage-wedding .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-sage-wedding .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-sage-wedding .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-sage-wedding .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-sage-wedding .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-sage-wedding .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-sage-wedding .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-sage-wedding .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-sage-wedding .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-sage-wedding .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-sage-wedding .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-sage-wedding .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-sage-wedding .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-sage-wedding .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-sage-wedding .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-sage-wedding .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-sage-wedding .ix-layout-image .ix-body{align-self:start}
+.ix-style-sage-wedding .ix-layout-quote{padding-inline:14cqw}.ix-style-sage-wedding .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-sage-wedding .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-sage-wedding .ix-layout-closing{text-align:center;justify-items:center}

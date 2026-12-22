@@ -1,0 +1,73 @@
+.ix-style-scrap-atlas{--ix-ground:#ece4d8;--ix-ink:#2b2523;--ix-accent:#8a5a3b;--ix-glow:#9bb7b4;--ix-font-display:'Playfair Display',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-scrap-atlas h1,.ix-style-scrap-atlas h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-scrap-atlas .ix-accent{color:var(--ix-accent)}
+.ix-style-scrap-atlas .ix-enter{animation:ix-scrap-atlas-enter 700ms var(--ix-ease) both}
+@keyframes ix-scrap-atlas-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-scrap-atlas .ix-enter{animation:none}}
+.ix-style-scrap-atlas .ix-enter,.ix-style-scrap-atlas .ix-pop,.ix-style-scrap-atlas .ix-stamp,.ix-style-scrap-atlas .ix-slam,.ix-style-scrap-atlas .ix-slide,.ix-style-scrap-atlas .ix-flip,.ix-style-scrap-atlas .ix-snap,.ix-style-scrap-atlas .ix-breathe,.ix-style-scrap-atlas .ix-swell,.ix-style-scrap-atlas .ix-drift,.ix-style-scrap-atlas .ix-bloom,.ix-style-scrap-atlas .ix-sway,.ix-style-scrap-atlas .ix-push,.ix-style-scrap-atlas .ix-bleed,.ix-style-scrap-atlas .ix-nudge,.ix-style-scrap-atlas .ix-progress,.ix-style-scrap-atlas .ix-travel,.ix-style-scrap-atlas .ix-shimmer,.ix-style-scrap-atlas .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-scrap-atlas .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-scrap-atlas-draw 1760ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-late{animation-delay:990ms}
+.ix-style-scrap-atlas .ix-pop,.ix-style-scrap-atlas .ix-stamp{animation:ix-scrap-atlas-pop 660ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-slam{animation:ix-scrap-atlas-slam 385ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-slide{animation:ix-scrap-atlas-slide 880ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-flip{animation:ix-scrap-atlas-flip 550ms steps(4) both}
+.ix-style-scrap-atlas .ix-type{animation:ix-scrap-atlas-type 550ms steps(6) both}
+.ix-style-scrap-atlas .ix-snap{animation:ix-scrap-atlas-pop 330ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-travel{animation:ix-scrap-atlas-travel 2640ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-scrap-atlas .ix-pulse,.ix-style-scrap-atlas .ix-flicker{animation:ix-scrap-atlas-flicker 3300ms ease-in-out infinite}
+.ix-style-scrap-atlas .ix-blink{animation:ix-scrap-atlas-blink 1s steps(2) infinite}
+.ix-style-scrap-atlas .ix-breathe,.ix-style-scrap-atlas .ix-swell{animation:ix-scrap-atlas-breathe 6600ms ease-in-out infinite}
+.ix-style-scrap-atlas .ix-drift,.ix-style-scrap-atlas .ix-bloom{animation:ix-scrap-atlas-drift 15400ms ease-in-out infinite alternate}
+.ix-style-scrap-atlas .ix-sway{animation:ix-scrap-atlas-sway 5500ms ease-in-out infinite alternate}
+.ix-style-scrap-atlas .ix-push{animation:ix-scrap-atlas-push 13200ms linear both}
+.ix-style-scrap-atlas .ix-bleed{animation:ix-scrap-atlas-bleed 2640ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-scrap-atlas .ix-shimmer{animation:ix-scrap-atlas-shimmer 4400ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-scrap-atlas .ix-scan{animation:ix-scrap-atlas-scan 6600ms linear infinite}
+.ix-style-scrap-atlas .ix-flow{animation:ix-scrap-atlas-flow 1320ms linear infinite}
+.ix-style-scrap-atlas .ix-nudge{animation:ix-scrap-atlas-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-scrap-atlas .ix-progress{transform-origin:left;animation:ix-scrap-atlas-grow 12s linear infinite}
+@keyframes ix-scrap-atlas-draw{to{stroke-dashoffset:0}}
+@keyframes ix-scrap-atlas-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-scrap-atlas-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-scrap-atlas-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-scrap-atlas-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-scrap-atlas-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-scrap-atlas-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-scrap-atlas-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-scrap-atlas-blink{50%{opacity:0}}
+@keyframes ix-scrap-atlas-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-scrap-atlas-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-scrap-atlas-sway{to{transform:translateY(6px)}}
+@keyframes ix-scrap-atlas-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-scrap-atlas-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-scrap-atlas-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-scrap-atlas-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-scrap-atlas-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-scrap-atlas-nudge{to{transform:translateX(18px)}}
+@keyframes ix-scrap-atlas-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-scrap-atlas svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-scrap-atlas{--ix-muted:#655e59;--ix-accent-text:#8a5a3b;--ix-on-accent:#ffffff;--ix-surface:#ded7cb;--ix-rule:#c2bab0;--ix-series-1:#8a5a3b;--ix-series-2:#9bb7b4;--ix-series-3:#6f6862;--ix-series-4:#5b402f;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-scrap-atlas.ix-bg,.ix-style-scrap-atlas .ix-layout-title,.ix-style-scrap-atlas .ix-layout-section,.ix-style-scrap-atlas .ix-layout-content,.ix-style-scrap-atlas .ix-layout-two-column,.ix-style-scrap-atlas .ix-layout-image,.ix-style-scrap-atlas .ix-layout-quote,.ix-style-scrap-atlas .ix-layout-data,.ix-style-scrap-atlas .ix-layout-closing{background:radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.35),transparent 55%),radial-gradient(ellipse at 85% 90%,rgba(120,90,60,.10),transparent 60%),var(--ix-ground)}
+.ix-style-scrap-atlas .ix-layout-title,.ix-style-scrap-atlas .ix-layout-section,.ix-style-scrap-atlas .ix-layout-content,.ix-style-scrap-atlas .ix-layout-two-column,.ix-style-scrap-atlas .ix-layout-image,.ix-style-scrap-atlas .ix-layout-quote,.ix-style-scrap-atlas .ix-layout-data,.ix-style-scrap-atlas .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-scrap-atlas .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-scrap-atlas .ix-layout-title .ix-title,.ix-style-scrap-atlas .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-scrap-atlas .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-scrap-atlas .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-scrap-atlas .ix-body{max-width:42ch}.ix-style-scrap-atlas .ix-body li{margin:.35em 0}
+.ix-style-scrap-atlas .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-scrap-atlas .ix-kicker{font-family:var(--ix-font-display);font-size:3.4cqw;font-weight:600;line-height:1.3;letter-spacing:0;text-transform:none;font-style:italic;color:var(--ix-accent-text);margin:0}
+.ix-style-scrap-atlas .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-scrap-atlas .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-scrap-atlas .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-scrap-atlas .ix-media{min-height:0;overflow:hidden;clip-path:polygon(0 2%,8% 0,19% 3%,33% 0,47% 2%,61% 0,74% 3%,88% 0,100% 2%,98% 18%,100% 37%,97% 55%,100% 74%,98% 100%,82% 97%,66% 100%,50% 97%,34% 100%,18% 97%,3% 100%,0 82%,2% 63%,0 44%,3% 25%)}.ix-style-scrap-atlas .ix-media>img,.ix-style-scrap-atlas .ix-media>svg,.ix-style-scrap-atlas .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.35) saturate(.85)}
+.ix-style-scrap-atlas .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-scrap-atlas .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-scrap-atlas .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-scrap-atlas .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-scrap-atlas .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-scrap-atlas .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-scrap-atlas .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-scrap-atlas .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-scrap-atlas .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-scrap-atlas .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-scrap-atlas .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-scrap-atlas .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-scrap-atlas .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-scrap-atlas .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-scrap-atlas .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-scrap-atlas .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-scrap-atlas .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-scrap-atlas .ix-layout-image .ix-body{align-self:start}
+.ix-style-scrap-atlas .ix-layout-quote{padding-inline:14cqw}.ix-style-scrap-atlas .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-scrap-atlas .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-scrap-atlas .ix-layout-closing{text-align:center;justify-items:center}

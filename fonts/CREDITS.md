@@ -7,6 +7,7 @@ These fonts ship with the styles so decks look right offline. Each is free to us
 | Abril Fatface | TypeTogether | OFL-1.1 | Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com info@type-together.com), with Reserved Font Names \ |
 | Amiri | Khaled Hosny, Sebastian Kosch | OFL-1.1 | Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri). |
 | Anton | Vernon Adams | OFL-1.1 | Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git) |
+| Architects Daughter | Kimberly Geswein | OFL-1.1 | Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com) |
 | Archivo | Omnibus-Type | OFL-1.1 | Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo) |
 | Archivo Black | Omnibus-Type | OFL-1.1 | Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack) |
 | Atkinson Hyperlegible | Braille Institute, Applied Design Works, Elliott Scott, Megan Eiswerth, Linus Boman, Theodore Petrosky | OFL-1.1 | Copyright 2020 Braille Institute of America, Inc. |

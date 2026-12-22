@@ -1,0 +1,17 @@
+<rect width="1280" height="720" fill="{{ground}}"/>
+<rect width="1280" height="720" fill="none" stroke="{{glow}}" stroke-opacity=".5" stroke-width="2" x="0" y="0"/>
+<rect x="24" y="24" width="1232" height="672" fill="none" stroke="{{glow}}" stroke-opacity=".45"/>
+<circle class="ix-bloom" cx="880" cy="380" r="150" fill="{{accent}}" opacity=".85"/>
+<g class="ix-draw" fill="none" stroke="{{ink}}" stroke-width="1.6" opacity=".85">
+<circle cx="880" cy="360" r="210"/><rect x="690" y="170" width="380" height="380"/>
+<path d="M880 190 V530 M720 330 H1040 M880 420 L780 540 M880 420 L980 540 M880 260 a28 28 0 1 1 0.1 0"/>
+<path d="M650 600 L880 360 L1110 600 M650 600 H1110" stroke-dasharray="4 6" opacity=".6"/>
+</g>
+<g stroke="{{ink}}" stroke-width="1" fill="none" opacity=".4"><path d="M1110 150 q8 -6 16 0 t16 0 t16 0 t16 0 M1110 166 q8 -6 16 0 t16 0 t16 0 M1110 182 q8 -6 16 0 t16 0 t16 0 t16 0"/></g>
+<text x="96" y="140" font-size="15" font-family="{{text}}" fill="{{accent}}" letter-spacing="3">STUDY 01</text>
+<text class="ix-enter" x="92" y="250" font-size="62" font-family="{{display}}" fill="{{ink}}" letter-spacing="3">THE MEASURE</text>
+<text class="ix-enter" style="animation-delay:150ms" x="92" y="320" font-size="62" font-family="{{display}}" fill="{{ink}}" letter-spacing="3">OF A PERSON</text>
+<text class="ix-enter" style="animation-delay:350ms" x="96" y="392" font-size="23" font-family="{{text}}" fill="{{ink}}" opacity=".85">How artists used circles and squares</text>
+<text class="ix-enter" style="animation-delay:420ms" x="96" y="424" font-size="23" font-family="{{text}}" fill="{{ink}}" opacity=".85">to find the proportions of the body.</text>
+<text class="ix-enter" style="animation-delay:700ms" x="96" y="500" font-size="23" font-family="{{text}}" font-style="italic" fill="{{accent}}">Arms wide, the body fits the square.</text>
+<path d="M96 620 H300" stroke="{{glow}}"/><text x="96" y="650" font-size="13" font-family="{{text}}" fill="{{ink}}" opacity=".7" letter-spacing="4">A HISTORY OF LOOKING</text>
