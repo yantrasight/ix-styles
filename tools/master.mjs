@@ -45,7 +45,7 @@ export const MASTER = {
   },
   'studio-arc': {
     type: { title: { weight: 700 }, kicker: { color: 'accent', weight: 700 } },
-    background: { texture: 'white with a navy arc on the left', css: 'radial-gradient(circle at -18cqw 50%,var(--ix-accent) 0 42cqw,transparent 42.1cqw)' },
+    background: { texture: 'white with a navy quarter circle in the top-right corner and a pale circle bottom-left, kept clear of text', css: 'radial-gradient(circle at 100% 0,var(--ix-accent) 0 11cqw,transparent 11.1cqw),radial-gradient(circle at 4% 96%,var(--ix-glow) 0 5cqw,transparent 5.1cqw)' },
     imagery: { crop: 'circle', treatment: 'natural', ring: 'a white ring inside a navy arc', note: 'Pictures are circles with a white ring, half on the navy arc; a round arrow button sits on the ring.' },
   },
 };
@@ -53,10 +53,11 @@ export const MASTER = {
 const merge = (a, b) => { const o = { ...a }; for (const k in b || {}) o[k] = b[k] && typeof b[k] === 'object' && !Array.isArray(b[k]) ? merge(a[k] || {}, b[k]) : b[k]; return o; };
 
 export function master(id, { ground, ink, accent, glow }, disp, extra = {}) {
-  const over = MASTER[id] || {};
+  const over = extra.master || MASTER[id] || {};
   let muted = mix(ink, ground, .3); for (let t = .3; contrast(muted, ground) < 4.5 && t > 0; t -= .05) muted = mix(ink, ground, t);
-  const onAccent = contrast('#ffffff', accent) >= contrast(ground, accent) ? (contrast('#ffffff', accent) >= contrast('#111111', accent) ? '#ffffff' : '#111111') : ground;
-  const colors = { ground, ink, muted, accent, onAccent, surface: mix(ground, ink, .07), rule: mix(ground, ink, .22), glow: glow || accent, series: [accent, glow || mix(accent, ground, .45), mix(ink, ground, .35), mix(accent, ink, .5)] };
+  const onAccent = ['#ffffff', '#111111', ground, ink].reduce((b, x) => contrast(x, accent) > contrast(b, accent) ? x : b, '#ffffff');
+  let accentText = accent; for (let t = .1; contrast(accentText, ground) < 4.5 && t <= 1; t += .1) accentText = mix(accent, ink, t); // accent as text stays readable
+  const colors = { ground, ink, muted, accent, accentText, onAccent, surface: mix(ground, ink, .07), rule: mix(ground, ink, .22), glow: glow || accent, series: [accent, glow || mix(accent, ground, .45), mix(ink, ground, .35), mix(accent, ink, .5)] };
   const caps = CAPS.includes(disp);
   const type = merge({
     display: { family: 'display', size: '7.4cqw', weight: caps ? 400 : 700, lineHeight: 1.02, tracking: caps ? '.02em' : '-.01em', case: caps ? 'uppercase' : 'none' },
@@ -81,14 +82,14 @@ export function master(id, { ground, ink, accent, glow }, disp, extra = {}) {
 }
 
 function css(id, m) {
-  const S = `.ix-style-${id}`, c = m.colors, ALL = Object.keys(m.layouts).map(k => `${S} .ix-layout-${k}`).join(','), col = n => ({ accent: 'var(--ix-accent)', muted: 'var(--ix-muted)', ink: 'var(--ix-ink)' })[n] || 'inherit';
+  const S = `.ix-style-${id}`, c = m.colors, ALL = Object.keys(m.layouts).map(k => `${S} .ix-layout-${k}`).join(','), col = n => ({ accent: 'var(--ix-accent-text)', muted: 'var(--ix-muted)', ink: 'var(--ix-ink)' })[n] || 'inherit';
   const fam = f => f === 'display' ? 'var(--ix-font-display)' : 'var(--ix-font-text)';
   const t = (sel, r) => `${S} ${sel}{font-family:${fam(r.family)};font-size:${r.size};font-weight:${r.weight || 400};line-height:${r.lineHeight || 1.3};letter-spacing:${r.tracking || '0'};text-transform:${r.case || 'none'};font-style:${r.style || 'normal'};color:${col(r.color)};margin:0}`;
   const crop = { circle: 'border-radius:50%;aspect-ratio:1;box-shadow:0 0 0 1cqw var(--ix-ground)', torn: 'clip-path:polygon(0 2%,8% 0,19% 3%,33% 0,47% 2%,61% 0,74% 3%,88% 0,100% 2%,98% 18%,100% 37%,97% 55%,100% 74%,98% 100%,82% 97%,66% 100%,50% 97%,34% 100%,18% 97%,3% 100%,0 82%,2% 63%,0 44%,3% 25%)', rect: 'border-radius:0', none: '' }[m.imagery.crop] || '';
   const treat = { duotone: 'filter:grayscale(1) contrast(1.1)', sepia: 'filter:sepia(.8) contrast(.95)', 'warm, slightly faded': 'filter:sepia(.35) saturate(.85)' }[m.imagery.treatment] || '';
   return `
 /* master: colour roles, type scale, grid, background, imagery, layouts */
-${S}{--ix-muted:${c.muted};--ix-on-accent:${c.onAccent};--ix-surface:${c.surface};--ix-rule:${c.rule};${c.series.map((v, k) => `--ix-series-${k + 1}:${v}`).join(';')};--ix-margin:${m.grid.margin};--ix-gutter:${m.grid.gutter};container-type:size;box-sizing:border-box}
+${S}{--ix-muted:${c.muted};--ix-accent-text:${c.accentText};--ix-on-accent:${c.onAccent};--ix-surface:${c.surface};--ix-rule:${c.rule};${c.series.map((v, k) => `--ix-series-${k + 1}:${v}`).join(';')};--ix-margin:${m.grid.margin};--ix-gutter:${m.grid.gutter};container-type:size;box-sizing:border-box}
 ${m.background.css !== 'none' ? `${S}.ix-bg,${ALL}{background:${m.background.css},var(--ix-ground)}\n` : ''}${m.background.frame ? `${ALL}{outline:${m.background.frame};outline-offset:-1.7cqw}\n` : ''}${ALL}{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
 ${t('.ix-title', m.type.title)}
 ${S} .ix-layout-title .ix-title,${S} .ix-layout-closing .ix-title{font-size:${m.type.display.size};line-height:${m.type.display.lineHeight};letter-spacing:${m.type.display.tracking}}
@@ -100,7 +101,7 @@ ${t('.ix-num', m.type.num)}
 ${t('.ix-quote', m.type.quote)}${S} .ix-cite{font-family:var(--ix-font-text);font-size:${m.type.caption.size};letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
 ${S} .ix-media{min-height:0;overflow:hidden;${crop}}${S} .ix-media>img,${S} .ix-media>svg,${S} .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;${treat}}
 ${S} .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
-${S} .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}${S} .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}${S} .ix-stat{font:${m.type.num.weight} 6cqw/1 var(--ix-font-display);color:var(--ix-accent)}${S} .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}${S} .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+${S} .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}${S} .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}${S} .ix-stat{font:${m.type.num.weight} 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}${S} .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}${S} .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
 ${S} .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
 ${S} .ix-layout-title{align-content:end;padding-bottom:12cqh}
 ${S} .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}${S} .ix-layout-section .ix-num{grid-row:span 2}

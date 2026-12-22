@@ -46,6 +46,14 @@ const S = [
  ['data-ledger','Data Ledger','present','#f7f4ec','#1b1f27','#0b6e4f',null,'DM Serif Display','IBM Plex Sans','.3,0,.2,1','measured','Context draws in grey, the highlighted series draws in green, numbers count up.','3D charts; more than one highlight colour.',['light','data','serif','investor','charts']],
  ['luxe-minimal','Luxe Minimal','identity','#0c0b0a','#efe7d8','#c9a96a',null,'Cormorant Garamond','Inter','.25,.1,.25,1','very slow','One shimmer sweeps once, long holds, nothing busy.','Extra colour; busy motion.',['dark','serif','luxury','minimal']],
 ];
+// Styles made with the style creator: one specs/<id>.json (+ specs/<id>.svg art) each, no code edits.
+const SPEC = {}; for (const f of fs.existsSync('specs') ? fs.readdirSync('specs').filter(n => n.endsWith('.json')).sort() : []) {
+  const p = JSON.parse(fs.readFileSync(path.join('specs', f), 'utf8')), { ground, ink, accent, glow } = p.palette;
+  B5.push([p.id, p.name, p.category, [], ground, ink, accent, glow || null, p.fonts.display, p.fonts.text, p.ease || '.3,0,.2,1', p.tempo || 'calm', p.summary, p.avoid, p.tags, p.uses, p.aka]);
+  C[p.id] = p.art_direction; SPEC[p.id] = p; SHORT[p.category].push(p.id);
+  const svg = fs.readFileSync(path.join('specs', p.id + '.svg'), 'utf8');
+  ART[p.id] = (col, F) => svg.replace(/\{\{(ground|ink|accent|glow|display|text)\}\}/g, (_, k) => ({ ground: col.g, ink: col.i, accent: col.a, glow: col.w, display: F.d, text: F.t })[k]);
+}
 const X = {}; for (const r of B5) { const [id,name,category,,ground,ink,accent,glow,disp,text,ease,tempo,summary,avoid,tags,uses,aka] = r; S.push([id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,summary,avoid,tags]); X[id] = { uses, aka }; }
 // Draw a style in a category's frame. Returns null when there is no honest drawing for that shape.
 function render(id, cat, col, F) {
@@ -79,7 +87,7 @@ for (const [id,name,category,ground,ink,accent,glow,disp,text,ease,tempo,motion,
   const meta = { id, name, aka: AKA[id], uses: USES[id], fits: Object.keys(SHORT).filter(k => k !== category && SHORT[k].includes(id)), category, version: ({ 'blueprint-night': '1.1.0' })[id] || '1.0.0', status: 'verified', license: 'CC-BY-4.0', author: { name: 'Yantrasight' }, tags,
     summary: motion, palette: { ground, ink, accent, glow }, fonts: { display: disp, text, license: 'OFL, bundled in fonts/' },
     motion: { ease: `cubic-bezier(${ease})`, tempo }, avoid: avoid, requires: { ix: '0.3' } };
-  const M = master(id, { ground, ink, accent, glow }, disp, { content: C[id], tempo, avoid }); meta.master = M.json;
+  const M = master(id, { ground, ink, accent, glow }, disp, { content: C[id], tempo, avoid, master: SPEC[id] && SPEC[id].master }); meta.master = M.json;
   fs.writeFileSync(path.join(d, 'tokens.css'), `${scope}{--ix-ground:${ground};--ix-ink:${ink};--ix-accent:${accent};--ix-glow:${glow || 'transparent'};--ix-font-display:${fam(disp)};--ix-font-text:${fam(text)};--ix-ease:cubic-bezier(${ease});background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
 ${scope} h1,${scope} h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
 ${scope} .ix-accent{color:var(--ix-accent)}

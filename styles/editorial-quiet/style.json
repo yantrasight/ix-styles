@@ -54,6 +54,7 @@
       "ink": "#1c1b19",
       "muted": "#5d5b57",
       "accent": "#b3402a",
+      "accentText": "#b3402a",
       "onAccent": "#ffffff",
       "surface": "#e7e2d9",
       "rule": "#c6c2ba",

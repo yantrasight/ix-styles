@@ -53,6 +53,7 @@
       "ink": "#14233f",
       "muted": "#5b6579",
       "accent": "#1f3a64",
+      "accentText": "#1f3a64",
       "onAccent": "#ffffff",
       "surface": "#eff0f2",
       "rule": "#cbcfd5",
@@ -132,8 +133,8 @@
       "align": "left, top third for titles"
     },
     "background": {
-      "texture": "white with a navy arc on the left",
-      "css": "radial-gradient(circle at -18cqw 50%,var(--ix-accent) 0 42cqw,transparent 42.1cqw)"
+      "texture": "white with a navy quarter circle in the top-right corner and a pale circle bottom-left, kept clear of text",
+      "css": "radial-gradient(circle at 100% 0,var(--ix-accent) 0 11cqw,transparent 11.1cqw),radial-gradient(circle at 4% 96%,var(--ix-glow) 0 5cqw,transparent 5.1cqw)"
     },
     "imagery": {
       "crop": "circle",
