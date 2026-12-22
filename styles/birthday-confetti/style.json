@@ -241,7 +241,8 @@
           "sub",
           "caption"
         ],
-        "use": "The ask or thank-you, centred."
+        "use": "The ask or thank-you, centred.",
+        "centred": true
       }
     }
   },

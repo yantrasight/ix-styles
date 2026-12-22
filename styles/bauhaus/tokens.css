@@ -69,4 +69,4 @@
 .ix-style-bauhaus .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-bauhaus .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-bauhaus .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-bauhaus .ix-layout-image .ix-body{align-self:start}
 .ix-style-bauhaus .ix-layout-quote{padding-inline:14cqw}.ix-style-bauhaus .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
 .ix-style-bauhaus .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
-.ix-style-bauhaus .ix-layout-closing{text-align:center;justify-items:center}
+

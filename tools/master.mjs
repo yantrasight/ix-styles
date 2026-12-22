@@ -77,6 +77,9 @@ export function master(id, { ground, ink, accent, glow }, disp, extra = {}) {
   const voice = /fast|snappy|bouncy|punch|rhythm|confident|stepped/.test(tempo) ? 'bright and quick, short lines, energy on the key word' : /slow|calm|measured|gentle|drift|floaty/.test(tempo) ? 'warm and unhurried, low pitch, pauses before the point' : 'clear and friendly, mid pace';
   const components = { card: 'panel on the surface colour for one grouped point', tag: 'small outlined label in the accent', stat: 'one big number with a caption under it', callout: 'a line with an accent bar on its left', rule: 'thin accent line to separate parts', pill: 'rounded label in ink on the ground colour', ...(over.components || {}) };
   const rules = { do: c.signature || [], dont: [...(c.pitfalls || []), ...String(extra.avoid || '').split(';').map(x => x.trim().replace(/\.$/, '')).filter(Boolean)] };
+  // A style that bans centred text keeps its closing slide left-aligned too.
+  const noCentre = rules.dont.some(x => /centr|center/i.test(x));
+  layouts.closing = { ...layouts.closing, centred: !noCentre, use: noCentre ? 'The ask or thank-you, left-aligned like the rest.' : layouts.closing.use };
   const json = { version: 1, colors, type, grid, background, imagery, components, rules, sound: { music: c.sound || '', voice }, markup: 'On a slide: <section class="ix-style-ID"><div class="ix-layout-content"> with children .ix-kicker, .ix-title, .ix-sub, .ix-body, .ix-col, .ix-media, .ix-num, .ix-quote, .ix-cite, .ix-chart, .ix-caption. Sizes are cqw of the section, so they hold at any slide size.', layouts };
   return { json, css: css(id, json) };
 }
@@ -110,7 +113,7 @@ ${S} .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;pad
 ${S} .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}${S} .ix-layout-image .ix-media{grid-row:1/-1;height:100%}${S} .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}${S} .ix-layout-image .ix-body{align-self:start}
 ${S} .ix-layout-quote{padding-inline:14cqw}${S} .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
 ${S} .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
-${S} .ix-layout-closing{text-align:center;justify-items:center}
+${m.layouts.closing.centred ? `${S} .ix-layout-closing{text-align:center;justify-items:center}` : ''}
 `;
 }
 
