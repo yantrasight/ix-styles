@@ -1,0 +1,257 @@
+{
+  "id": "data-ledger",
+  "name": "Data Ledger",
+  "aka": [
+    "ledger",
+    "data-story",
+    "annual-report"
+  ],
+  "uses": [
+    "Investor update",
+    "Strategy review",
+    "Evidence-led talk"
+  ],
+  "fits": [],
+  "category": "present",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "light",
+    "data",
+    "serif",
+    "investor",
+    "charts"
+  ],
+  "summary": "Context draws in grey, the highlighted series draws in green, numbers count up.",
+  "palette": {
+    "ground": "#f7f4ec",
+    "ink": "#1b1f27",
+    "accent": "#0b6e4f",
+    "glow": null
+  },
+  "fonts": {
+    "display": "DM Serif Display",
+    "text": "IBM Plex Sans",
+    "license": "OFL, bundled in fonts/"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.3,0,.2,1)",
+    "tempo": "measured"
+  },
+  "avoid": "3D charts; more than one highlight colour.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "master": {
+    "version": 1,
+    "colors": {
+      "ground": "#f7f4ec",
+      "ink": "#1b1f27",
+      "muted": "#5d5f62",
+      "accent": "#0b6e4f",
+      "accentText": "#0b6e4f",
+      "onAccent": "#ffffff",
+      "surface": "#e8e5de",
+      "rule": "#c7c5c1",
+      "glow": "#0b6e4f",
+      "series": [
+        "#0b6e4f",
+        "#75aa96",
+        "#686a6c",
+        "#13473b"
+      ]
+    },
+    "type": {
+      "display": {
+        "family": "display",
+        "size": "7.4cqw",
+        "weight": 700,
+        "lineHeight": 1.02,
+        "tracking": "-.01em",
+        "case": "none"
+      },
+      "title": {
+        "family": "display",
+        "size": "4.6cqw",
+        "weight": 700,
+        "lineHeight": 1.08,
+        "tracking": "0",
+        "case": "none"
+      },
+      "sub": {
+        "family": "text",
+        "size": "2.1cqw",
+        "weight": 400,
+        "lineHeight": 1.35
+      },
+      "body": {
+        "family": "text",
+        "size": "1.75cqw",
+        "weight": 400,
+        "lineHeight": 1.45,
+        "measure": "42ch"
+      },
+      "caption": {
+        "family": "text",
+        "size": "1.1cqw",
+        "weight": 400,
+        "lineHeight": 1.4,
+        "color": "muted"
+      },
+      "kicker": {
+        "family": "text",
+        "size": "1.05cqw",
+        "weight": 600,
+        "tracking": ".22em",
+        "case": "uppercase",
+        "color": "accent"
+      },
+      "num": {
+        "family": "display",
+        "size": "12cqw",
+        "weight": 800,
+        "lineHeight": 0.9,
+        "color": "accent"
+      },
+      "quote": {
+        "family": "display",
+        "size": "4cqw",
+        "weight": 400,
+        "lineHeight": 1.2,
+        "style": "normal"
+      }
+    },
+    "grid": {
+      "margin": "6.2cqw",
+      "gutter": "2.6cqw",
+      "columns": 12,
+      "safe": "keep text 5% inside every edge",
+      "align": "left, top third for titles"
+    },
+    "background": {
+      "texture": "flat",
+      "css": "none"
+    },
+    "imagery": {
+      "crop": "rect",
+      "treatment": "natural",
+      "note": "Pictures fill their slot edge to edge; never put body text over a picture."
+    },
+    "components": {
+      "card": "panel on the surface colour for one grouped point",
+      "tag": "small outlined label in the accent",
+      "stat": "one big number with a caption under it",
+      "callout": "a line with an accent bar on its left",
+      "rule": "thin accent line to separate parts",
+      "pill": "rounded label in ink on the ground colour"
+    },
+    "rules": {
+      "do": [
+        "Highlight draw: grey history, then the green line draws and the key point is annotated.",
+        "Number count: the headline figure rolls up to its value.",
+        "Before and after: two bars slide to reveal the change."
+      ],
+      "dont": [
+        "More than one highlight colour.",
+        "3D or decorative charts.",
+        "Legends that make the eye travel: label directly.",
+        "3D charts",
+        "more than one highlight colour"
+      ]
+    },
+    "sound": {
+      "music": "Quiet and professional: a low pad, soft ticks as bars rise, a single clean tone on the key finding.",
+      "voice": "warm and unhurried, low pitch, pauses before the point"
+    },
+    "markup": "On a slide: <section class=\"ix-style-ID\"><div class=\"ix-layout-content\"> with children .ix-kicker, .ix-title, .ix-sub, .ix-body, .ix-col, .ix-media, .ix-num, .ix-quote, .ix-cite, .ix-chart, .ix-caption. Sizes are cqw of the section, so they hold at any slide size.",
+    "layouts": {
+      "title": {
+        "class": "ix-layout-title",
+        "slots": [
+          "kicker",
+          "title",
+          "sub",
+          "caption"
+        ],
+        "use": "Opening slide: one big title, one line under it."
+      },
+      "section": {
+        "class": "ix-layout-section",
+        "slots": [
+          "num",
+          "title",
+          "sub"
+        ],
+        "use": "Chapter break: a big number and the chapter name."
+      },
+      "content": {
+        "class": "ix-layout-content",
+        "slots": [
+          "kicker",
+          "title",
+          "body"
+        ],
+        "use": "One idea: a title and up to five short lines."
+      },
+      "two-column": {
+        "class": "ix-layout-two-column",
+        "slots": [
+          "kicker",
+          "title",
+          "col",
+          "col"
+        ],
+        "use": "Compare two things side by side."
+      },
+      "image": {
+        "class": "ix-layout-image",
+        "slots": [
+          "media",
+          "kicker",
+          "title",
+          "body"
+        ],
+        "use": "A picture with a short caption block beside it."
+      },
+      "quote": {
+        "class": "ix-layout-quote",
+        "slots": [
+          "quote",
+          "cite"
+        ],
+        "use": "One quote, large, with who said it."
+      },
+      "data": {
+        "class": "ix-layout-data",
+        "slots": [
+          "kicker",
+          "title",
+          "chart",
+          "caption"
+        ],
+        "use": "One chart and the one line that explains it."
+      },
+      "closing": {
+        "class": "ix-layout-closing",
+        "slots": [
+          "title",
+          "sub",
+          "caption"
+        ],
+        "use": "The ask or thank-you, centred.",
+        "centred": true
+      }
+    }
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  }
+}

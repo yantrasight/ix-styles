@@ -1,0 +1,268 @@
+{
+  "id": "jaali-lasercut",
+  "name": "Jaali Lasercut",
+  "aka": [
+    "jaali",
+    "laser-cut",
+    "lace"
+  ],
+  "uses": [
+    "Wedding card",
+    "Engagement",
+    "Reception"
+  ],
+  "fits": [
+    "identity"
+  ],
+  "category": "occasion",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "indian",
+    "wedding",
+    "lattice",
+    "elegant",
+    "2026"
+  ],
+  "summary": "The lattice reveals from the centre like light through a screen, names fade in.",
+  "palette": {
+    "ground": "#f7efe8",
+    "ink": "#4a1426",
+    "accent": "#c09a4e",
+    "glow": null
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "text": "Lato",
+    "license": "OFL, bundled in fonts/"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.25,.1,.25,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Lattice behind text; more than two colours.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "master": {
+    "version": 1,
+    "colors": {
+      "ground": "#f7efe8",
+      "ink": "#4a1426",
+      "muted": "#7e5660",
+      "accent": "#c09a4e",
+      "accentText": "#91643e",
+      "onAccent": "#111111",
+      "surface": "#ebe0da",
+      "rule": "#d1bfbd",
+      "glow": "#c09a4e",
+      "series": [
+        "#c09a4e",
+        "#d9c093",
+        "#87616a",
+        "#85573a"
+      ]
+    },
+    "type": {
+      "display": {
+        "family": "display",
+        "size": "7.4cqw",
+        "weight": 700,
+        "lineHeight": 1.02,
+        "tracking": "-.01em",
+        "case": "none"
+      },
+      "title": {
+        "family": "display",
+        "size": "4.6cqw",
+        "weight": 700,
+        "lineHeight": 1.08,
+        "tracking": "0",
+        "case": "none"
+      },
+      "sub": {
+        "family": "text",
+        "size": "2.1cqw",
+        "weight": 400,
+        "lineHeight": 1.35
+      },
+      "body": {
+        "family": "text",
+        "size": "1.75cqw",
+        "weight": 400,
+        "lineHeight": 1.45,
+        "measure": "42ch"
+      },
+      "caption": {
+        "family": "text",
+        "size": "1.1cqw",
+        "weight": 400,
+        "lineHeight": 1.4,
+        "color": "muted"
+      },
+      "kicker": {
+        "family": "text",
+        "size": "1.05cqw",
+        "weight": 600,
+        "tracking": ".22em",
+        "case": "uppercase",
+        "color": "accent"
+      },
+      "num": {
+        "family": "display",
+        "size": "12cqw",
+        "weight": 800,
+        "lineHeight": 0.9,
+        "color": "accent"
+      },
+      "quote": {
+        "family": "display",
+        "size": "4cqw",
+        "weight": 400,
+        "lineHeight": 1.2,
+        "style": "normal"
+      }
+    },
+    "grid": {
+      "margin": "6.2cqw",
+      "gutter": "2.6cqw",
+      "columns": 12,
+      "safe": "keep text 5% inside every edge",
+      "align": "left, top third for titles"
+    },
+    "background": {
+      "texture": "flat",
+      "css": "none"
+    },
+    "imagery": {
+      "crop": "rect",
+      "treatment": "natural",
+      "note": "Pictures fill their slot edge to edge; never put body text over a picture."
+    },
+    "components": {
+      "card": "panel on the surface colour for one grouped point",
+      "tag": "small outlined label in the accent",
+      "stat": "one big number with a caption under it",
+      "callout": "a line with an accent bar on its left",
+      "rule": "thin accent line to separate parts",
+      "pill": "rounded label in ink on the ground colour"
+    },
+    "rules": {
+      "do": [
+        "Lattice frame.",
+        "Arched centre window.",
+        "Light sweep across the screen."
+      ],
+      "dont": [
+        "Lattice behind text.",
+        "More than two colours.",
+        "Fast motion.",
+        "Lattice behind text",
+        "more than two colours"
+      ]
+    },
+    "sound": {
+      "music": "Santoor and sitar, soft.",
+      "voice": "warm and unhurried, low pitch, pauses before the point"
+    },
+    "markup": "On a slide: <section class=\"ix-style-ID\"><div class=\"ix-layout-content\"> with children .ix-kicker, .ix-title, .ix-sub, .ix-body, .ix-col, .ix-media, .ix-num, .ix-quote, .ix-cite, .ix-chart, .ix-caption. Sizes are cqw of the section, so they hold at any slide size.",
+    "layouts": {
+      "title": {
+        "class": "ix-layout-title",
+        "slots": [
+          "kicker",
+          "title",
+          "sub",
+          "caption"
+        ],
+        "use": "Opening slide: one big title, one line under it."
+      },
+      "section": {
+        "class": "ix-layout-section",
+        "slots": [
+          "num",
+          "title",
+          "sub"
+        ],
+        "use": "Chapter break: a big number and the chapter name."
+      },
+      "content": {
+        "class": "ix-layout-content",
+        "slots": [
+          "kicker",
+          "title",
+          "body"
+        ],
+        "use": "One idea: a title and up to five short lines."
+      },
+      "two-column": {
+        "class": "ix-layout-two-column",
+        "slots": [
+          "kicker",
+          "title",
+          "col",
+          "col"
+        ],
+        "use": "Compare two things side by side."
+      },
+      "image": {
+        "class": "ix-layout-image",
+        "slots": [
+          "media",
+          "kicker",
+          "title",
+          "body"
+        ],
+        "use": "A picture with a short caption block beside it."
+      },
+      "quote": {
+        "class": "ix-layout-quote",
+        "slots": [
+          "quote",
+          "cite"
+        ],
+        "use": "One quote, large, with who said it."
+      },
+      "data": {
+        "class": "ix-layout-data",
+        "slots": [
+          "kicker",
+          "title",
+          "chart",
+          "caption"
+        ],
+        "use": "One chart and the one line that explains it."
+      },
+      "closing": {
+        "class": "ix-layout-closing",
+        "slots": [
+          "title",
+          "sub",
+          "caption"
+        ],
+        "use": "The ask or thank-you, centred.",
+        "centred": true
+      }
+    }
+  },
+  "frame": {
+    "kind": "card",
+    "label": "Card 4:5",
+    "width": 1080,
+    "height": 1350,
+    "orientation": "portrait"
+  },
+  "variants": {
+    "identity": {
+      "kind": "business-card",
+      "label": "Business card 3.5 x 2 in",
+      "width": 1050,
+      "height": 600,
+      "orientation": "landscape"
+    }
+  }
+}

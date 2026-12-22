@@ -1,0 +1,72 @@
+.ix-style-museum-label{--ix-ground:#1b1b1b;--ix-ink:#ece7dd;--ix-accent:#b89c6a;--ix-glow:transparent;--ix-font-display:'EB Garamond',Garamond,Georgia,serif;--ix-font-text:'Work Sans','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-museum-label h1,.ix-style-museum-label h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-museum-label .ix-accent{color:var(--ix-accent)}
+.ix-style-museum-label .ix-enter{animation:ix-museum-label-enter 700ms var(--ix-ease) both}
+@keyframes ix-museum-label-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-museum-label .ix-enter{animation:none}}
+.ix-style-museum-label .ix-enter,.ix-style-museum-label .ix-pop,.ix-style-museum-label .ix-stamp,.ix-style-museum-label .ix-slam,.ix-style-museum-label .ix-slide,.ix-style-museum-label .ix-flip,.ix-style-museum-label .ix-snap,.ix-style-museum-label .ix-breathe,.ix-style-museum-label .ix-swell,.ix-style-museum-label .ix-drift,.ix-style-museum-label .ix-bloom,.ix-style-museum-label .ix-sway,.ix-style-museum-label .ix-push,.ix-style-museum-label .ix-bleed,.ix-style-museum-label .ix-nudge,.ix-style-museum-label .ix-progress,.ix-style-museum-label .ix-travel,.ix-style-museum-label .ix-shimmer,.ix-style-museum-label .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-museum-label .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-museum-label-draw 2880ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-late{animation-delay:1620ms}
+.ix-style-museum-label .ix-pop,.ix-style-museum-label .ix-stamp{animation:ix-museum-label-pop 1080ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-slam{animation:ix-museum-label-slam 630ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-slide{animation:ix-museum-label-slide 1440ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-flip{animation:ix-museum-label-flip 900ms steps(4) both}
+.ix-style-museum-label .ix-type{animation:ix-museum-label-type 900ms steps(6) both}
+.ix-style-museum-label .ix-snap{animation:ix-museum-label-pop 540ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-travel{animation:ix-museum-label-travel 4320ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-museum-label .ix-pulse,.ix-style-museum-label .ix-flicker{animation:ix-museum-label-flicker 5400ms ease-in-out infinite}
+.ix-style-museum-label .ix-blink{animation:ix-museum-label-blink 1s steps(2) infinite}
+.ix-style-museum-label .ix-breathe,.ix-style-museum-label .ix-swell{animation:ix-museum-label-breathe 10800ms ease-in-out infinite}
+.ix-style-museum-label .ix-drift,.ix-style-museum-label .ix-bloom{animation:ix-museum-label-drift 25200ms ease-in-out infinite alternate}
+.ix-style-museum-label .ix-sway{animation:ix-museum-label-sway 9000ms ease-in-out infinite alternate}
+.ix-style-museum-label .ix-push{animation:ix-museum-label-push 21600ms linear both}
+.ix-style-museum-label .ix-bleed{animation:ix-museum-label-bleed 4320ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-museum-label .ix-shimmer{animation:ix-museum-label-shimmer 7200ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-museum-label .ix-scan{animation:ix-museum-label-scan 10800ms linear infinite}
+.ix-style-museum-label .ix-flow{animation:ix-museum-label-flow 2160ms linear infinite}
+.ix-style-museum-label .ix-nudge{animation:ix-museum-label-nudge 2880ms ease-in-out infinite alternate}
+.ix-style-museum-label .ix-progress{transform-origin:left;animation:ix-museum-label-grow 12s linear infinite}
+@keyframes ix-museum-label-draw{to{stroke-dashoffset:0}}
+@keyframes ix-museum-label-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-museum-label-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-museum-label-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-museum-label-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-museum-label-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-museum-label-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-museum-label-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-museum-label-blink{50%{opacity:0}}
+@keyframes ix-museum-label-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-museum-label-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-museum-label-sway{to{transform:translateY(6px)}}
+@keyframes ix-museum-label-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-museum-label-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-museum-label-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-museum-label-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-museum-label-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-museum-label-nudge{to{transform:translateX(18px)}}
+@keyframes ix-museum-label-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-museum-label svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-museum-label{--ix-muted:#adaaa3;--ix-accent-text:#b89c6a;--ix-on-accent:#111111;--ix-surface:#2a2929;--ix-rule:#494846;--ix-series-1:#b89c6a;--ix-series-2:#716246;--ix-series-3:#a3a099;--ix-series-4:#d2c2a4;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-museum-label .ix-layout-title,.ix-style-museum-label .ix-layout-section,.ix-style-museum-label .ix-layout-content,.ix-style-museum-label .ix-layout-two-column,.ix-style-museum-label .ix-layout-image,.ix-style-museum-label .ix-layout-quote,.ix-style-museum-label .ix-layout-data,.ix-style-museum-label .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-museum-label .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-museum-label .ix-layout-title .ix-title,.ix-style-museum-label .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-museum-label .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-museum-label .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-museum-label .ix-body{max-width:42ch}.ix-style-museum-label .ix-body li{margin:.35em 0}
+.ix-style-museum-label .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-museum-label .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-museum-label .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-museum-label .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-museum-label .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-museum-label .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-museum-label .ix-media>img,.ix-style-museum-label .ix-media>svg,.ix-style-museum-label .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-museum-label .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-museum-label .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-museum-label .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-museum-label .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-museum-label .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-museum-label .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-museum-label .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-museum-label .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-museum-label .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-museum-label .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-museum-label .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-museum-label .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-museum-label .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-museum-label .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-museum-label .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-museum-label .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-museum-label .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-museum-label .ix-layout-image .ix-body{align-self:start}
+.ix-style-museum-label .ix-layout-quote{padding-inline:14cqw}.ix-style-museum-label .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-museum-label .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-museum-label .ix-layout-closing{text-align:center;justify-items:center}

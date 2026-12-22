@@ -1,0 +1,72 @@
+.ix-style-bollywood-poster{--ix-ground:#1a0b05;--ix-ink:#ffe9c2;--ix-accent:#ff2d55;--ix-glow:#ffb000;--ix-font-display:'Abril Fatface',Didot,Georgia,serif;--ix-font-text:'Hind','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.2,.9,.3,1.2);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-bollywood-poster h1,.ix-style-bollywood-poster h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-bollywood-poster .ix-accent{color:var(--ix-accent)}
+.ix-style-bollywood-poster .ix-enter{animation:ix-bollywood-poster-enter 700ms var(--ix-ease) both}
+@keyframes ix-bollywood-poster-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-bollywood-poster .ix-enter{animation:none}}
+.ix-style-bollywood-poster .ix-enter,.ix-style-bollywood-poster .ix-pop,.ix-style-bollywood-poster .ix-stamp,.ix-style-bollywood-poster .ix-slam,.ix-style-bollywood-poster .ix-slide,.ix-style-bollywood-poster .ix-flip,.ix-style-bollywood-poster .ix-snap,.ix-style-bollywood-poster .ix-breathe,.ix-style-bollywood-poster .ix-swell,.ix-style-bollywood-poster .ix-drift,.ix-style-bollywood-poster .ix-bloom,.ix-style-bollywood-poster .ix-sway,.ix-style-bollywood-poster .ix-push,.ix-style-bollywood-poster .ix-bleed,.ix-style-bollywood-poster .ix-nudge,.ix-style-bollywood-poster .ix-progress,.ix-style-bollywood-poster .ix-travel,.ix-style-bollywood-poster .ix-shimmer,.ix-style-bollywood-poster .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-bollywood-poster .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-bollywood-poster-draw 1600ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-late{animation-delay:900ms}
+.ix-style-bollywood-poster .ix-pop,.ix-style-bollywood-poster .ix-stamp{animation:ix-bollywood-poster-pop 600ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-slam{animation:ix-bollywood-poster-slam 350ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-slide{animation:ix-bollywood-poster-slide 800ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-flip{animation:ix-bollywood-poster-flip 500ms steps(4) both}
+.ix-style-bollywood-poster .ix-type{animation:ix-bollywood-poster-type 500ms steps(6) both}
+.ix-style-bollywood-poster .ix-snap{animation:ix-bollywood-poster-pop 300ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-travel{animation:ix-bollywood-poster-travel 2400ms cubic-bezier(.2,.9,.3,1.2) infinite}
+.ix-style-bollywood-poster .ix-pulse,.ix-style-bollywood-poster .ix-flicker{animation:ix-bollywood-poster-flicker 3000ms ease-in-out infinite}
+.ix-style-bollywood-poster .ix-blink{animation:ix-bollywood-poster-blink 1s steps(2) infinite}
+.ix-style-bollywood-poster .ix-breathe,.ix-style-bollywood-poster .ix-swell{animation:ix-bollywood-poster-breathe 6000ms ease-in-out infinite}
+.ix-style-bollywood-poster .ix-drift,.ix-style-bollywood-poster .ix-bloom{animation:ix-bollywood-poster-drift 14000ms ease-in-out infinite alternate}
+.ix-style-bollywood-poster .ix-sway{animation:ix-bollywood-poster-sway 5000ms ease-in-out infinite alternate}
+.ix-style-bollywood-poster .ix-push{animation:ix-bollywood-poster-push 12000ms linear both}
+.ix-style-bollywood-poster .ix-bleed{animation:ix-bollywood-poster-bleed 2400ms cubic-bezier(.2,.9,.3,1.2) both}
+.ix-style-bollywood-poster .ix-shimmer{animation:ix-bollywood-poster-shimmer 4000ms cubic-bezier(.2,.9,.3,1.2) infinite}
+.ix-style-bollywood-poster .ix-scan{animation:ix-bollywood-poster-scan 6000ms linear infinite}
+.ix-style-bollywood-poster .ix-flow{animation:ix-bollywood-poster-flow 1200ms linear infinite}
+.ix-style-bollywood-poster .ix-nudge{animation:ix-bollywood-poster-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-bollywood-poster .ix-progress{transform-origin:left;animation:ix-bollywood-poster-grow 12s linear infinite}
+@keyframes ix-bollywood-poster-draw{to{stroke-dashoffset:0}}
+@keyframes ix-bollywood-poster-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-bollywood-poster-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-bollywood-poster-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-bollywood-poster-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-bollywood-poster-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-bollywood-poster-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-bollywood-poster-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-bollywood-poster-blink{50%{opacity:0}}
+@keyframes ix-bollywood-poster-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-bollywood-poster-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-bollywood-poster-sway{to{transform:translateY(6px)}}
+@keyframes ix-bollywood-poster-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-bollywood-poster-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-bollywood-poster-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-bollywood-poster-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-bollywood-poster-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-bollywood-poster-nudge{to{transform:translateX(18px)}}
+@keyframes ix-bollywood-poster-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-bollywood-poster svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-bollywood-poster{--ix-muted:#baa689;--ix-accent-text:#ff2d55;--ix-on-accent:#1a0b05;--ix-surface:#2a1b12;--ix-rule:#4c3c2f;--ix-series-1:#ff2d55;--ix-series-2:#ffb000;--ix-series-3:#af9b80;--ix-series-4:#ff8b8c;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-bollywood-poster .ix-layout-title,.ix-style-bollywood-poster .ix-layout-section,.ix-style-bollywood-poster .ix-layout-content,.ix-style-bollywood-poster .ix-layout-two-column,.ix-style-bollywood-poster .ix-layout-image,.ix-style-bollywood-poster .ix-layout-quote,.ix-style-bollywood-poster .ix-layout-data,.ix-style-bollywood-poster .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-bollywood-poster .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-bollywood-poster .ix-layout-title .ix-title,.ix-style-bollywood-poster .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-bollywood-poster .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-bollywood-poster .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-bollywood-poster .ix-body{max-width:42ch}.ix-style-bollywood-poster .ix-body li{margin:.35em 0}
+.ix-style-bollywood-poster .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-bollywood-poster .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-bollywood-poster .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-bollywood-poster .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-bollywood-poster .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-bollywood-poster .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-bollywood-poster .ix-media>img,.ix-style-bollywood-poster .ix-media>svg,.ix-style-bollywood-poster .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-bollywood-poster .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-bollywood-poster .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-bollywood-poster .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-bollywood-poster .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-bollywood-poster .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-bollywood-poster .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-bollywood-poster .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-bollywood-poster .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-bollywood-poster .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-bollywood-poster .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-bollywood-poster .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-bollywood-poster .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-bollywood-poster .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-bollywood-poster .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-bollywood-poster .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-bollywood-poster .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-bollywood-poster .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-bollywood-poster .ix-layout-image .ix-body{align-self:start}
+.ix-style-bollywood-poster .ix-layout-quote{padding-inline:14cqw}.ix-style-bollywood-poster .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-bollywood-poster .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-bollywood-poster .ix-layout-closing{text-align:center;justify-items:center}

@@ -1,0 +1,72 @@
+.ix-style-talking-resume{--ix-ground:#0b0d12;--ix-ink:#f3ead8;--ix-accent:#ff6a4d;--ix-glow:transparent;--ix-font-display:'Poppins','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Poppins','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.22,1,.36,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-talking-resume h1,.ix-style-talking-resume h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-talking-resume .ix-accent{color:var(--ix-accent)}
+.ix-style-talking-resume .ix-enter{animation:ix-talking-resume-enter 700ms var(--ix-ease) both}
+@keyframes ix-talking-resume-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-talking-resume .ix-enter{animation:none}}
+.ix-style-talking-resume .ix-enter,.ix-style-talking-resume .ix-pop,.ix-style-talking-resume .ix-stamp,.ix-style-talking-resume .ix-slam,.ix-style-talking-resume .ix-slide,.ix-style-talking-resume .ix-flip,.ix-style-talking-resume .ix-snap,.ix-style-talking-resume .ix-breathe,.ix-style-talking-resume .ix-swell,.ix-style-talking-resume .ix-drift,.ix-style-talking-resume .ix-bloom,.ix-style-talking-resume .ix-sway,.ix-style-talking-resume .ix-push,.ix-style-talking-resume .ix-bleed,.ix-style-talking-resume .ix-nudge,.ix-style-talking-resume .ix-progress,.ix-style-talking-resume .ix-travel,.ix-style-talking-resume .ix-shimmer,.ix-style-talking-resume .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-talking-resume .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-talking-resume-draw 1920ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-talking-resume .ix-late{animation-delay:1080ms}
+.ix-style-talking-resume .ix-pop,.ix-style-talking-resume .ix-stamp{animation:ix-talking-resume-pop 720ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-talking-resume .ix-slam{animation:ix-talking-resume-slam 420ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-talking-resume .ix-slide{animation:ix-talking-resume-slide 960ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-talking-resume .ix-flip{animation:ix-talking-resume-flip 600ms steps(4) both}
+.ix-style-talking-resume .ix-type{animation:ix-talking-resume-type 600ms steps(6) both}
+.ix-style-talking-resume .ix-snap{animation:ix-talking-resume-pop 360ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-talking-resume .ix-travel{animation:ix-talking-resume-travel 2880ms cubic-bezier(.22,1,.36,1) infinite}
+.ix-style-talking-resume .ix-pulse,.ix-style-talking-resume .ix-flicker{animation:ix-talking-resume-flicker 3600ms ease-in-out infinite}
+.ix-style-talking-resume .ix-blink{animation:ix-talking-resume-blink 1s steps(2) infinite}
+.ix-style-talking-resume .ix-breathe,.ix-style-talking-resume .ix-swell{animation:ix-talking-resume-breathe 7200ms ease-in-out infinite}
+.ix-style-talking-resume .ix-drift,.ix-style-talking-resume .ix-bloom{animation:ix-talking-resume-drift 16800ms ease-in-out infinite alternate}
+.ix-style-talking-resume .ix-sway{animation:ix-talking-resume-sway 6000ms ease-in-out infinite alternate}
+.ix-style-talking-resume .ix-push{animation:ix-talking-resume-push 14400ms linear both}
+.ix-style-talking-resume .ix-bleed{animation:ix-talking-resume-bleed 2880ms cubic-bezier(.22,1,.36,1) both}
+.ix-style-talking-resume .ix-shimmer{animation:ix-talking-resume-shimmer 4800ms cubic-bezier(.22,1,.36,1) infinite}
+.ix-style-talking-resume .ix-scan{animation:ix-talking-resume-scan 7200ms linear infinite}
+.ix-style-talking-resume .ix-flow{animation:ix-talking-resume-flow 1440ms linear infinite}
+.ix-style-talking-resume .ix-nudge{animation:ix-talking-resume-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-talking-resume .ix-progress{transform-origin:left;animation:ix-talking-resume-grow 12s linear infinite}
+@keyframes ix-talking-resume-draw{to{stroke-dashoffset:0}}
+@keyframes ix-talking-resume-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-talking-resume-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-talking-resume-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-talking-resume-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-talking-resume-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-talking-resume-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-talking-resume-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-talking-resume-blink{50%{opacity:0}}
+@keyframes ix-talking-resume-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-talking-resume-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-talking-resume-sway{to{transform:translateY(6px)}}
+@keyframes ix-talking-resume-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-talking-resume-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-talking-resume-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-talking-resume-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-talking-resume-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-talking-resume-nudge{to{transform:translateX(18px)}}
+@keyframes ix-talking-resume-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-talking-resume svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-talking-resume{--ix-muted:#ada89d;--ix-accent-text:#ff6a4d;--ix-on-accent:#0b0d12;--ix-surface:#1b1c20;--ix-rule:#3e3e3e;--ix-series-1:#ff6a4d;--ix-series-2:#914032;--ix-series-3:#a29d93;--ix-series-4:#f9aa93;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-talking-resume .ix-layout-title,.ix-style-talking-resume .ix-layout-section,.ix-style-talking-resume .ix-layout-content,.ix-style-talking-resume .ix-layout-two-column,.ix-style-talking-resume .ix-layout-image,.ix-style-talking-resume .ix-layout-quote,.ix-style-talking-resume .ix-layout-data,.ix-style-talking-resume .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-talking-resume .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-talking-resume .ix-layout-title .ix-title,.ix-style-talking-resume .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-talking-resume .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-talking-resume .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-talking-resume .ix-body{max-width:42ch}.ix-style-talking-resume .ix-body li{margin:.35em 0}
+.ix-style-talking-resume .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-talking-resume .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-talking-resume .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-talking-resume .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-talking-resume .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-talking-resume .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-talking-resume .ix-media>img,.ix-style-talking-resume .ix-media>svg,.ix-style-talking-resume .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-talking-resume .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-talking-resume .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-talking-resume .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-talking-resume .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-talking-resume .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-talking-resume .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-talking-resume .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-talking-resume .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-talking-resume .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-talking-resume .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-talking-resume .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-talking-resume .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-talking-resume .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-talking-resume .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-talking-resume .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-talking-resume .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-talking-resume .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-talking-resume .ix-layout-image .ix-body{align-self:start}
+.ix-style-talking-resume .ix-layout-quote{padding-inline:14cqw}.ix-style-talking-resume .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-talking-resume .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-talking-resume .ix-layout-closing{text-align:center;justify-items:center}

@@ -1,0 +1,72 @@
+.ix-style-neon-terminal{--ix-ground:#05070a;--ix-ink:#c9f4d0;--ix-accent:#39ff88;--ix-glow:#0f5132;--ix-font-display:'JetBrains Mono',Consolas,'SF Mono',monospace;--ix-font-text:'JetBrains Mono',Consolas,'SF Mono',monospace;--ix-ease:cubic-bezier(.45,0,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-neon-terminal h1,.ix-style-neon-terminal h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-neon-terminal .ix-accent{color:var(--ix-accent)}
+.ix-style-neon-terminal .ix-enter{animation:ix-neon-terminal-enter 700ms var(--ix-ease) both}
+@keyframes ix-neon-terminal-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-neon-terminal .ix-enter{animation:none}}
+.ix-style-neon-terminal .ix-enter,.ix-style-neon-terminal .ix-pop,.ix-style-neon-terminal .ix-stamp,.ix-style-neon-terminal .ix-slam,.ix-style-neon-terminal .ix-slide,.ix-style-neon-terminal .ix-flip,.ix-style-neon-terminal .ix-snap,.ix-style-neon-terminal .ix-breathe,.ix-style-neon-terminal .ix-swell,.ix-style-neon-terminal .ix-drift,.ix-style-neon-terminal .ix-bloom,.ix-style-neon-terminal .ix-sway,.ix-style-neon-terminal .ix-push,.ix-style-neon-terminal .ix-bleed,.ix-style-neon-terminal .ix-nudge,.ix-style-neon-terminal .ix-progress,.ix-style-neon-terminal .ix-travel,.ix-style-neon-terminal .ix-shimmer,.ix-style-neon-terminal .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-neon-terminal .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-neon-terminal-draw 1280ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-late{animation-delay:720ms}
+.ix-style-neon-terminal .ix-pop,.ix-style-neon-terminal .ix-stamp{animation:ix-neon-terminal-pop 480ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-slam{animation:ix-neon-terminal-slam 280ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-slide{animation:ix-neon-terminal-slide 640ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-flip{animation:ix-neon-terminal-flip 400ms steps(4) both}
+.ix-style-neon-terminal .ix-type{animation:ix-neon-terminal-type 400ms steps(6) both}
+.ix-style-neon-terminal .ix-snap{animation:ix-neon-terminal-pop 240ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-travel{animation:ix-neon-terminal-travel 1920ms cubic-bezier(.45,0,.25,1) infinite}
+.ix-style-neon-terminal .ix-pulse,.ix-style-neon-terminal .ix-flicker{animation:ix-neon-terminal-flicker 2400ms ease-in-out infinite}
+.ix-style-neon-terminal .ix-blink{animation:ix-neon-terminal-blink 1s steps(2) infinite}
+.ix-style-neon-terminal .ix-breathe,.ix-style-neon-terminal .ix-swell{animation:ix-neon-terminal-breathe 4800ms ease-in-out infinite}
+.ix-style-neon-terminal .ix-drift,.ix-style-neon-terminal .ix-bloom{animation:ix-neon-terminal-drift 11200ms ease-in-out infinite alternate}
+.ix-style-neon-terminal .ix-sway{animation:ix-neon-terminal-sway 4000ms ease-in-out infinite alternate}
+.ix-style-neon-terminal .ix-push{animation:ix-neon-terminal-push 9600ms linear both}
+.ix-style-neon-terminal .ix-bleed{animation:ix-neon-terminal-bleed 1920ms cubic-bezier(.45,0,.25,1) both}
+.ix-style-neon-terminal .ix-shimmer{animation:ix-neon-terminal-shimmer 3200ms cubic-bezier(.45,0,.25,1) infinite}
+.ix-style-neon-terminal .ix-scan{animation:ix-neon-terminal-scan 4800ms linear infinite}
+.ix-style-neon-terminal .ix-flow{animation:ix-neon-terminal-flow 960ms linear infinite}
+.ix-style-neon-terminal .ix-nudge{animation:ix-neon-terminal-nudge 1280ms ease-in-out infinite alternate}
+.ix-style-neon-terminal .ix-progress{transform-origin:left;animation:ix-neon-terminal-grow 12s linear infinite}
+@keyframes ix-neon-terminal-draw{to{stroke-dashoffset:0}}
+@keyframes ix-neon-terminal-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-neon-terminal-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-neon-terminal-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-neon-terminal-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-neon-terminal-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-neon-terminal-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-neon-terminal-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-neon-terminal-blink{50%{opacity:0}}
+@keyframes ix-neon-terminal-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-neon-terminal-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-neon-terminal-sway{to{transform:translateY(6px)}}
+@keyframes ix-neon-terminal-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-neon-terminal-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-neon-terminal-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-neon-terminal-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-neon-terminal-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-neon-terminal-nudge{to{transform:translateX(18px)}}
+@keyframes ix-neon-terminal-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-neon-terminal svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-neon-terminal{--ix-muted:#8ead95;--ix-accent-text:#39ff88;--ix-on-accent:#05070a;--ix-surface:#131818;--ix-rule:#303b36;--ix-series-1:#39ff88;--ix-series-2:#0f5132;--ix-series-3:#84a18b;--ix-series-4:#81faac;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-neon-terminal .ix-layout-title,.ix-style-neon-terminal .ix-layout-section,.ix-style-neon-terminal .ix-layout-content,.ix-style-neon-terminal .ix-layout-two-column,.ix-style-neon-terminal .ix-layout-image,.ix-style-neon-terminal .ix-layout-quote,.ix-style-neon-terminal .ix-layout-data,.ix-style-neon-terminal .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-neon-terminal .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-neon-terminal .ix-layout-title .ix-title,.ix-style-neon-terminal .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-neon-terminal .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-neon-terminal .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-neon-terminal .ix-body{max-width:42ch}.ix-style-neon-terminal .ix-body li{margin:.35em 0}
+.ix-style-neon-terminal .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-neon-terminal .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-neon-terminal .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-neon-terminal .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-neon-terminal .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-neon-terminal .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-neon-terminal .ix-media>img,.ix-style-neon-terminal .ix-media>svg,.ix-style-neon-terminal .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-neon-terminal .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-neon-terminal .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-neon-terminal .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-neon-terminal .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-neon-terminal .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-neon-terminal .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-neon-terminal .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-neon-terminal .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-neon-terminal .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-neon-terminal .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-neon-terminal .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-neon-terminal .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-neon-terminal .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-neon-terminal .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-neon-terminal .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-neon-terminal .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-neon-terminal .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-neon-terminal .ix-layout-image .ix-body{align-self:start}
+.ix-style-neon-terminal .ix-layout-quote{padding-inline:14cqw}.ix-style-neon-terminal .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-neon-terminal .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-neon-terminal .ix-layout-closing{text-align:center;justify-items:center}

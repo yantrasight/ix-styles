@@ -1,0 +1,73 @@
+.ix-style-folio-parchment{--ix-ground:#e9dcc3;--ix-ink:#2a2019;--ix-accent:#a8372b;--ix-glow:#b08a45;--ix-font-display:'Bodoni Moda',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-folio-parchment h1,.ix-style-folio-parchment h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-folio-parchment .ix-accent{color:var(--ix-accent)}
+.ix-style-folio-parchment .ix-enter{animation:ix-folio-parchment-enter 700ms var(--ix-ease) both}
+@keyframes ix-folio-parchment-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-folio-parchment .ix-enter{animation:none}}
+.ix-style-folio-parchment .ix-enter,.ix-style-folio-parchment .ix-pop,.ix-style-folio-parchment .ix-stamp,.ix-style-folio-parchment .ix-slam,.ix-style-folio-parchment .ix-slide,.ix-style-folio-parchment .ix-flip,.ix-style-folio-parchment .ix-snap,.ix-style-folio-parchment .ix-breathe,.ix-style-folio-parchment .ix-swell,.ix-style-folio-parchment .ix-drift,.ix-style-folio-parchment .ix-bloom,.ix-style-folio-parchment .ix-sway,.ix-style-folio-parchment .ix-push,.ix-style-folio-parchment .ix-bleed,.ix-style-folio-parchment .ix-nudge,.ix-style-folio-parchment .ix-progress,.ix-style-folio-parchment .ix-travel,.ix-style-folio-parchment .ix-shimmer,.ix-style-folio-parchment .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-folio-parchment .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-folio-parchment-draw 2400ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-folio-parchment .ix-late{animation-delay:1350ms}
+.ix-style-folio-parchment .ix-pop,.ix-style-folio-parchment .ix-stamp{animation:ix-folio-parchment-pop 900ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-folio-parchment .ix-slam{animation:ix-folio-parchment-slam 525ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-folio-parchment .ix-slide{animation:ix-folio-parchment-slide 1200ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-folio-parchment .ix-flip{animation:ix-folio-parchment-flip 750ms steps(4) both}
+.ix-style-folio-parchment .ix-type{animation:ix-folio-parchment-type 750ms steps(6) both}
+.ix-style-folio-parchment .ix-snap{animation:ix-folio-parchment-pop 450ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-folio-parchment .ix-travel{animation:ix-folio-parchment-travel 3600ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-folio-parchment .ix-pulse,.ix-style-folio-parchment .ix-flicker{animation:ix-folio-parchment-flicker 4500ms ease-in-out infinite}
+.ix-style-folio-parchment .ix-blink{animation:ix-folio-parchment-blink 1s steps(2) infinite}
+.ix-style-folio-parchment .ix-breathe,.ix-style-folio-parchment .ix-swell{animation:ix-folio-parchment-breathe 9000ms ease-in-out infinite}
+.ix-style-folio-parchment .ix-drift,.ix-style-folio-parchment .ix-bloom{animation:ix-folio-parchment-drift 21000ms ease-in-out infinite alternate}
+.ix-style-folio-parchment .ix-sway{animation:ix-folio-parchment-sway 7500ms ease-in-out infinite alternate}
+.ix-style-folio-parchment .ix-push{animation:ix-folio-parchment-push 18000ms linear both}
+.ix-style-folio-parchment .ix-bleed{animation:ix-folio-parchment-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-folio-parchment .ix-shimmer{animation:ix-folio-parchment-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-folio-parchment .ix-scan{animation:ix-folio-parchment-scan 9000ms linear infinite}
+.ix-style-folio-parchment .ix-flow{animation:ix-folio-parchment-flow 1800ms linear infinite}
+.ix-style-folio-parchment .ix-nudge{animation:ix-folio-parchment-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-folio-parchment .ix-progress{transform-origin:left;animation:ix-folio-parchment-grow 12s linear infinite}
+@keyframes ix-folio-parchment-draw{to{stroke-dashoffset:0}}
+@keyframes ix-folio-parchment-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-folio-parchment-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-folio-parchment-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-folio-parchment-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-folio-parchment-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-folio-parchment-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-folio-parchment-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-folio-parchment-blink{50%{opacity:0}}
+@keyframes ix-folio-parchment-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-folio-parchment-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-folio-parchment-sway{to{transform:translateY(6px)}}
+@keyframes ix-folio-parchment-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-folio-parchment-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-folio-parchment-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-folio-parchment-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-folio-parchment-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-folio-parchment-nudge{to{transform:translateX(18px)}}
+@keyframes ix-folio-parchment-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-folio-parchment svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-folio-parchment{--ix-muted:#63584c;--ix-accent-text:#a8372b;--ix-on-accent:#ffffff;--ix-surface:#dccfb7;--ix-rule:#bfb39e;--ix-series-1:#a8372b;--ix-series-2:#b08a45;--ix-series-3:#6d6255;--ix-series-4:#692c22;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-folio-parchment.ix-bg,.ix-style-folio-parchment .ix-layout-title,.ix-style-folio-parchment .ix-layout-section,.ix-style-folio-parchment .ix-layout-content,.ix-style-folio-parchment .ix-layout-two-column,.ix-style-folio-parchment .ix-layout-image,.ix-style-folio-parchment .ix-layout-quote,.ix-style-folio-parchment .ix-layout-data,.ix-style-folio-parchment .ix-layout-closing{background:radial-gradient(ellipse at 50% 45%,rgba(255,250,235,.5),transparent 60%),radial-gradient(ellipse at 50% 50%,transparent 62%,rgba(90,60,30,.22)),var(--ix-ground)}
+.ix-style-folio-parchment .ix-layout-title,.ix-style-folio-parchment .ix-layout-section,.ix-style-folio-parchment .ix-layout-content,.ix-style-folio-parchment .ix-layout-two-column,.ix-style-folio-parchment .ix-layout-image,.ix-style-folio-parchment .ix-layout-quote,.ix-style-folio-parchment .ix-layout-data,.ix-style-folio-parchment .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-folio-parchment .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:400;line-height:1.08;letter-spacing:.06em;text-transform:uppercase;font-style:normal;color:inherit;margin:0}
+.ix-style-folio-parchment .ix-layout-title .ix-title,.ix-style-folio-parchment .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:.02em}
+.ix-style-folio-parchment .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-folio-parchment .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-folio-parchment .ix-body{max-width:42ch}.ix-style-folio-parchment .ix-body li{margin:.35em 0}
+.ix-style-folio-parchment .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-folio-parchment .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-folio-parchment .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:400;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-folio-parchment .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-folio-parchment .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-folio-parchment .ix-media{min-height:0;overflow:hidden;clip-path:polygon(0 2%,8% 0,19% 3%,33% 0,47% 2%,61% 0,74% 3%,88% 0,100% 2%,98% 18%,100% 37%,97% 55%,100% 74%,98% 100%,82% 97%,66% 100%,50% 97%,34% 100%,18% 97%,3% 100%,0 82%,2% 63%,0 44%,3% 25%)}.ix-style-folio-parchment .ix-media>img,.ix-style-folio-parchment .ix-media>svg,.ix-style-folio-parchment .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.8) contrast(.95)}
+.ix-style-folio-parchment .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-folio-parchment .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-folio-parchment .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-folio-parchment .ix-stat{font:400 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-folio-parchment .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-folio-parchment .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-folio-parchment .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-folio-parchment .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-folio-parchment .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-folio-parchment .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-folio-parchment .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-folio-parchment .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-folio-parchment .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-folio-parchment .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-folio-parchment .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-folio-parchment .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-folio-parchment .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-folio-parchment .ix-layout-image .ix-body{align-self:start}
+.ix-style-folio-parchment .ix-layout-quote{padding-inline:14cqw}.ix-style-folio-parchment .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-folio-parchment .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-folio-parchment .ix-layout-closing{text-align:center;justify-items:center}

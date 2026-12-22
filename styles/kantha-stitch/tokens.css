@@ -1,0 +1,72 @@
+.ix-style-kantha-stitch{--ix-ground:#f3ede2;--ix-ink:#26305c;--ix-accent:#e0644f;--ix-glow:#d9a23a;--ix-font-display:Lora,Georgia,serif;--ix-font-text:'Nunito','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.34,1.2,.64,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-kantha-stitch h1,.ix-style-kantha-stitch h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-kantha-stitch .ix-accent{color:var(--ix-accent)}
+.ix-style-kantha-stitch .ix-enter{animation:ix-kantha-stitch-enter 700ms var(--ix-ease) both}
+@keyframes ix-kantha-stitch-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-kantha-stitch .ix-enter{animation:none}}
+.ix-style-kantha-stitch .ix-enter,.ix-style-kantha-stitch .ix-pop,.ix-style-kantha-stitch .ix-stamp,.ix-style-kantha-stitch .ix-slam,.ix-style-kantha-stitch .ix-slide,.ix-style-kantha-stitch .ix-flip,.ix-style-kantha-stitch .ix-snap,.ix-style-kantha-stitch .ix-breathe,.ix-style-kantha-stitch .ix-swell,.ix-style-kantha-stitch .ix-drift,.ix-style-kantha-stitch .ix-bloom,.ix-style-kantha-stitch .ix-sway,.ix-style-kantha-stitch .ix-push,.ix-style-kantha-stitch .ix-bleed,.ix-style-kantha-stitch .ix-nudge,.ix-style-kantha-stitch .ix-progress,.ix-style-kantha-stitch .ix-travel,.ix-style-kantha-stitch .ix-shimmer,.ix-style-kantha-stitch .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-kantha-stitch .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-kantha-stitch-draw 1760ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-late{animation-delay:990ms}
+.ix-style-kantha-stitch .ix-pop,.ix-style-kantha-stitch .ix-stamp{animation:ix-kantha-stitch-pop 660ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-slam{animation:ix-kantha-stitch-slam 385ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-slide{animation:ix-kantha-stitch-slide 880ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-flip{animation:ix-kantha-stitch-flip 550ms steps(4) both}
+.ix-style-kantha-stitch .ix-type{animation:ix-kantha-stitch-type 550ms steps(6) both}
+.ix-style-kantha-stitch .ix-snap{animation:ix-kantha-stitch-pop 330ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-travel{animation:ix-kantha-stitch-travel 2640ms cubic-bezier(.34,1.2,.64,1) infinite}
+.ix-style-kantha-stitch .ix-pulse,.ix-style-kantha-stitch .ix-flicker{animation:ix-kantha-stitch-flicker 3300ms ease-in-out infinite}
+.ix-style-kantha-stitch .ix-blink{animation:ix-kantha-stitch-blink 1s steps(2) infinite}
+.ix-style-kantha-stitch .ix-breathe,.ix-style-kantha-stitch .ix-swell{animation:ix-kantha-stitch-breathe 6600ms ease-in-out infinite}
+.ix-style-kantha-stitch .ix-drift,.ix-style-kantha-stitch .ix-bloom{animation:ix-kantha-stitch-drift 15400ms ease-in-out infinite alternate}
+.ix-style-kantha-stitch .ix-sway{animation:ix-kantha-stitch-sway 5500ms ease-in-out infinite alternate}
+.ix-style-kantha-stitch .ix-push{animation:ix-kantha-stitch-push 13200ms linear both}
+.ix-style-kantha-stitch .ix-bleed{animation:ix-kantha-stitch-bleed 2640ms cubic-bezier(.34,1.2,.64,1) both}
+.ix-style-kantha-stitch .ix-shimmer{animation:ix-kantha-stitch-shimmer 4400ms cubic-bezier(.34,1.2,.64,1) infinite}
+.ix-style-kantha-stitch .ix-scan{animation:ix-kantha-stitch-scan 6600ms linear infinite}
+.ix-style-kantha-stitch .ix-flow{animation:ix-kantha-stitch-flow 1320ms linear infinite}
+.ix-style-kantha-stitch .ix-nudge{animation:ix-kantha-stitch-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-kantha-stitch .ix-progress{transform-origin:left;animation:ix-kantha-stitch-grow 12s linear infinite}
+@keyframes ix-kantha-stitch-draw{to{stroke-dashoffset:0}}
+@keyframes ix-kantha-stitch-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-kantha-stitch-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-kantha-stitch-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-kantha-stitch-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-kantha-stitch-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-kantha-stitch-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-kantha-stitch-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-kantha-stitch-blink{50%{opacity:0}}
+@keyframes ix-kantha-stitch-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-kantha-stitch-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-kantha-stitch-sway{to{transform:translateY(6px)}}
+@keyframes ix-kantha-stitch-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-kantha-stitch-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-kantha-stitch-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-kantha-stitch-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-kantha-stitch-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-kantha-stitch-nudge{to{transform:translateX(18px)}}
+@keyframes ix-kantha-stitch-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-kantha-stitch svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-kantha-stitch{--ix-muted:#646984;--ix-accent-text:#964f54;--ix-on-accent:#111111;--ix-surface:#e5e0d9;--ix-rule:#c6c3c5;--ix-series-1:#e0644f;--ix-series-2:#d9a23a;--ix-series-3:#6e728b;--ix-series-4:#834a56;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-kantha-stitch .ix-layout-title,.ix-style-kantha-stitch .ix-layout-section,.ix-style-kantha-stitch .ix-layout-content,.ix-style-kantha-stitch .ix-layout-two-column,.ix-style-kantha-stitch .ix-layout-image,.ix-style-kantha-stitch .ix-layout-quote,.ix-style-kantha-stitch .ix-layout-data,.ix-style-kantha-stitch .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-kantha-stitch .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-kantha-stitch .ix-layout-title .ix-title,.ix-style-kantha-stitch .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-kantha-stitch .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-kantha-stitch .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-kantha-stitch .ix-body{max-width:42ch}.ix-style-kantha-stitch .ix-body li{margin:.35em 0}
+.ix-style-kantha-stitch .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-kantha-stitch .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-kantha-stitch .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-kantha-stitch .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-kantha-stitch .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-kantha-stitch .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-kantha-stitch .ix-media>img,.ix-style-kantha-stitch .ix-media>svg,.ix-style-kantha-stitch .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-kantha-stitch .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-kantha-stitch .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-kantha-stitch .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-kantha-stitch .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-kantha-stitch .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-kantha-stitch .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-kantha-stitch .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-kantha-stitch .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-kantha-stitch .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-kantha-stitch .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-kantha-stitch .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-kantha-stitch .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-kantha-stitch .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-kantha-stitch .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-kantha-stitch .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-kantha-stitch .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-kantha-stitch .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-kantha-stitch .ix-layout-image .ix-body{align-self:start}
+.ix-style-kantha-stitch .ix-layout-quote{padding-inline:14cqw}.ix-style-kantha-stitch .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-kantha-stitch .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-kantha-stitch .ix-layout-closing{text-align:center;justify-items:center}

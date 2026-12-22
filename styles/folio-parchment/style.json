@@ -1,0 +1,258 @@
+{
+  "id": "folio-parchment",
+  "name": "Folio Parchment",
+  "aka": [
+    "parchment",
+    "codex",
+    "study-sheet"
+  ],
+  "uses": [
+    "History lesson",
+    "Art and science talk",
+    "Museum guide"
+  ],
+  "fits": [],
+  "category": "teach",
+  "version": "1.0.0",
+  "status": "verified",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Yantrasight"
+  },
+  "tags": [
+    "parchment",
+    "classical",
+    "study",
+    "light",
+    "history"
+  ],
+  "summary": "Sepia study lines ink themselves on warm parchment, a rust circle settles behind the drawing, notes fade in beside it.",
+  "palette": {
+    "ground": "#e9dcc3",
+    "ink": "#2a2019",
+    "accent": "#a8372b",
+    "glow": "#b08a45"
+  },
+  "fonts": {
+    "display": "Bodoni Moda",
+    "text": "Cormorant Garamond",
+    "license": "OFL, bundled in fonts/"
+  },
+  "motion": {
+    "ease": "cubic-bezier(.33,0,.15,1)",
+    "tempo": "slow"
+  },
+  "avoid": "Bright colours; modern sans titles; photos pasted flat on the paper.",
+  "requires": {
+    "ix": "0.3"
+  },
+  "master": {
+    "version": 1,
+    "colors": {
+      "ground": "#e9dcc3",
+      "ink": "#2a2019",
+      "muted": "#63584c",
+      "accent": "#a8372b",
+      "accentText": "#a8372b",
+      "onAccent": "#ffffff",
+      "surface": "#dccfb7",
+      "rule": "#bfb39e",
+      "glow": "#b08a45",
+      "series": [
+        "#a8372b",
+        "#b08a45",
+        "#6d6255",
+        "#692c22"
+      ]
+    },
+    "type": {
+      "display": {
+        "family": "display",
+        "size": "7.4cqw",
+        "weight": 400,
+        "lineHeight": 1.02,
+        "tracking": ".02em",
+        "case": "uppercase"
+      },
+      "title": {
+        "family": "display",
+        "size": "4.6cqw",
+        "weight": 400,
+        "lineHeight": 1.08,
+        "tracking": ".06em",
+        "case": "uppercase"
+      },
+      "sub": {
+        "family": "text",
+        "size": "2.1cqw",
+        "weight": 400,
+        "lineHeight": 1.35
+      },
+      "body": {
+        "family": "text",
+        "size": "1.75cqw",
+        "weight": 400,
+        "lineHeight": 1.45,
+        "measure": "42ch"
+      },
+      "caption": {
+        "family": "text",
+        "size": "1.1cqw",
+        "weight": 400,
+        "lineHeight": 1.4,
+        "color": "muted"
+      },
+      "kicker": {
+        "family": "text",
+        "size": "1.05cqw",
+        "weight": 600,
+        "tracking": ".22em",
+        "case": "uppercase",
+        "color": "accent"
+      },
+      "num": {
+        "family": "display",
+        "size": "12cqw",
+        "weight": 400,
+        "lineHeight": 0.9,
+        "color": "accent"
+      },
+      "quote": {
+        "family": "display",
+        "size": "4cqw",
+        "weight": 400,
+        "lineHeight": 1.2,
+        "style": "normal"
+      }
+    },
+    "grid": {
+      "margin": "6.2cqw",
+      "gutter": "2.6cqw",
+      "columns": 12,
+      "safe": "keep text 5% inside every edge",
+      "align": "left, top third for titles"
+    },
+    "background": {
+      "texture": "warm parchment with darker edges",
+      "css": "radial-gradient(ellipse at 50% 45%,rgba(255,250,235,.5),transparent 60%),radial-gradient(ellipse at 50% 50%,transparent 62%,rgba(90,60,30,.22))"
+    },
+    "imagery": {
+      "crop": "torn",
+      "treatment": "sepia",
+      "note": "Pictures are sepia studies on torn paper; one rust circle may sit behind the main one."
+    },
+    "components": {
+      "card": "panel on the surface colour for one grouped point",
+      "tag": "small outlined label in the accent",
+      "stat": "one big number with a caption under it",
+      "callout": "a line with an accent bar on its left",
+      "rule": "thin accent line to separate parts",
+      "pill": "rounded label in ink on the ground colour"
+    },
+    "rules": {
+      "do": [
+        "Sepia study drawing that inks itself.",
+        "One rust circle behind the drawing.",
+        "Margin notes beside the figure."
+      ],
+      "dont": [
+        "Too many drawings on one page.",
+        "Notes over the drawing lines.",
+        "Saturated colours.",
+        "Bright colours",
+        "modern sans titles",
+        "photos pasted flat on the paper"
+      ]
+    },
+    "sound": {
+      "music": "A quill scratch and a low cello.",
+      "voice": "warm and unhurried, low pitch, pauses before the point"
+    },
+    "markup": "On a slide: <section class=\"ix-style-ID\"><div class=\"ix-layout-content\"> with children .ix-kicker, .ix-title, .ix-sub, .ix-body, .ix-col, .ix-media, .ix-num, .ix-quote, .ix-cite, .ix-chart, .ix-caption. Sizes are cqw of the section, so they hold at any slide size.",
+    "layouts": {
+      "title": {
+        "class": "ix-layout-title",
+        "slots": [
+          "kicker",
+          "title",
+          "sub",
+          "caption"
+        ],
+        "use": "Opening slide: one big title, one line under it."
+      },
+      "section": {
+        "class": "ix-layout-section",
+        "slots": [
+          "num",
+          "title",
+          "sub"
+        ],
+        "use": "Chapter break: a big number and the chapter name."
+      },
+      "content": {
+        "class": "ix-layout-content",
+        "slots": [
+          "kicker",
+          "title",
+          "body"
+        ],
+        "use": "One idea: a title and up to five short lines."
+      },
+      "two-column": {
+        "class": "ix-layout-two-column",
+        "slots": [
+          "kicker",
+          "title",
+          "col",
+          "col"
+        ],
+        "use": "Compare two things side by side."
+      },
+      "image": {
+        "class": "ix-layout-image",
+        "slots": [
+          "media",
+          "kicker",
+          "title",
+          "body"
+        ],
+        "use": "A picture with a short caption block beside it."
+      },
+      "quote": {
+        "class": "ix-layout-quote",
+        "slots": [
+          "quote",
+          "cite"
+        ],
+        "use": "One quote, large, with who said it."
+      },
+      "data": {
+        "class": "ix-layout-data",
+        "slots": [
+          "kicker",
+          "title",
+          "chart",
+          "caption"
+        ],
+        "use": "One chart and the one line that explains it."
+      },
+      "closing": {
+        "class": "ix-layout-closing",
+        "slots": [
+          "title",
+          "sub",
+          "caption"
+        ],
+        "use": "The ask or thank-you, centred.",
+        "centred": true
+      }
+    }
+  },
+  "frame": {
+    "kind": "slide",
+    "label": "Slide 16:9",
+    "width": 1920,
+    "height": 1080,
+    "orientation": "landscape"
+  }
+}

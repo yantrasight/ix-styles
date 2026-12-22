@@ -1,0 +1,72 @@
+.ix-style-kerala-mural{--ix-ground:#e8b23a;--ix-ink:#1a1208;--ix-accent:#b5261e;--ix-glow:#1f5c3a;--ix-font-display:Gotu,Georgia,serif;--ix-font-text:'Mukta','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-kerala-mural h1,.ix-style-kerala-mural h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-kerala-mural .ix-accent{color:var(--ix-accent)}
+.ix-style-kerala-mural .ix-enter{animation:ix-kerala-mural-enter 700ms var(--ix-ease) both}
+@keyframes ix-kerala-mural-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-kerala-mural .ix-enter{animation:none}}
+.ix-style-kerala-mural .ix-enter,.ix-style-kerala-mural .ix-pop,.ix-style-kerala-mural .ix-stamp,.ix-style-kerala-mural .ix-slam,.ix-style-kerala-mural .ix-slide,.ix-style-kerala-mural .ix-flip,.ix-style-kerala-mural .ix-snap,.ix-style-kerala-mural .ix-breathe,.ix-style-kerala-mural .ix-swell,.ix-style-kerala-mural .ix-drift,.ix-style-kerala-mural .ix-bloom,.ix-style-kerala-mural .ix-sway,.ix-style-kerala-mural .ix-push,.ix-style-kerala-mural .ix-bleed,.ix-style-kerala-mural .ix-nudge,.ix-style-kerala-mural .ix-progress,.ix-style-kerala-mural .ix-travel,.ix-style-kerala-mural .ix-shimmer,.ix-style-kerala-mural .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-kerala-mural .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-kerala-mural-draw 1600ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-late{animation-delay:900ms}
+.ix-style-kerala-mural .ix-pop,.ix-style-kerala-mural .ix-stamp{animation:ix-kerala-mural-pop 600ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-slam{animation:ix-kerala-mural-slam 350ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-slide{animation:ix-kerala-mural-slide 800ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-flip{animation:ix-kerala-mural-flip 500ms steps(4) both}
+.ix-style-kerala-mural .ix-type{animation:ix-kerala-mural-type 500ms steps(6) both}
+.ix-style-kerala-mural .ix-snap{animation:ix-kerala-mural-pop 300ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-travel{animation:ix-kerala-mural-travel 2400ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-kerala-mural .ix-pulse,.ix-style-kerala-mural .ix-flicker{animation:ix-kerala-mural-flicker 3000ms ease-in-out infinite}
+.ix-style-kerala-mural .ix-blink{animation:ix-kerala-mural-blink 1s steps(2) infinite}
+.ix-style-kerala-mural .ix-breathe,.ix-style-kerala-mural .ix-swell{animation:ix-kerala-mural-breathe 6000ms ease-in-out infinite}
+.ix-style-kerala-mural .ix-drift,.ix-style-kerala-mural .ix-bloom{animation:ix-kerala-mural-drift 14000ms ease-in-out infinite alternate}
+.ix-style-kerala-mural .ix-sway{animation:ix-kerala-mural-sway 5000ms ease-in-out infinite alternate}
+.ix-style-kerala-mural .ix-push{animation:ix-kerala-mural-push 12000ms linear both}
+.ix-style-kerala-mural .ix-bleed{animation:ix-kerala-mural-bleed 2400ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-kerala-mural .ix-shimmer{animation:ix-kerala-mural-shimmer 4000ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-kerala-mural .ix-scan{animation:ix-kerala-mural-scan 6000ms linear infinite}
+.ix-style-kerala-mural .ix-flow{animation:ix-kerala-mural-flow 1200ms linear infinite}
+.ix-style-kerala-mural .ix-nudge{animation:ix-kerala-mural-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-kerala-mural .ix-progress{transform-origin:left;animation:ix-kerala-mural-grow 12s linear infinite}
+@keyframes ix-kerala-mural-draw{to{stroke-dashoffset:0}}
+@keyframes ix-kerala-mural-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-kerala-mural-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-kerala-mural-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-kerala-mural-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-kerala-mural-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-kerala-mural-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-kerala-mural-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-kerala-mural-blink{50%{opacity:0}}
+@keyframes ix-kerala-mural-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-kerala-mural-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-kerala-mural-sway{to{transform:translateY(6px)}}
+@keyframes ix-kerala-mural-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-kerala-mural-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-kerala-mural-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-kerala-mural-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-kerala-mural-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-kerala-mural-nudge{to{transform:translateX(18px)}}
+@keyframes ix-kerala-mural-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-kerala-mural svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-kerala-mural{--ix-muted:#584217;--ix-accent-text:#872017;--ix-on-accent:#ffffff;--ix-surface:#daa737;--ix-rule:#bb8f2f;--ix-series-1:#b5261e;--ix-series-2:#1f5c3a;--ix-series-3:#624a1a;--ix-series-4:#681c13;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-kerala-mural .ix-layout-title,.ix-style-kerala-mural .ix-layout-section,.ix-style-kerala-mural .ix-layout-content,.ix-style-kerala-mural .ix-layout-two-column,.ix-style-kerala-mural .ix-layout-image,.ix-style-kerala-mural .ix-layout-quote,.ix-style-kerala-mural .ix-layout-data,.ix-style-kerala-mural .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-kerala-mural .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-kerala-mural .ix-layout-title .ix-title,.ix-style-kerala-mural .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-kerala-mural .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-kerala-mural .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-kerala-mural .ix-body{max-width:42ch}.ix-style-kerala-mural .ix-body li{margin:.35em 0}
+.ix-style-kerala-mural .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-kerala-mural .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-kerala-mural .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-kerala-mural .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-kerala-mural .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-kerala-mural .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-kerala-mural .ix-media>img,.ix-style-kerala-mural .ix-media>svg,.ix-style-kerala-mural .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-kerala-mural .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-kerala-mural .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-kerala-mural .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-kerala-mural .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-kerala-mural .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-kerala-mural .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-kerala-mural .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-kerala-mural .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-kerala-mural .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-kerala-mural .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-kerala-mural .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-kerala-mural .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-kerala-mural .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-kerala-mural .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-kerala-mural .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-kerala-mural .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-kerala-mural .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-kerala-mural .ix-layout-image .ix-body{align-self:start}
+.ix-style-kerala-mural .ix-layout-quote{padding-inline:14cqw}.ix-style-kerala-mural .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-kerala-mural .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-kerala-mural .ix-layout-closing{text-align:center;justify-items:center}

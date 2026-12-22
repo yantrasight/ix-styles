@@ -1,0 +1,72 @@
+.ix-style-oil-impasto{--ix-ground:#2b2118;--ix-ink:#f2e6cf;--ix-accent:#e0a43a;--ix-glow:#6c8fb0;--ix-font-display:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-font-text:Lora,Georgia,serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-oil-impasto h1,.ix-style-oil-impasto h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-oil-impasto .ix-accent{color:var(--ix-accent)}
+.ix-style-oil-impasto .ix-enter{animation:ix-oil-impasto-enter 700ms var(--ix-ease) both}
+@keyframes ix-oil-impasto-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-oil-impasto .ix-enter{animation:none}}
+.ix-style-oil-impasto .ix-enter,.ix-style-oil-impasto .ix-pop,.ix-style-oil-impasto .ix-stamp,.ix-style-oil-impasto .ix-slam,.ix-style-oil-impasto .ix-slide,.ix-style-oil-impasto .ix-flip,.ix-style-oil-impasto .ix-snap,.ix-style-oil-impasto .ix-breathe,.ix-style-oil-impasto .ix-swell,.ix-style-oil-impasto .ix-drift,.ix-style-oil-impasto .ix-bloom,.ix-style-oil-impasto .ix-sway,.ix-style-oil-impasto .ix-push,.ix-style-oil-impasto .ix-bleed,.ix-style-oil-impasto .ix-nudge,.ix-style-oil-impasto .ix-progress,.ix-style-oil-impasto .ix-travel,.ix-style-oil-impasto .ix-shimmer,.ix-style-oil-impasto .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-oil-impasto .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-oil-impasto-draw 2400ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-oil-impasto .ix-late{animation-delay:1350ms}
+.ix-style-oil-impasto .ix-pop,.ix-style-oil-impasto .ix-stamp{animation:ix-oil-impasto-pop 900ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-oil-impasto .ix-slam{animation:ix-oil-impasto-slam 525ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-oil-impasto .ix-slide{animation:ix-oil-impasto-slide 1200ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-oil-impasto .ix-flip{animation:ix-oil-impasto-flip 750ms steps(4) both}
+.ix-style-oil-impasto .ix-type{animation:ix-oil-impasto-type 750ms steps(6) both}
+.ix-style-oil-impasto .ix-snap{animation:ix-oil-impasto-pop 450ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-oil-impasto .ix-travel{animation:ix-oil-impasto-travel 3600ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-oil-impasto .ix-pulse,.ix-style-oil-impasto .ix-flicker{animation:ix-oil-impasto-flicker 4500ms ease-in-out infinite}
+.ix-style-oil-impasto .ix-blink{animation:ix-oil-impasto-blink 1s steps(2) infinite}
+.ix-style-oil-impasto .ix-breathe,.ix-style-oil-impasto .ix-swell{animation:ix-oil-impasto-breathe 9000ms ease-in-out infinite}
+.ix-style-oil-impasto .ix-drift,.ix-style-oil-impasto .ix-bloom{animation:ix-oil-impasto-drift 21000ms ease-in-out infinite alternate}
+.ix-style-oil-impasto .ix-sway{animation:ix-oil-impasto-sway 7500ms ease-in-out infinite alternate}
+.ix-style-oil-impasto .ix-push{animation:ix-oil-impasto-push 18000ms linear both}
+.ix-style-oil-impasto .ix-bleed{animation:ix-oil-impasto-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-oil-impasto .ix-shimmer{animation:ix-oil-impasto-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-oil-impasto .ix-scan{animation:ix-oil-impasto-scan 9000ms linear infinite}
+.ix-style-oil-impasto .ix-flow{animation:ix-oil-impasto-flow 1800ms linear infinite}
+.ix-style-oil-impasto .ix-nudge{animation:ix-oil-impasto-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-oil-impasto .ix-progress{transform-origin:left;animation:ix-oil-impasto-grow 12s linear infinite}
+@keyframes ix-oil-impasto-draw{to{stroke-dashoffset:0}}
+@keyframes ix-oil-impasto-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-oil-impasto-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-oil-impasto-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-oil-impasto-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-oil-impasto-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-oil-impasto-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-oil-impasto-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-oil-impasto-blink{50%{opacity:0}}
+@keyframes ix-oil-impasto-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-oil-impasto-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-oil-impasto-sway{to{transform:translateY(6px)}}
+@keyframes ix-oil-impasto-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-oil-impasto-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-oil-impasto-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-oil-impasto-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-oil-impasto-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-oil-impasto-nudge{to{transform:translateX(18px)}}
+@keyframes ix-oil-impasto-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-oil-impasto svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-oil-impasto{--ix-muted:#b6ab98;--ix-accent-text:#e0a43a;--ix-on-accent:#111111;--ix-surface:#392f25;--ix-rule:#574c40;--ix-series-1:#e0a43a;--ix-series-2:#6c8fb0;--ix-series-3:#aca18f;--ix-series-4:#e9c585;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-oil-impasto .ix-layout-title,.ix-style-oil-impasto .ix-layout-section,.ix-style-oil-impasto .ix-layout-content,.ix-style-oil-impasto .ix-layout-two-column,.ix-style-oil-impasto .ix-layout-image,.ix-style-oil-impasto .ix-layout-quote,.ix-style-oil-impasto .ix-layout-data,.ix-style-oil-impasto .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-oil-impasto .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-oil-impasto .ix-layout-title .ix-title,.ix-style-oil-impasto .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-oil-impasto .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-oil-impasto .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-oil-impasto .ix-body{max-width:42ch}.ix-style-oil-impasto .ix-body li{margin:.35em 0}
+.ix-style-oil-impasto .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-oil-impasto .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-oil-impasto .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-oil-impasto .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-oil-impasto .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-oil-impasto .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-oil-impasto .ix-media>img,.ix-style-oil-impasto .ix-media>svg,.ix-style-oil-impasto .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-oil-impasto .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-oil-impasto .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-oil-impasto .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-oil-impasto .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-oil-impasto .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-oil-impasto .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-oil-impasto .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-oil-impasto .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-oil-impasto .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-oil-impasto .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-oil-impasto .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-oil-impasto .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-oil-impasto .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-oil-impasto .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-oil-impasto .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-oil-impasto .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-oil-impasto .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-oil-impasto .ix-layout-image .ix-body{align-self:start}
+.ix-style-oil-impasto .ix-layout-quote{padding-inline:14cqw}.ix-style-oil-impasto .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-oil-impasto .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-oil-impasto .ix-layout-closing{text-align:center;justify-items:center}

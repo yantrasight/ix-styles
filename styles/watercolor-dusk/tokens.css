@@ -1,0 +1,72 @@
+.ix-style-watercolor-dusk{--ix-ground:#f4f1ea;--ix-ink:#2f3a4a;--ix-accent:#c4577a;--ix-glow:#7aa6c9;--ix-font-display:Caveat,'Segoe Print','Bradley Hand',cursive;--ix-font-text:'Quicksand','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-watercolor-dusk h1,.ix-style-watercolor-dusk h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-watercolor-dusk .ix-accent{color:var(--ix-accent)}
+.ix-style-watercolor-dusk .ix-enter{animation:ix-watercolor-dusk-enter 700ms var(--ix-ease) both}
+@keyframes ix-watercolor-dusk-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-watercolor-dusk .ix-enter{animation:none}}
+.ix-style-watercolor-dusk .ix-enter,.ix-style-watercolor-dusk .ix-pop,.ix-style-watercolor-dusk .ix-stamp,.ix-style-watercolor-dusk .ix-slam,.ix-style-watercolor-dusk .ix-slide,.ix-style-watercolor-dusk .ix-flip,.ix-style-watercolor-dusk .ix-snap,.ix-style-watercolor-dusk .ix-breathe,.ix-style-watercolor-dusk .ix-swell,.ix-style-watercolor-dusk .ix-drift,.ix-style-watercolor-dusk .ix-bloom,.ix-style-watercolor-dusk .ix-sway,.ix-style-watercolor-dusk .ix-push,.ix-style-watercolor-dusk .ix-bleed,.ix-style-watercolor-dusk .ix-nudge,.ix-style-watercolor-dusk .ix-progress,.ix-style-watercolor-dusk .ix-travel,.ix-style-watercolor-dusk .ix-shimmer,.ix-style-watercolor-dusk .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-watercolor-dusk .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-watercolor-dusk-draw 2400ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-watercolor-dusk .ix-late{animation-delay:1350ms}
+.ix-style-watercolor-dusk .ix-pop,.ix-style-watercolor-dusk .ix-stamp{animation:ix-watercolor-dusk-pop 900ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-watercolor-dusk .ix-slam{animation:ix-watercolor-dusk-slam 525ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-watercolor-dusk .ix-slide{animation:ix-watercolor-dusk-slide 1200ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-watercolor-dusk .ix-flip{animation:ix-watercolor-dusk-flip 750ms steps(4) both}
+.ix-style-watercolor-dusk .ix-type{animation:ix-watercolor-dusk-type 750ms steps(6) both}
+.ix-style-watercolor-dusk .ix-snap{animation:ix-watercolor-dusk-pop 450ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-watercolor-dusk .ix-travel{animation:ix-watercolor-dusk-travel 3600ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-watercolor-dusk .ix-pulse,.ix-style-watercolor-dusk .ix-flicker{animation:ix-watercolor-dusk-flicker 4500ms ease-in-out infinite}
+.ix-style-watercolor-dusk .ix-blink{animation:ix-watercolor-dusk-blink 1s steps(2) infinite}
+.ix-style-watercolor-dusk .ix-breathe,.ix-style-watercolor-dusk .ix-swell{animation:ix-watercolor-dusk-breathe 9000ms ease-in-out infinite}
+.ix-style-watercolor-dusk .ix-drift,.ix-style-watercolor-dusk .ix-bloom{animation:ix-watercolor-dusk-drift 21000ms ease-in-out infinite alternate}
+.ix-style-watercolor-dusk .ix-sway{animation:ix-watercolor-dusk-sway 7500ms ease-in-out infinite alternate}
+.ix-style-watercolor-dusk .ix-push{animation:ix-watercolor-dusk-push 18000ms linear both}
+.ix-style-watercolor-dusk .ix-bleed{animation:ix-watercolor-dusk-bleed 3600ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-watercolor-dusk .ix-shimmer{animation:ix-watercolor-dusk-shimmer 6000ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-watercolor-dusk .ix-scan{animation:ix-watercolor-dusk-scan 9000ms linear infinite}
+.ix-style-watercolor-dusk .ix-flow{animation:ix-watercolor-dusk-flow 1800ms linear infinite}
+.ix-style-watercolor-dusk .ix-nudge{animation:ix-watercolor-dusk-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-watercolor-dusk .ix-progress{transform-origin:left;animation:ix-watercolor-dusk-grow 12s linear infinite}
+@keyframes ix-watercolor-dusk-draw{to{stroke-dashoffset:0}}
+@keyframes ix-watercolor-dusk-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-watercolor-dusk-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-watercolor-dusk-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-watercolor-dusk-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-watercolor-dusk-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-watercolor-dusk-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-watercolor-dusk-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-watercolor-dusk-blink{50%{opacity:0}}
+@keyframes ix-watercolor-dusk-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-watercolor-dusk-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-watercolor-dusk-sway{to{transform:translateY(6px)}}
+@keyframes ix-watercolor-dusk-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-watercolor-dusk-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-watercolor-dusk-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-watercolor-dusk-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-watercolor-dusk-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-watercolor-dusk-nudge{to{transform:translateX(18px)}}
+@keyframes ix-watercolor-dusk-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-watercolor-dusk svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-watercolor-dusk{--ix-muted:#606872;--ix-accent-text:#a65170;--ix-on-accent:#111111;--ix-surface:#e6e4df;--ix-rule:#c9c9c7;--ix-series-1:#c4577a;--ix-series-2:#7aa6c9;--ix-series-3:#747a82;--ix-series-4:#7a4962;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-watercolor-dusk .ix-layout-title,.ix-style-watercolor-dusk .ix-layout-section,.ix-style-watercolor-dusk .ix-layout-content,.ix-style-watercolor-dusk .ix-layout-two-column,.ix-style-watercolor-dusk .ix-layout-image,.ix-style-watercolor-dusk .ix-layout-quote,.ix-style-watercolor-dusk .ix-layout-data,.ix-style-watercolor-dusk .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-watercolor-dusk .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-watercolor-dusk .ix-layout-title .ix-title,.ix-style-watercolor-dusk .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-watercolor-dusk .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-watercolor-dusk .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-watercolor-dusk .ix-body{max-width:42ch}.ix-style-watercolor-dusk .ix-body li{margin:.35em 0}
+.ix-style-watercolor-dusk .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-watercolor-dusk .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-watercolor-dusk .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-watercolor-dusk .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-watercolor-dusk .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-watercolor-dusk .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-watercolor-dusk .ix-media>img,.ix-style-watercolor-dusk .ix-media>svg,.ix-style-watercolor-dusk .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-watercolor-dusk .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-watercolor-dusk .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-watercolor-dusk .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-watercolor-dusk .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-watercolor-dusk .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-watercolor-dusk .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-watercolor-dusk .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-watercolor-dusk .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-watercolor-dusk .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-watercolor-dusk .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-watercolor-dusk .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-watercolor-dusk .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-watercolor-dusk .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-watercolor-dusk .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-watercolor-dusk .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-watercolor-dusk .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-watercolor-dusk .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-watercolor-dusk .ix-layout-image .ix-body{align-self:start}
+.ix-style-watercolor-dusk .ix-layout-quote{padding-inline:14cqw}.ix-style-watercolor-dusk .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-watercolor-dusk .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-watercolor-dusk .ix-layout-closing{text-align:center;justify-items:center}

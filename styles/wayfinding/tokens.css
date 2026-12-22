@@ -1,0 +1,72 @@
+.ix-style-wayfinding{--ix-ground:#0a2a43;--ix-ink:#ffffff;--ix-accent:#ffd100;--ix-glow:#3cb371;--ix-font-display:'Atkinson Hyperlegible','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Atkinson Hyperlegible','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-wayfinding h1,.ix-style-wayfinding h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-wayfinding .ix-accent{color:var(--ix-accent)}
+.ix-style-wayfinding .ix-enter{animation:ix-wayfinding-enter 700ms var(--ix-ease) both}
+@keyframes ix-wayfinding-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-wayfinding .ix-enter{animation:none}}
+.ix-style-wayfinding .ix-enter,.ix-style-wayfinding .ix-pop,.ix-style-wayfinding .ix-stamp,.ix-style-wayfinding .ix-slam,.ix-style-wayfinding .ix-slide,.ix-style-wayfinding .ix-flip,.ix-style-wayfinding .ix-snap,.ix-style-wayfinding .ix-breathe,.ix-style-wayfinding .ix-swell,.ix-style-wayfinding .ix-drift,.ix-style-wayfinding .ix-bloom,.ix-style-wayfinding .ix-sway,.ix-style-wayfinding .ix-push,.ix-style-wayfinding .ix-bleed,.ix-style-wayfinding .ix-nudge,.ix-style-wayfinding .ix-progress,.ix-style-wayfinding .ix-travel,.ix-style-wayfinding .ix-shimmer,.ix-style-wayfinding .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-wayfinding .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-wayfinding-draw 1440ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-late{animation-delay:810ms}
+.ix-style-wayfinding .ix-pop,.ix-style-wayfinding .ix-stamp{animation:ix-wayfinding-pop 540ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-slam{animation:ix-wayfinding-slam 315ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-slide{animation:ix-wayfinding-slide 720ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-flip{animation:ix-wayfinding-flip 450ms steps(4) both}
+.ix-style-wayfinding .ix-type{animation:ix-wayfinding-type 450ms steps(6) both}
+.ix-style-wayfinding .ix-snap{animation:ix-wayfinding-pop 270ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-travel{animation:ix-wayfinding-travel 2160ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-wayfinding .ix-pulse,.ix-style-wayfinding .ix-flicker{animation:ix-wayfinding-flicker 2700ms ease-in-out infinite}
+.ix-style-wayfinding .ix-blink{animation:ix-wayfinding-blink 1s steps(2) infinite}
+.ix-style-wayfinding .ix-breathe,.ix-style-wayfinding .ix-swell{animation:ix-wayfinding-breathe 5400ms ease-in-out infinite}
+.ix-style-wayfinding .ix-drift,.ix-style-wayfinding .ix-bloom{animation:ix-wayfinding-drift 12600ms ease-in-out infinite alternate}
+.ix-style-wayfinding .ix-sway{animation:ix-wayfinding-sway 4500ms ease-in-out infinite alternate}
+.ix-style-wayfinding .ix-push{animation:ix-wayfinding-push 10800ms linear both}
+.ix-style-wayfinding .ix-bleed{animation:ix-wayfinding-bleed 2160ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-wayfinding .ix-shimmer{animation:ix-wayfinding-shimmer 3600ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-wayfinding .ix-scan{animation:ix-wayfinding-scan 5400ms linear infinite}
+.ix-style-wayfinding .ix-flow{animation:ix-wayfinding-flow 1080ms linear infinite}
+.ix-style-wayfinding .ix-nudge{animation:ix-wayfinding-nudge 1440ms ease-in-out infinite alternate}
+.ix-style-wayfinding .ix-progress{transform-origin:left;animation:ix-wayfinding-grow 12s linear infinite}
+@keyframes ix-wayfinding-draw{to{stroke-dashoffset:0}}
+@keyframes ix-wayfinding-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-wayfinding-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-wayfinding-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-wayfinding-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-wayfinding-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-wayfinding-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-wayfinding-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-wayfinding-blink{50%{opacity:0}}
+@keyframes ix-wayfinding-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-wayfinding-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-wayfinding-sway{to{transform:translateY(6px)}}
+@keyframes ix-wayfinding-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-wayfinding-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-wayfinding-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-wayfinding-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-wayfinding-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-wayfinding-nudge{to{transform:translateX(18px)}}
+@keyframes ix-wayfinding-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-wayfinding svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-wayfinding{--ix-muted:#b6bfc7;--ix-accent-text:#ffd100;--ix-on-accent:#111111;--ix-surface:#1b3950;--ix-rule:#40596c;--ix-series-1:#ffd100;--ix-series-2:#3cb371;--ix-series-3:#a9b4bd;--ix-series-4:#ffe880;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-wayfinding .ix-layout-title,.ix-style-wayfinding .ix-layout-section,.ix-style-wayfinding .ix-layout-content,.ix-style-wayfinding .ix-layout-two-column,.ix-style-wayfinding .ix-layout-image,.ix-style-wayfinding .ix-layout-quote,.ix-style-wayfinding .ix-layout-data,.ix-style-wayfinding .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-wayfinding .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-wayfinding .ix-layout-title .ix-title,.ix-style-wayfinding .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-wayfinding .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-wayfinding .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-wayfinding .ix-body{max-width:42ch}.ix-style-wayfinding .ix-body li{margin:.35em 0}
+.ix-style-wayfinding .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-wayfinding .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-wayfinding .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-wayfinding .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-wayfinding .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-wayfinding .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-wayfinding .ix-media>img,.ix-style-wayfinding .ix-media>svg,.ix-style-wayfinding .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-wayfinding .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-wayfinding .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-wayfinding .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-wayfinding .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-wayfinding .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-wayfinding .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-wayfinding .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-wayfinding .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-wayfinding .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-wayfinding .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-wayfinding .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-wayfinding .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-wayfinding .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-wayfinding .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-wayfinding .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-wayfinding .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-wayfinding .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-wayfinding .ix-layout-image .ix-body{align-self:start}
+.ix-style-wayfinding .ix-layout-quote{padding-inline:14cqw}.ix-style-wayfinding .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-wayfinding .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-wayfinding .ix-layout-closing{text-align:center;justify-items:center}

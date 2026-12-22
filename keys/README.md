@@ -1,0 +1,2 @@
+Public verification keys. The app pins `ix-styles-1.pub.pem`. The private key lives only in the repository secret `IX_STYLES_SIGNING_KEY` (ed25519, PKCS8 PEM) and is never committed. Rotation: add `ix-styles-2.pub.pem`, ship it in an app update, then change `keyId` in `tools/build-index.mjs`.
+Create a pair: `node tools/make-key.mjs` writes `keys/ix-styles-1.pub.pem` and prints the private key once; store it as the secret, never in a file.

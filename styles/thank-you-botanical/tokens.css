@@ -1,0 +1,72 @@
+.ix-style-thank-you-botanical{--ix-ground:#f4f1ea;--ix-ink:#26332b;--ix-accent:#5f7f52;--ix-glow:#d9a38b;--ix-font-display:'Cormorant Garamond',Garamond,'EB Garamond',Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.25,.1,.25,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-thank-you-botanical h1,.ix-style-thank-you-botanical h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-thank-you-botanical .ix-accent{color:var(--ix-accent)}
+.ix-style-thank-you-botanical .ix-enter{animation:ix-thank-you-botanical-enter 700ms var(--ix-ease) both}
+@keyframes ix-thank-you-botanical-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-thank-you-botanical .ix-enter{animation:none}}
+.ix-style-thank-you-botanical .ix-enter,.ix-style-thank-you-botanical .ix-pop,.ix-style-thank-you-botanical .ix-stamp,.ix-style-thank-you-botanical .ix-slam,.ix-style-thank-you-botanical .ix-slide,.ix-style-thank-you-botanical .ix-flip,.ix-style-thank-you-botanical .ix-snap,.ix-style-thank-you-botanical .ix-breathe,.ix-style-thank-you-botanical .ix-swell,.ix-style-thank-you-botanical .ix-drift,.ix-style-thank-you-botanical .ix-bloom,.ix-style-thank-you-botanical .ix-sway,.ix-style-thank-you-botanical .ix-push,.ix-style-thank-you-botanical .ix-bleed,.ix-style-thank-you-botanical .ix-nudge,.ix-style-thank-you-botanical .ix-progress,.ix-style-thank-you-botanical .ix-travel,.ix-style-thank-you-botanical .ix-shimmer,.ix-style-thank-you-botanical .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-thank-you-botanical .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-thank-you-botanical-draw 2880ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-late{animation-delay:1620ms}
+.ix-style-thank-you-botanical .ix-pop,.ix-style-thank-you-botanical .ix-stamp{animation:ix-thank-you-botanical-pop 1080ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-slam{animation:ix-thank-you-botanical-slam 630ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-slide{animation:ix-thank-you-botanical-slide 1440ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-flip{animation:ix-thank-you-botanical-flip 900ms steps(4) both}
+.ix-style-thank-you-botanical .ix-type{animation:ix-thank-you-botanical-type 900ms steps(6) both}
+.ix-style-thank-you-botanical .ix-snap{animation:ix-thank-you-botanical-pop 540ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-travel{animation:ix-thank-you-botanical-travel 4320ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-thank-you-botanical .ix-pulse,.ix-style-thank-you-botanical .ix-flicker{animation:ix-thank-you-botanical-flicker 5400ms ease-in-out infinite}
+.ix-style-thank-you-botanical .ix-blink{animation:ix-thank-you-botanical-blink 1s steps(2) infinite}
+.ix-style-thank-you-botanical .ix-breathe,.ix-style-thank-you-botanical .ix-swell{animation:ix-thank-you-botanical-breathe 10800ms ease-in-out infinite}
+.ix-style-thank-you-botanical .ix-drift,.ix-style-thank-you-botanical .ix-bloom{animation:ix-thank-you-botanical-drift 25200ms ease-in-out infinite alternate}
+.ix-style-thank-you-botanical .ix-sway{animation:ix-thank-you-botanical-sway 9000ms ease-in-out infinite alternate}
+.ix-style-thank-you-botanical .ix-push{animation:ix-thank-you-botanical-push 21600ms linear both}
+.ix-style-thank-you-botanical .ix-bleed{animation:ix-thank-you-botanical-bleed 4320ms cubic-bezier(.25,.1,.25,1) both}
+.ix-style-thank-you-botanical .ix-shimmer{animation:ix-thank-you-botanical-shimmer 7200ms cubic-bezier(.25,.1,.25,1) infinite}
+.ix-style-thank-you-botanical .ix-scan{animation:ix-thank-you-botanical-scan 10800ms linear infinite}
+.ix-style-thank-you-botanical .ix-flow{animation:ix-thank-you-botanical-flow 2160ms linear infinite}
+.ix-style-thank-you-botanical .ix-nudge{animation:ix-thank-you-botanical-nudge 2880ms ease-in-out infinite alternate}
+.ix-style-thank-you-botanical .ix-progress{transform-origin:left;animation:ix-thank-you-botanical-grow 12s linear infinite}
+@keyframes ix-thank-you-botanical-draw{to{stroke-dashoffset:0}}
+@keyframes ix-thank-you-botanical-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-thank-you-botanical-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-thank-you-botanical-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-thank-you-botanical-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-thank-you-botanical-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-thank-you-botanical-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-thank-you-botanical-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-thank-you-botanical-blink{50%{opacity:0}}
+@keyframes ix-thank-you-botanical-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-thank-you-botanical-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-thank-you-botanical-sway{to{transform:translateY(6px)}}
+@keyframes ix-thank-you-botanical-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-thank-you-botanical-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-thank-you-botanical-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-thank-you-botanical-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-thank-you-botanical-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-thank-you-botanical-nudge{to{transform:translateX(18px)}}
+@keyframes ix-thank-you-botanical-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-thank-you-botanical svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-thank-you-botanical{--ix-muted:#646c64;--ix-accent-text:#54704a;--ix-on-accent:#ffffff;--ix-surface:#e6e4dd;--ix-rule:#c7c7c0;--ix-series-1:#5f7f52;--ix-series-2:#d9a38b;--ix-series-3:#6e766e;--ix-series-4:#43593f;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-thank-you-botanical .ix-layout-title,.ix-style-thank-you-botanical .ix-layout-section,.ix-style-thank-you-botanical .ix-layout-content,.ix-style-thank-you-botanical .ix-layout-two-column,.ix-style-thank-you-botanical .ix-layout-image,.ix-style-thank-you-botanical .ix-layout-quote,.ix-style-thank-you-botanical .ix-layout-data,.ix-style-thank-you-botanical .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-thank-you-botanical .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-thank-you-botanical .ix-layout-title .ix-title,.ix-style-thank-you-botanical .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-thank-you-botanical .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-thank-you-botanical .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-thank-you-botanical .ix-body{max-width:42ch}.ix-style-thank-you-botanical .ix-body li{margin:.35em 0}
+.ix-style-thank-you-botanical .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-thank-you-botanical .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-thank-you-botanical .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-thank-you-botanical .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-thank-you-botanical .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-thank-you-botanical .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-thank-you-botanical .ix-media>img,.ix-style-thank-you-botanical .ix-media>svg,.ix-style-thank-you-botanical .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-thank-you-botanical .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-thank-you-botanical .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-thank-you-botanical .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-thank-you-botanical .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-thank-you-botanical .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-thank-you-botanical .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-thank-you-botanical .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-thank-you-botanical .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-thank-you-botanical .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-thank-you-botanical .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-thank-you-botanical .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-thank-you-botanical .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-thank-you-botanical .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-thank-you-botanical .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-thank-you-botanical .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-thank-you-botanical .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-thank-you-botanical .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-thank-you-botanical .ix-layout-image .ix-body{align-self:start}
+.ix-style-thank-you-botanical .ix-layout-quote{padding-inline:14cqw}.ix-style-thank-you-botanical .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-thank-you-botanical .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-thank-you-botanical .ix-layout-closing{text-align:center;justify-items:center}

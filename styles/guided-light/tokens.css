@@ -1,0 +1,72 @@
+.ix-style-guided-light{--ix-ground:#0a0a0f;--ix-ink:#f4efe6;--ix-accent:#ffd27a;--ix-glow:#6b5cff;--ix-font-display:Fraunces,Georgia,'Times New Roman',serif;--ix-font-text:'Inter','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.65,0,.35,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-guided-light h1,.ix-style-guided-light h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-guided-light .ix-accent{color:var(--ix-accent)}
+.ix-style-guided-light .ix-enter{animation:ix-guided-light-enter 700ms var(--ix-ease) both}
+@keyframes ix-guided-light-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-guided-light .ix-enter{animation:none}}
+.ix-style-guided-light .ix-enter,.ix-style-guided-light .ix-pop,.ix-style-guided-light .ix-stamp,.ix-style-guided-light .ix-slam,.ix-style-guided-light .ix-slide,.ix-style-guided-light .ix-flip,.ix-style-guided-light .ix-snap,.ix-style-guided-light .ix-breathe,.ix-style-guided-light .ix-swell,.ix-style-guided-light .ix-drift,.ix-style-guided-light .ix-bloom,.ix-style-guided-light .ix-sway,.ix-style-guided-light .ix-push,.ix-style-guided-light .ix-bleed,.ix-style-guided-light .ix-nudge,.ix-style-guided-light .ix-progress,.ix-style-guided-light .ix-travel,.ix-style-guided-light .ix-shimmer,.ix-style-guided-light .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-guided-light .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-guided-light-draw 1920ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-late{animation-delay:1080ms}
+.ix-style-guided-light .ix-pop,.ix-style-guided-light .ix-stamp{animation:ix-guided-light-pop 720ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-slam{animation:ix-guided-light-slam 420ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-slide{animation:ix-guided-light-slide 960ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-flip{animation:ix-guided-light-flip 600ms steps(4) both}
+.ix-style-guided-light .ix-type{animation:ix-guided-light-type 600ms steps(6) both}
+.ix-style-guided-light .ix-snap{animation:ix-guided-light-pop 360ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-travel{animation:ix-guided-light-travel 2880ms cubic-bezier(.65,0,.35,1) infinite}
+.ix-style-guided-light .ix-pulse,.ix-style-guided-light .ix-flicker{animation:ix-guided-light-flicker 3600ms ease-in-out infinite}
+.ix-style-guided-light .ix-blink{animation:ix-guided-light-blink 1s steps(2) infinite}
+.ix-style-guided-light .ix-breathe,.ix-style-guided-light .ix-swell{animation:ix-guided-light-breathe 7200ms ease-in-out infinite}
+.ix-style-guided-light .ix-drift,.ix-style-guided-light .ix-bloom{animation:ix-guided-light-drift 16800ms ease-in-out infinite alternate}
+.ix-style-guided-light .ix-sway{animation:ix-guided-light-sway 6000ms ease-in-out infinite alternate}
+.ix-style-guided-light .ix-push{animation:ix-guided-light-push 14400ms linear both}
+.ix-style-guided-light .ix-bleed{animation:ix-guided-light-bleed 2880ms cubic-bezier(.65,0,.35,1) both}
+.ix-style-guided-light .ix-shimmer{animation:ix-guided-light-shimmer 4800ms cubic-bezier(.65,0,.35,1) infinite}
+.ix-style-guided-light .ix-scan{animation:ix-guided-light-scan 7200ms linear infinite}
+.ix-style-guided-light .ix-flow{animation:ix-guided-light-flow 1440ms linear infinite}
+.ix-style-guided-light .ix-nudge{animation:ix-guided-light-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-guided-light .ix-progress{transform-origin:left;animation:ix-guided-light-grow 12s linear infinite}
+@keyframes ix-guided-light-draw{to{stroke-dashoffset:0}}
+@keyframes ix-guided-light-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-guided-light-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-guided-light-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-guided-light-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-guided-light-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-guided-light-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-guided-light-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-guided-light-blink{50%{opacity:0}}
+@keyframes ix-guided-light-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-guided-light-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-guided-light-sway{to{transform:translateY(6px)}}
+@keyframes ix-guided-light-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-guided-light-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-guided-light-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-guided-light-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-guided-light-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-guided-light-nudge{to{transform:translateX(18px)}}
+@keyframes ix-guided-light-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-guided-light svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-guided-light{--ix-muted:#aeaaa6;--ix-accent-text:#ffd27a;--ix-on-accent:#0a0a0f;--ix-surface:#1a1a1e;--ix-rule:#3d3c3e;--ix-series-1:#ffd27a;--ix-series-2:#6b5cff;--ix-series-3:#a29f9b;--ix-series-4:#fae1b0;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-guided-light .ix-layout-title,.ix-style-guided-light .ix-layout-section,.ix-style-guided-light .ix-layout-content,.ix-style-guided-light .ix-layout-two-column,.ix-style-guided-light .ix-layout-image,.ix-style-guided-light .ix-layout-quote,.ix-style-guided-light .ix-layout-data,.ix-style-guided-light .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-guided-light .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-guided-light .ix-layout-title .ix-title,.ix-style-guided-light .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-guided-light .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-guided-light .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-guided-light .ix-body{max-width:42ch}.ix-style-guided-light .ix-body li{margin:.35em 0}
+.ix-style-guided-light .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-guided-light .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-guided-light .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-guided-light .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-guided-light .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-guided-light .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-guided-light .ix-media>img,.ix-style-guided-light .ix-media>svg,.ix-style-guided-light .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-guided-light .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-guided-light .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-guided-light .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-guided-light .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-guided-light .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-guided-light .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-guided-light .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-guided-light .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-guided-light .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-guided-light .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-guided-light .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-guided-light .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-guided-light .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-guided-light .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-guided-light .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-guided-light .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-guided-light .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-guided-light .ix-layout-image .ix-body{align-self:start}
+.ix-style-guided-light .ix-layout-quote{padding-inline:14cqw}.ix-style-guided-light .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-guided-light .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-guided-light .ix-layout-closing{text-align:center;justify-items:center}

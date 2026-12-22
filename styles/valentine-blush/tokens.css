@@ -1,0 +1,72 @@
+.ix-style-valentine-blush{--ix-ground:#fff0f2;--ix-ink:#4a1626;--ix-accent:#e0315a;--ix-glow:#ffb3c1;--ix-font-display:'Playfair Display',Didot,'Bodoni MT',Georgia,serif;--ix-font-text:'Lato','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-valentine-blush h1,.ix-style-valentine-blush h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-valentine-blush .ix-accent{color:var(--ix-accent)}
+.ix-style-valentine-blush .ix-enter{animation:ix-valentine-blush-enter 700ms var(--ix-ease) both}
+@keyframes ix-valentine-blush-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-valentine-blush .ix-enter{animation:none}}
+.ix-style-valentine-blush .ix-enter,.ix-style-valentine-blush .ix-pop,.ix-style-valentine-blush .ix-stamp,.ix-style-valentine-blush .ix-slam,.ix-style-valentine-blush .ix-slide,.ix-style-valentine-blush .ix-flip,.ix-style-valentine-blush .ix-snap,.ix-style-valentine-blush .ix-breathe,.ix-style-valentine-blush .ix-swell,.ix-style-valentine-blush .ix-drift,.ix-style-valentine-blush .ix-bloom,.ix-style-valentine-blush .ix-sway,.ix-style-valentine-blush .ix-push,.ix-style-valentine-blush .ix-bleed,.ix-style-valentine-blush .ix-nudge,.ix-style-valentine-blush .ix-progress,.ix-style-valentine-blush .ix-travel,.ix-style-valentine-blush .ix-shimmer,.ix-style-valentine-blush .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-valentine-blush .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-valentine-blush-draw 1760ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-late{animation-delay:990ms}
+.ix-style-valentine-blush .ix-pop,.ix-style-valentine-blush .ix-stamp{animation:ix-valentine-blush-pop 660ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-slam{animation:ix-valentine-blush-slam 385ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-slide{animation:ix-valentine-blush-slide 880ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-flip{animation:ix-valentine-blush-flip 550ms steps(4) both}
+.ix-style-valentine-blush .ix-type{animation:ix-valentine-blush-type 550ms steps(6) both}
+.ix-style-valentine-blush .ix-snap{animation:ix-valentine-blush-pop 330ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-travel{animation:ix-valentine-blush-travel 2640ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-valentine-blush .ix-pulse,.ix-style-valentine-blush .ix-flicker{animation:ix-valentine-blush-flicker 3300ms ease-in-out infinite}
+.ix-style-valentine-blush .ix-blink{animation:ix-valentine-blush-blink 1s steps(2) infinite}
+.ix-style-valentine-blush .ix-breathe,.ix-style-valentine-blush .ix-swell{animation:ix-valentine-blush-breathe 6600ms ease-in-out infinite}
+.ix-style-valentine-blush .ix-drift,.ix-style-valentine-blush .ix-bloom{animation:ix-valentine-blush-drift 15400ms ease-in-out infinite alternate}
+.ix-style-valentine-blush .ix-sway{animation:ix-valentine-blush-sway 5500ms ease-in-out infinite alternate}
+.ix-style-valentine-blush .ix-push{animation:ix-valentine-blush-push 13200ms linear both}
+.ix-style-valentine-blush .ix-bleed{animation:ix-valentine-blush-bleed 2640ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-valentine-blush .ix-shimmer{animation:ix-valentine-blush-shimmer 4400ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-valentine-blush .ix-scan{animation:ix-valentine-blush-scan 6600ms linear infinite}
+.ix-style-valentine-blush .ix-flow{animation:ix-valentine-blush-flow 1320ms linear infinite}
+.ix-style-valentine-blush .ix-nudge{animation:ix-valentine-blush-nudge 1760ms ease-in-out infinite alternate}
+.ix-style-valentine-blush .ix-progress{transform-origin:left;animation:ix-valentine-blush-grow 12s linear infinite}
+@keyframes ix-valentine-blush-draw{to{stroke-dashoffset:0}}
+@keyframes ix-valentine-blush-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-valentine-blush-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-valentine-blush-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-valentine-blush-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-valentine-blush-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-valentine-blush-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-valentine-blush-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-valentine-blush-blink{50%{opacity:0}}
+@keyframes ix-valentine-blush-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-valentine-blush-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-valentine-blush-sway{to{transform:translateY(6px)}}
+@keyframes ix-valentine-blush-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-valentine-blush-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-valentine-blush-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-valentine-blush-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-valentine-blush-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-valentine-blush-nudge{to{transform:translateX(18px)}}
+@keyframes ix-valentine-blush-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-valentine-blush svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-valentine-blush{--ix-muted:#805763;--ix-accent-text:#c22c50;--ix-on-accent:#ffffff;--ix-surface:#f2e1e4;--ix-rule:#d7c0c5;--ix-series-1:#e0315a;--ix-series-2:#ffb3c1;--ix-series-3:#89626d;--ix-series-4:#952440;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-valentine-blush .ix-layout-title,.ix-style-valentine-blush .ix-layout-section,.ix-style-valentine-blush .ix-layout-content,.ix-style-valentine-blush .ix-layout-two-column,.ix-style-valentine-blush .ix-layout-image,.ix-style-valentine-blush .ix-layout-quote,.ix-style-valentine-blush .ix-layout-data,.ix-style-valentine-blush .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-valentine-blush .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-valentine-blush .ix-layout-title .ix-title,.ix-style-valentine-blush .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-valentine-blush .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-valentine-blush .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-valentine-blush .ix-body{max-width:42ch}.ix-style-valentine-blush .ix-body li{margin:.35em 0}
+.ix-style-valentine-blush .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-valentine-blush .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-valentine-blush .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-valentine-blush .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-valentine-blush .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-valentine-blush .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-valentine-blush .ix-media>img,.ix-style-valentine-blush .ix-media>svg,.ix-style-valentine-blush .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-valentine-blush .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-valentine-blush .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-valentine-blush .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-valentine-blush .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-valentine-blush .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-valentine-blush .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-valentine-blush .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-valentine-blush .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-valentine-blush .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-valentine-blush .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-valentine-blush .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-valentine-blush .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-valentine-blush .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-valentine-blush .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-valentine-blush .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-valentine-blush .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-valentine-blush .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-valentine-blush .ix-layout-image .ix-body{align-self:start}
+.ix-style-valentine-blush .ix-layout-quote{padding-inline:14cqw}.ix-style-valentine-blush .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-valentine-blush .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-valentine-blush .ix-layout-closing{text-align:center;justify-items:center}

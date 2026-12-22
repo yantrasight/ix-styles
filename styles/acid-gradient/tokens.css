@@ -1,0 +1,72 @@
+.ix-style-acid-gradient{--ix-ground:#141414;--ix-ink:#ffffff;--ix-accent:#c6ff3d;--ix-glow:#ff2fb3;--ix-font-display:'Unbounded','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'IBM Plex Mono',Consolas,monospace;--ix-ease:cubic-bezier(.2,.9,.3,1.1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-acid-gradient h1,.ix-style-acid-gradient h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-acid-gradient .ix-accent{color:var(--ix-accent)}
+.ix-style-acid-gradient .ix-enter{animation:ix-acid-gradient-enter 700ms var(--ix-ease) both}
+@keyframes ix-acid-gradient-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-acid-gradient .ix-enter{animation:none}}
+.ix-style-acid-gradient .ix-enter,.ix-style-acid-gradient .ix-pop,.ix-style-acid-gradient .ix-stamp,.ix-style-acid-gradient .ix-slam,.ix-style-acid-gradient .ix-slide,.ix-style-acid-gradient .ix-flip,.ix-style-acid-gradient .ix-snap,.ix-style-acid-gradient .ix-breathe,.ix-style-acid-gradient .ix-swell,.ix-style-acid-gradient .ix-drift,.ix-style-acid-gradient .ix-bloom,.ix-style-acid-gradient .ix-sway,.ix-style-acid-gradient .ix-push,.ix-style-acid-gradient .ix-bleed,.ix-style-acid-gradient .ix-nudge,.ix-style-acid-gradient .ix-progress,.ix-style-acid-gradient .ix-travel,.ix-style-acid-gradient .ix-shimmer,.ix-style-acid-gradient .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-acid-gradient .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-acid-gradient-draw 960ms cubic-bezier(.2,.9,.3,1.1) both}
+.ix-style-acid-gradient .ix-late{animation-delay:540ms}
+.ix-style-acid-gradient .ix-pop,.ix-style-acid-gradient .ix-stamp{animation:ix-acid-gradient-pop 360ms cubic-bezier(.2,.9,.3,1.1) both}
+.ix-style-acid-gradient .ix-slam{animation:ix-acid-gradient-slam 210ms cubic-bezier(.2,.9,.3,1.1) both}
+.ix-style-acid-gradient .ix-slide{animation:ix-acid-gradient-slide 480ms cubic-bezier(.2,.9,.3,1.1) both}
+.ix-style-acid-gradient .ix-flip{animation:ix-acid-gradient-flip 300ms steps(4) both}
+.ix-style-acid-gradient .ix-type{animation:ix-acid-gradient-type 300ms steps(6) both}
+.ix-style-acid-gradient .ix-snap{animation:ix-acid-gradient-pop 180ms cubic-bezier(.2,.9,.3,1.1) both}
+.ix-style-acid-gradient .ix-travel{animation:ix-acid-gradient-travel 1440ms cubic-bezier(.2,.9,.3,1.1) infinite}
+.ix-style-acid-gradient .ix-pulse,.ix-style-acid-gradient .ix-flicker{animation:ix-acid-gradient-flicker 1800ms ease-in-out infinite}
+.ix-style-acid-gradient .ix-blink{animation:ix-acid-gradient-blink 1s steps(2) infinite}
+.ix-style-acid-gradient .ix-breathe,.ix-style-acid-gradient .ix-swell{animation:ix-acid-gradient-breathe 3600ms ease-in-out infinite}
+.ix-style-acid-gradient .ix-drift,.ix-style-acid-gradient .ix-bloom{animation:ix-acid-gradient-drift 8400ms ease-in-out infinite alternate}
+.ix-style-acid-gradient .ix-sway{animation:ix-acid-gradient-sway 3000ms ease-in-out infinite alternate}
+.ix-style-acid-gradient .ix-push{animation:ix-acid-gradient-push 7200ms linear both}
+.ix-style-acid-gradient .ix-bleed{animation:ix-acid-gradient-bleed 1440ms cubic-bezier(.2,.9,.3,1.1) both}
+.ix-style-acid-gradient .ix-shimmer{animation:ix-acid-gradient-shimmer 2400ms cubic-bezier(.2,.9,.3,1.1) infinite}
+.ix-style-acid-gradient .ix-scan{animation:ix-acid-gradient-scan 3600ms linear infinite}
+.ix-style-acid-gradient .ix-flow{animation:ix-acid-gradient-flow 720ms linear infinite}
+.ix-style-acid-gradient .ix-nudge{animation:ix-acid-gradient-nudge 960ms ease-in-out infinite alternate}
+.ix-style-acid-gradient .ix-progress{transform-origin:left;animation:ix-acid-gradient-grow 12s linear infinite}
+@keyframes ix-acid-gradient-draw{to{stroke-dashoffset:0}}
+@keyframes ix-acid-gradient-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-acid-gradient-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-acid-gradient-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-acid-gradient-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-acid-gradient-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-acid-gradient-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-acid-gradient-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-acid-gradient-blink{50%{opacity:0}}
+@keyframes ix-acid-gradient-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-acid-gradient-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-acid-gradient-sway{to{transform:translateY(6px)}}
+@keyframes ix-acid-gradient-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-acid-gradient-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-acid-gradient-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-acid-gradient-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-acid-gradient-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-acid-gradient-nudge{to{transform:translateX(18px)}}
+@keyframes ix-acid-gradient-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-acid-gradient svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-acid-gradient{--ix-muted:#b9b9b9;--ix-accent-text:#c6ff3d;--ix-on-accent:#111111;--ix-surface:#242424;--ix-rule:#484848;--ix-series-1:#c6ff3d;--ix-series-2:#ff2fb3;--ix-series-3:#adadad;--ix-series-4:#e3ff9e;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-acid-gradient .ix-layout-title,.ix-style-acid-gradient .ix-layout-section,.ix-style-acid-gradient .ix-layout-content,.ix-style-acid-gradient .ix-layout-two-column,.ix-style-acid-gradient .ix-layout-image,.ix-style-acid-gradient .ix-layout-quote,.ix-style-acid-gradient .ix-layout-data,.ix-style-acid-gradient .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-acid-gradient .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-acid-gradient .ix-layout-title .ix-title,.ix-style-acid-gradient .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-acid-gradient .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-acid-gradient .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-acid-gradient .ix-body{max-width:42ch}.ix-style-acid-gradient .ix-body li{margin:.35em 0}
+.ix-style-acid-gradient .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-acid-gradient .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-acid-gradient .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-acid-gradient .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-acid-gradient .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-acid-gradient .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-acid-gradient .ix-media>img,.ix-style-acid-gradient .ix-media>svg,.ix-style-acid-gradient .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-acid-gradient .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-acid-gradient .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-acid-gradient .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-acid-gradient .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-acid-gradient .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-acid-gradient .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-acid-gradient .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-acid-gradient .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-acid-gradient .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-acid-gradient .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-acid-gradient .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-acid-gradient .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-acid-gradient .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-acid-gradient .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-acid-gradient .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-acid-gradient .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-acid-gradient .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-acid-gradient .ix-layout-image .ix-body{align-self:start}
+.ix-style-acid-gradient .ix-layout-quote{padding-inline:14cqw}.ix-style-acid-gradient .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-acid-gradient .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-acid-gradient .ix-layout-closing{text-align:center;justify-items:center}

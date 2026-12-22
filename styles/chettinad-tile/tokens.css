@@ -1,0 +1,72 @@
+.ix-style-chettinad-tile{--ix-ground:#f1e8d8;--ix-ink:#1d2a3a;--ix-accent:#b3362b;--ix-glow:#2f6e8f;--ix-font-display:Marcellus,Georgia,serif;--ix-font-text:'Mukta','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-chettinad-tile h1,.ix-style-chettinad-tile h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-chettinad-tile .ix-accent{color:var(--ix-accent)}
+.ix-style-chettinad-tile .ix-enter{animation:ix-chettinad-tile-enter 700ms var(--ix-ease) both}
+@keyframes ix-chettinad-tile-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-chettinad-tile .ix-enter{animation:none}}
+.ix-style-chettinad-tile .ix-enter,.ix-style-chettinad-tile .ix-pop,.ix-style-chettinad-tile .ix-stamp,.ix-style-chettinad-tile .ix-slam,.ix-style-chettinad-tile .ix-slide,.ix-style-chettinad-tile .ix-flip,.ix-style-chettinad-tile .ix-snap,.ix-style-chettinad-tile .ix-breathe,.ix-style-chettinad-tile .ix-swell,.ix-style-chettinad-tile .ix-drift,.ix-style-chettinad-tile .ix-bloom,.ix-style-chettinad-tile .ix-sway,.ix-style-chettinad-tile .ix-push,.ix-style-chettinad-tile .ix-bleed,.ix-style-chettinad-tile .ix-nudge,.ix-style-chettinad-tile .ix-progress,.ix-style-chettinad-tile .ix-travel,.ix-style-chettinad-tile .ix-shimmer,.ix-style-chettinad-tile .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-chettinad-tile .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-chettinad-tile-draw 1920ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-chettinad-tile .ix-late{animation-delay:1080ms}
+.ix-style-chettinad-tile .ix-pop,.ix-style-chettinad-tile .ix-stamp{animation:ix-chettinad-tile-pop 720ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-chettinad-tile .ix-slam{animation:ix-chettinad-tile-slam 420ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-chettinad-tile .ix-slide{animation:ix-chettinad-tile-slide 960ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-chettinad-tile .ix-flip{animation:ix-chettinad-tile-flip 600ms steps(4) both}
+.ix-style-chettinad-tile .ix-type{animation:ix-chettinad-tile-type 600ms steps(6) both}
+.ix-style-chettinad-tile .ix-snap{animation:ix-chettinad-tile-pop 360ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-chettinad-tile .ix-travel{animation:ix-chettinad-tile-travel 2880ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-chettinad-tile .ix-pulse,.ix-style-chettinad-tile .ix-flicker{animation:ix-chettinad-tile-flicker 3600ms ease-in-out infinite}
+.ix-style-chettinad-tile .ix-blink{animation:ix-chettinad-tile-blink 1s steps(2) infinite}
+.ix-style-chettinad-tile .ix-breathe,.ix-style-chettinad-tile .ix-swell{animation:ix-chettinad-tile-breathe 7200ms ease-in-out infinite}
+.ix-style-chettinad-tile .ix-drift,.ix-style-chettinad-tile .ix-bloom{animation:ix-chettinad-tile-drift 16800ms ease-in-out infinite alternate}
+.ix-style-chettinad-tile .ix-sway{animation:ix-chettinad-tile-sway 6000ms ease-in-out infinite alternate}
+.ix-style-chettinad-tile .ix-push{animation:ix-chettinad-tile-push 14400ms linear both}
+.ix-style-chettinad-tile .ix-bleed{animation:ix-chettinad-tile-bleed 2880ms cubic-bezier(.3,0,.2,1) both}
+.ix-style-chettinad-tile .ix-shimmer{animation:ix-chettinad-tile-shimmer 4800ms cubic-bezier(.3,0,.2,1) infinite}
+.ix-style-chettinad-tile .ix-scan{animation:ix-chettinad-tile-scan 7200ms linear infinite}
+.ix-style-chettinad-tile .ix-flow{animation:ix-chettinad-tile-flow 1440ms linear infinite}
+.ix-style-chettinad-tile .ix-nudge{animation:ix-chettinad-tile-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-chettinad-tile .ix-progress{transform-origin:left;animation:ix-chettinad-tile-grow 12s linear infinite}
+@keyframes ix-chettinad-tile-draw{to{stroke-dashoffset:0}}
+@keyframes ix-chettinad-tile-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-chettinad-tile-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-chettinad-tile-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-chettinad-tile-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-chettinad-tile-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-chettinad-tile-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-chettinad-tile-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-chettinad-tile-blink{50%{opacity:0}}
+@keyframes ix-chettinad-tile-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-chettinad-tile-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-chettinad-tile-sway{to{transform:translateY(6px)}}
+@keyframes ix-chettinad-tile-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-chettinad-tile-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-chettinad-tile-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-chettinad-tile-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-chettinad-tile-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-chettinad-tile-nudge{to{transform:translateX(18px)}}
+@keyframes ix-chettinad-tile-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-chettinad-tile svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-chettinad-tile{--ix-muted:#5d6369;--ix-accent-text:#b3362b;--ix-on-accent:#ffffff;--ix-surface:#e2dbcd;--ix-rule:#c2beb5;--ix-series-1:#b3362b;--ix-series-2:#2f6e8f;--ix-series-3:#676d71;--ix-series-4:#683033;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-chettinad-tile .ix-layout-title,.ix-style-chettinad-tile .ix-layout-section,.ix-style-chettinad-tile .ix-layout-content,.ix-style-chettinad-tile .ix-layout-two-column,.ix-style-chettinad-tile .ix-layout-image,.ix-style-chettinad-tile .ix-layout-quote,.ix-style-chettinad-tile .ix-layout-data,.ix-style-chettinad-tile .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-chettinad-tile .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-chettinad-tile .ix-layout-title .ix-title,.ix-style-chettinad-tile .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-chettinad-tile .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-chettinad-tile .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-chettinad-tile .ix-body{max-width:42ch}.ix-style-chettinad-tile .ix-body li{margin:.35em 0}
+.ix-style-chettinad-tile .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-chettinad-tile .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-chettinad-tile .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-chettinad-tile .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-chettinad-tile .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-chettinad-tile .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-chettinad-tile .ix-media>img,.ix-style-chettinad-tile .ix-media>svg,.ix-style-chettinad-tile .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-chettinad-tile .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-chettinad-tile .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-chettinad-tile .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-chettinad-tile .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-chettinad-tile .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-chettinad-tile .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-chettinad-tile .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-chettinad-tile .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-chettinad-tile .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-chettinad-tile .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-chettinad-tile .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-chettinad-tile .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-chettinad-tile .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-chettinad-tile .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-chettinad-tile .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-chettinad-tile .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-chettinad-tile .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-chettinad-tile .ix-layout-image .ix-body{align-self:start}
+.ix-style-chettinad-tile .ix-layout-quote{padding-inline:14cqw}.ix-style-chettinad-tile .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-chettinad-tile .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-chettinad-tile .ix-layout-closing{text-align:center;justify-items:center}

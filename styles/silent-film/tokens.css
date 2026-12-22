@@ -1,0 +1,72 @@
+.ix-style-silent-film{--ix-ground:#0b0b0b;--ix-ink:#f0ead6;--ix-accent:#d9c79e;--ix-glow:transparent;--ix-font-display:Limelight,'Copperplate',Georgia,serif;--ix-font-text:'EB Garamond',Garamond,Georgia,serif;--ix-ease:cubic-bezier(.4,0,.2,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-silent-film h1,.ix-style-silent-film h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-silent-film .ix-accent{color:var(--ix-accent)}
+.ix-style-silent-film .ix-enter{animation:ix-silent-film-enter 700ms var(--ix-ease) both}
+@keyframes ix-silent-film-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-silent-film .ix-enter{animation:none}}
+.ix-style-silent-film .ix-enter,.ix-style-silent-film .ix-pop,.ix-style-silent-film .ix-stamp,.ix-style-silent-film .ix-slam,.ix-style-silent-film .ix-slide,.ix-style-silent-film .ix-flip,.ix-style-silent-film .ix-snap,.ix-style-silent-film .ix-breathe,.ix-style-silent-film .ix-swell,.ix-style-silent-film .ix-drift,.ix-style-silent-film .ix-bloom,.ix-style-silent-film .ix-sway,.ix-style-silent-film .ix-push,.ix-style-silent-film .ix-bleed,.ix-style-silent-film .ix-nudge,.ix-style-silent-film .ix-progress,.ix-style-silent-film .ix-travel,.ix-style-silent-film .ix-shimmer,.ix-style-silent-film .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-silent-film .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-silent-film-draw 1920ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-silent-film .ix-late{animation-delay:1080ms}
+.ix-style-silent-film .ix-pop,.ix-style-silent-film .ix-stamp{animation:ix-silent-film-pop 720ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-silent-film .ix-slam{animation:ix-silent-film-slam 420ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-silent-film .ix-slide{animation:ix-silent-film-slide 960ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-silent-film .ix-flip{animation:ix-silent-film-flip 600ms steps(4) both}
+.ix-style-silent-film .ix-type{animation:ix-silent-film-type 600ms steps(6) both}
+.ix-style-silent-film .ix-snap{animation:ix-silent-film-pop 360ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-silent-film .ix-travel{animation:ix-silent-film-travel 2880ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-silent-film .ix-pulse,.ix-style-silent-film .ix-flicker{animation:ix-silent-film-flicker 3600ms ease-in-out infinite}
+.ix-style-silent-film .ix-blink{animation:ix-silent-film-blink 1s steps(2) infinite}
+.ix-style-silent-film .ix-breathe,.ix-style-silent-film .ix-swell{animation:ix-silent-film-breathe 7200ms ease-in-out infinite}
+.ix-style-silent-film .ix-drift,.ix-style-silent-film .ix-bloom{animation:ix-silent-film-drift 16800ms ease-in-out infinite alternate}
+.ix-style-silent-film .ix-sway{animation:ix-silent-film-sway 6000ms ease-in-out infinite alternate}
+.ix-style-silent-film .ix-push{animation:ix-silent-film-push 14400ms linear both}
+.ix-style-silent-film .ix-bleed{animation:ix-silent-film-bleed 2880ms cubic-bezier(.4,0,.2,1) both}
+.ix-style-silent-film .ix-shimmer{animation:ix-silent-film-shimmer 4800ms cubic-bezier(.4,0,.2,1) infinite}
+.ix-style-silent-film .ix-scan{animation:ix-silent-film-scan 7200ms linear infinite}
+.ix-style-silent-film .ix-flow{animation:ix-silent-film-flow 1440ms linear infinite}
+.ix-style-silent-film .ix-nudge{animation:ix-silent-film-nudge 1920ms ease-in-out infinite alternate}
+.ix-style-silent-film .ix-progress{transform-origin:left;animation:ix-silent-film-grow 12s linear infinite}
+@keyframes ix-silent-film-draw{to{stroke-dashoffset:0}}
+@keyframes ix-silent-film-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-silent-film-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-silent-film-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-silent-film-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-silent-film-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-silent-film-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-silent-film-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-silent-film-blink{50%{opacity:0}}
+@keyframes ix-silent-film-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-silent-film-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-silent-film-sway{to{transform:translateY(6px)}}
+@keyframes ix-silent-film-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-silent-film-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-silent-film-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-silent-film-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-silent-film-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-silent-film-nudge{to{transform:translateX(18px)}}
+@keyframes ix-silent-film-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-silent-film svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-silent-film{--ix-muted:#aba799;--ix-accent-text:#d9c79e;--ix-on-accent:#0b0b0b;--ix-surface:#1b1b19;--ix-rule:#3d3c38;--ix-series-1:#d9c79e;--ix-series-2:#7c725c;--ix-series-3:#a09c8f;--ix-series-4:#e5d9ba;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-silent-film .ix-layout-title,.ix-style-silent-film .ix-layout-section,.ix-style-silent-film .ix-layout-content,.ix-style-silent-film .ix-layout-two-column,.ix-style-silent-film .ix-layout-image,.ix-style-silent-film .ix-layout-quote,.ix-style-silent-film .ix-layout-data,.ix-style-silent-film .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-silent-film .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-silent-film .ix-layout-title .ix-title,.ix-style-silent-film .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-silent-film .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-silent-film .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-silent-film .ix-body{max-width:42ch}.ix-style-silent-film .ix-body li{margin:.35em 0}
+.ix-style-silent-film .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-silent-film .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-silent-film .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-silent-film .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-silent-film .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-silent-film .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-silent-film .ix-media>img,.ix-style-silent-film .ix-media>svg,.ix-style-silent-film .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-silent-film .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-silent-film .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-silent-film .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-silent-film .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-silent-film .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-silent-film .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-silent-film .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-silent-film .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-silent-film .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-silent-film .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-silent-film .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-silent-film .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-silent-film .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-silent-film .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-silent-film .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-silent-film .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-silent-film .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-silent-film .ix-layout-image .ix-body{align-self:start}
+.ix-style-silent-film .ix-layout-quote{padding-inline:14cqw}.ix-style-silent-film .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-silent-film .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-silent-film .ix-layout-closing{text-align:center;justify-items:center}

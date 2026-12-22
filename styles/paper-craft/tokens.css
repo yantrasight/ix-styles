@@ -1,0 +1,72 @@
+.ix-style-paper-craft{--ix-ground:#f4e9d8;--ix-ink:#2b2118;--ix-accent:#e4572e;--ix-glow:transparent;--ix-font-display:'Rubik','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-font-text:'Rubik','Segoe UI',system-ui,Helvetica,Arial,sans-serif;--ix-ease:cubic-bezier(.3,1.3,.5,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-paper-craft h1,.ix-style-paper-craft h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-paper-craft .ix-accent{color:var(--ix-accent)}
+.ix-style-paper-craft .ix-enter{animation:ix-paper-craft-enter 700ms var(--ix-ease) both}
+@keyframes ix-paper-craft-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-paper-craft .ix-enter{animation:none}}
+.ix-style-paper-craft .ix-enter,.ix-style-paper-craft .ix-pop,.ix-style-paper-craft .ix-stamp,.ix-style-paper-craft .ix-slam,.ix-style-paper-craft .ix-slide,.ix-style-paper-craft .ix-flip,.ix-style-paper-craft .ix-snap,.ix-style-paper-craft .ix-breathe,.ix-style-paper-craft .ix-swell,.ix-style-paper-craft .ix-drift,.ix-style-paper-craft .ix-bloom,.ix-style-paper-craft .ix-sway,.ix-style-paper-craft .ix-push,.ix-style-paper-craft .ix-bleed,.ix-style-paper-craft .ix-nudge,.ix-style-paper-craft .ix-progress,.ix-style-paper-craft .ix-travel,.ix-style-paper-craft .ix-shimmer,.ix-style-paper-craft .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-paper-craft .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-paper-craft-draw 1600ms cubic-bezier(.3,1.3,.5,1) both}
+.ix-style-paper-craft .ix-late{animation-delay:900ms}
+.ix-style-paper-craft .ix-pop,.ix-style-paper-craft .ix-stamp{animation:ix-paper-craft-pop 600ms cubic-bezier(.3,1.3,.5,1) both}
+.ix-style-paper-craft .ix-slam{animation:ix-paper-craft-slam 350ms cubic-bezier(.3,1.3,.5,1) both}
+.ix-style-paper-craft .ix-slide{animation:ix-paper-craft-slide 800ms cubic-bezier(.3,1.3,.5,1) both}
+.ix-style-paper-craft .ix-flip{animation:ix-paper-craft-flip 500ms steps(4) both}
+.ix-style-paper-craft .ix-type{animation:ix-paper-craft-type 500ms steps(6) both}
+.ix-style-paper-craft .ix-snap{animation:ix-paper-craft-pop 300ms cubic-bezier(.3,1.3,.5,1) both}
+.ix-style-paper-craft .ix-travel{animation:ix-paper-craft-travel 2400ms cubic-bezier(.3,1.3,.5,1) infinite}
+.ix-style-paper-craft .ix-pulse,.ix-style-paper-craft .ix-flicker{animation:ix-paper-craft-flicker 3000ms ease-in-out infinite}
+.ix-style-paper-craft .ix-blink{animation:ix-paper-craft-blink 1s steps(2) infinite}
+.ix-style-paper-craft .ix-breathe,.ix-style-paper-craft .ix-swell{animation:ix-paper-craft-breathe 6000ms ease-in-out infinite}
+.ix-style-paper-craft .ix-drift,.ix-style-paper-craft .ix-bloom{animation:ix-paper-craft-drift 14000ms ease-in-out infinite alternate}
+.ix-style-paper-craft .ix-sway{animation:ix-paper-craft-sway 5000ms ease-in-out infinite alternate}
+.ix-style-paper-craft .ix-push{animation:ix-paper-craft-push 12000ms linear both}
+.ix-style-paper-craft .ix-bleed{animation:ix-paper-craft-bleed 2400ms cubic-bezier(.3,1.3,.5,1) both}
+.ix-style-paper-craft .ix-shimmer{animation:ix-paper-craft-shimmer 4000ms cubic-bezier(.3,1.3,.5,1) infinite}
+.ix-style-paper-craft .ix-scan{animation:ix-paper-craft-scan 6000ms linear infinite}
+.ix-style-paper-craft .ix-flow{animation:ix-paper-craft-flow 1200ms linear infinite}
+.ix-style-paper-craft .ix-nudge{animation:ix-paper-craft-nudge 1600ms ease-in-out infinite alternate}
+.ix-style-paper-craft .ix-progress{transform-origin:left;animation:ix-paper-craft-grow 12s linear infinite}
+@keyframes ix-paper-craft-draw{to{stroke-dashoffset:0}}
+@keyframes ix-paper-craft-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-paper-craft-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-paper-craft-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-paper-craft-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-paper-craft-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-paper-craft-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-paper-craft-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-paper-craft-blink{50%{opacity:0}}
+@keyframes ix-paper-craft-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-paper-craft-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-paper-craft-sway{to{transform:translateY(6px)}}
+@keyframes ix-paper-craft-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-paper-craft-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-paper-craft-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-paper-craft-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-paper-craft-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-paper-craft-nudge{to{transform:translateX(18px)}}
+@keyframes ix-paper-craft-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-paper-craft svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-paper-craft{--ix-muted:#675d52;--ix-accent-text:#ad4727;--ix-on-accent:#111111;--ix-surface:#e6dbcb;--ix-rule:#c8bdae;--ix-series-1:#e4572e;--ix-series-2:#eb997b;--ix-series-3:#71675b;--ix-series-4:#883c23;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-paper-craft .ix-layout-title,.ix-style-paper-craft .ix-layout-section,.ix-style-paper-craft .ix-layout-content,.ix-style-paper-craft .ix-layout-two-column,.ix-style-paper-craft .ix-layout-image,.ix-style-paper-craft .ix-layout-quote,.ix-style-paper-craft .ix-layout-data,.ix-style-paper-craft .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-paper-craft .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-paper-craft .ix-layout-title .ix-title,.ix-style-paper-craft .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-paper-craft .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-paper-craft .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-paper-craft .ix-body{max-width:42ch}.ix-style-paper-craft .ix-body li{margin:.35em 0}
+.ix-style-paper-craft .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-paper-craft .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-paper-craft .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-paper-craft .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-paper-craft .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-paper-craft .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-paper-craft .ix-media>img,.ix-style-paper-craft .ix-media>svg,.ix-style-paper-craft .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-paper-craft .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-paper-craft .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-paper-craft .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-paper-craft .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-paper-craft .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-paper-craft .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-paper-craft .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-paper-craft .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-paper-craft .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-paper-craft .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-paper-craft .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-paper-craft .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-paper-craft .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-paper-craft .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-paper-craft .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-paper-craft .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-paper-craft .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-paper-craft .ix-layout-image .ix-body{align-self:start}
+.ix-style-paper-craft .ix-layout-quote{padding-inline:14cqw}.ix-style-paper-craft .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-paper-craft .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-paper-craft .ix-layout-closing{text-align:center;justify-items:center}

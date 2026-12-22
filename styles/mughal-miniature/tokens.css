@@ -1,0 +1,72 @@
+.ix-style-mughal-miniature{--ix-ground:#f3e6c4;--ix-ink:#2b1d10;--ix-accent:#2a6f5a;--ix-glow:#c9952b;--ix-font-display:Amiri,Georgia,serif;--ix-font-text:Lora,Georgia,serif;--ix-ease:cubic-bezier(.33,0,.15,1);background:var(--ix-ground);color:var(--ix-ink);font-family:var(--ix-font-text)}
+.ix-style-mughal-miniature h1,.ix-style-mughal-miniature h2{font-family:var(--ix-font-display);color:var(--ix-ink)}
+.ix-style-mughal-miniature .ix-accent{color:var(--ix-accent)}
+.ix-style-mughal-miniature .ix-enter{animation:ix-mughal-miniature-enter 700ms var(--ix-ease) both}
+@keyframes ix-mughal-miniature-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ix-style-mughal-miniature .ix-enter{animation:none}}
+.ix-style-mughal-miniature .ix-enter,.ix-style-mughal-miniature .ix-pop,.ix-style-mughal-miniature .ix-stamp,.ix-style-mughal-miniature .ix-slam,.ix-style-mughal-miniature .ix-slide,.ix-style-mughal-miniature .ix-flip,.ix-style-mughal-miniature .ix-snap,.ix-style-mughal-miniature .ix-breathe,.ix-style-mughal-miniature .ix-swell,.ix-style-mughal-miniature .ix-drift,.ix-style-mughal-miniature .ix-bloom,.ix-style-mughal-miniature .ix-sway,.ix-style-mughal-miniature .ix-push,.ix-style-mughal-miniature .ix-bleed,.ix-style-mughal-miniature .ix-nudge,.ix-style-mughal-miniature .ix-progress,.ix-style-mughal-miniature .ix-travel,.ix-style-mughal-miniature .ix-shimmer,.ix-style-mughal-miniature .ix-scan{transform-box:fill-box;transform-origin:center}
+.ix-style-mughal-miniature .ix-draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:ix-mughal-miniature-draw 2400ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-late{animation-delay:1350ms}
+.ix-style-mughal-miniature .ix-pop,.ix-style-mughal-miniature .ix-stamp{animation:ix-mughal-miniature-pop 900ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-slam{animation:ix-mughal-miniature-slam 525ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-slide{animation:ix-mughal-miniature-slide 1200ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-flip{animation:ix-mughal-miniature-flip 750ms steps(4) both}
+.ix-style-mughal-miniature .ix-type{animation:ix-mughal-miniature-type 750ms steps(6) both}
+.ix-style-mughal-miniature .ix-snap{animation:ix-mughal-miniature-pop 450ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-travel{animation:ix-mughal-miniature-travel 3600ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-mughal-miniature .ix-pulse,.ix-style-mughal-miniature .ix-flicker{animation:ix-mughal-miniature-flicker 4500ms ease-in-out infinite}
+.ix-style-mughal-miniature .ix-blink{animation:ix-mughal-miniature-blink 1s steps(2) infinite}
+.ix-style-mughal-miniature .ix-breathe,.ix-style-mughal-miniature .ix-swell{animation:ix-mughal-miniature-breathe 9000ms ease-in-out infinite}
+.ix-style-mughal-miniature .ix-drift,.ix-style-mughal-miniature .ix-bloom{animation:ix-mughal-miniature-drift 21000ms ease-in-out infinite alternate}
+.ix-style-mughal-miniature .ix-sway{animation:ix-mughal-miniature-sway 7500ms ease-in-out infinite alternate}
+.ix-style-mughal-miniature .ix-push{animation:ix-mughal-miniature-push 18000ms linear both}
+.ix-style-mughal-miniature .ix-bleed{animation:ix-mughal-miniature-bleed 3600ms cubic-bezier(.33,0,.15,1) both}
+.ix-style-mughal-miniature .ix-shimmer{animation:ix-mughal-miniature-shimmer 6000ms cubic-bezier(.33,0,.15,1) infinite}
+.ix-style-mughal-miniature .ix-scan{animation:ix-mughal-miniature-scan 9000ms linear infinite}
+.ix-style-mughal-miniature .ix-flow{animation:ix-mughal-miniature-flow 1800ms linear infinite}
+.ix-style-mughal-miniature .ix-nudge{animation:ix-mughal-miniature-nudge 2400ms ease-in-out infinite alternate}
+.ix-style-mughal-miniature .ix-progress{transform-origin:left;animation:ix-mughal-miniature-grow 12s linear infinite}
+@keyframes ix-mughal-miniature-draw{to{stroke-dashoffset:0}}
+@keyframes ix-mughal-miniature-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ix-mughal-miniature-slam{from{opacity:0;transform:scale(1.5)}to{opacity:1;transform:none}}
+@keyframes ix-mughal-miniature-slide{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes ix-mughal-miniature-flip{from{opacity:0;transform:scaleY(.1)}to{opacity:1;transform:none}}
+@keyframes ix-mughal-miniature-type{from{opacity:0}to{opacity:1}}
+@keyframes ix-mughal-miniature-travel{from{transform:translateX(0)}to{transform:translateX(100px)}}
+@keyframes ix-mughal-miniature-flicker{0%,100%{opacity:.45}50%{opacity:.7}}
+@keyframes ix-mughal-miniature-blink{50%{opacity:0}}
+@keyframes ix-mughal-miniature-breathe{50%{transform:scale(1.05)}}
+@keyframes ix-mughal-miniature-drift{to{transform:translate(40px,-24px) rotate(4deg)}}
+@keyframes ix-mughal-miniature-sway{to{transform:translateY(6px)}}
+@keyframes ix-mughal-miniature-push{from{transform:scale(1)}to{transform:scale(1.03)}}
+@keyframes ix-mughal-miniature-bleed{from{opacity:0;transform:scale(.85)}to{transform:none}}
+@keyframes ix-mughal-miniature-shimmer{0%{transform:translateX(0);opacity:0}30%{opacity:1}70%{transform:translateX(300px);opacity:0}100%{opacity:0}}
+@keyframes ix-mughal-miniature-scan{from{transform:translateY(0)}to{transform:translateY(280px)}}
+@keyframes ix-mughal-miniature-flow{to{stroke-dashoffset:-48}}
+@keyframes ix-mughal-miniature-nudge{to{transform:translateX(18px)}}
+@keyframes ix-mughal-miniature-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.ix-style-mughal-miniature svg *{animation:none}}
+
+/* master: colour roles, type scale, grid, background, imagery, layouts */
+.ix-style-mughal-miniature{--ix-muted:#675946;--ix-accent-text:#2a6f5a;--ix-on-accent:#ffffff;--ix-surface:#e5d8b7;--ix-rule:#c7ba9c;--ix-series-1:#2a6f5a;--ix-series-2:#c9952b;--ix-series-3:#71634f;--ix-series-4:#2b4635;--ix-margin:6.2cqw;--ix-gutter:2.6cqw;container-type:size;box-sizing:border-box}
+.ix-style-mughal-miniature .ix-layout-title,.ix-style-mughal-miniature .ix-layout-section,.ix-style-mughal-miniature .ix-layout-content,.ix-style-mughal-miniature .ix-layout-two-column,.ix-style-mughal-miniature .ix-layout-image,.ix-style-mughal-miniature .ix-layout-quote,.ix-style-mughal-miniature .ix-layout-data,.ix-style-mughal-miniature .ix-layout-closing{display:grid;gap:var(--ix-gutter);padding:var(--ix-margin);align-content:center;width:100%;height:100%;box-sizing:border-box}
+.ix-style-mughal-miniature .ix-title{font-family:var(--ix-font-display);font-size:4.6cqw;font-weight:700;line-height:1.08;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-mughal-miniature .ix-layout-title .ix-title,.ix-style-mughal-miniature .ix-layout-closing .ix-title{font-size:7.4cqw;line-height:1.02;letter-spacing:-.01em}
+.ix-style-mughal-miniature .ix-sub{font-family:var(--ix-font-text);font-size:2.1cqw;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}
+.ix-style-mughal-miniature .ix-body{font-family:var(--ix-font-text);font-size:1.75cqw;font-weight:400;line-height:1.45;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-mughal-miniature .ix-body{max-width:42ch}.ix-style-mughal-miniature .ix-body li{margin:.35em 0}
+.ix-style-mughal-miniature .ix-caption{font-family:var(--ix-font-text);font-size:1.1cqw;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-muted);margin:0}
+.ix-style-mughal-miniature .ix-kicker{font-family:var(--ix-font-text);font-size:1.05cqw;font-weight:600;line-height:1.3;letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-mughal-miniature .ix-num{font-family:var(--ix-font-display);font-size:12cqw;font-weight:800;line-height:0.9;letter-spacing:0;text-transform:none;font-style:normal;color:var(--ix-accent-text);margin:0}
+.ix-style-mughal-miniature .ix-quote{font-family:var(--ix-font-display);font-size:4cqw;font-weight:400;line-height:1.2;letter-spacing:0;text-transform:none;font-style:normal;color:inherit;margin:0}.ix-style-mughal-miniature .ix-cite{font-family:var(--ix-font-text);font-size:1.1cqw;letter-spacing:.18em;text-transform:uppercase;color:var(--ix-muted)}
+.ix-style-mughal-miniature .ix-media{min-height:0;overflow:hidden;border-radius:0}.ix-style-mughal-miniature .ix-media>img,.ix-style-mughal-miniature .ix-media>svg,.ix-style-mughal-miniature .ix-media>video{width:100%;height:100%;object-fit:cover;display:block;}
+.ix-style-mughal-miniature .ix-chart{min-height:0;border-top:1px solid var(--ix-rule)}
+.ix-style-mughal-miniature .ix-card{background:var(--ix-surface);border-radius:.8cqw;padding:2cqw}.ix-style-mughal-miniature .ix-tag{display:inline-block;border:1px solid var(--ix-accent);color:var(--ix-accent-text);border-radius:.4cqw;padding:.2em .7em;font:600 1cqw var(--ix-font-text);letter-spacing:.12em;text-transform:uppercase}.ix-style-mughal-miniature .ix-stat{font:800 6cqw/1 var(--ix-font-display);color:var(--ix-accent-text)}.ix-style-mughal-miniature .ix-callout{border-left:.4cqw solid var(--ix-accent);padding-left:1.6cqw}.ix-style-mughal-miniature .ix-rule{border:0;border-top:2px solid var(--ix-accent);width:6cqw;margin:0}
+.ix-style-mughal-miniature .ix-pill{display:inline-block;padding:.5em 1.2em;border-radius:99em;background:var(--ix-ink);color:var(--ix-ground);font:600 1.2cqw var(--ix-font-text)}
+.ix-style-mughal-miniature .ix-layout-title{align-content:end;padding-bottom:12cqh}
+.ix-style-mughal-miniature .ix-layout-section{grid-template-columns:auto 1fr;align-items:end;column-gap:4cqw}.ix-style-mughal-miniature .ix-layout-section .ix-num{grid-row:span 2}
+.ix-style-mughal-miniature .ix-layout-content{align-content:start;padding-top:9cqh}
+.ix-style-mughal-miniature .ix-layout-two-column{grid-template-columns:1fr 1fr;align-content:start;padding-top:9cqh}.ix-style-mughal-miniature .ix-layout-two-column>:not(.ix-col){grid-column:1/-1}.ix-style-mughal-miniature .ix-col{border-top:2px solid var(--ix-accent);padding-top:1.4cqw;font:400 1.75cqw/1.45 var(--ix-font-text)}
+.ix-style-mughal-miniature .ix-layout-image{grid-template-columns:7fr 5fr;grid-template-rows:auto auto 1fr;align-content:stretch}.ix-style-mughal-miniature .ix-layout-image .ix-media{grid-row:1/-1;height:100%}.ix-style-mughal-miniature .ix-layout-image>:not(.ix-media){grid-column:2;align-self:end}.ix-style-mughal-miniature .ix-layout-image .ix-body{align-self:start}
+.ix-style-mughal-miniature .ix-layout-quote{padding-inline:14cqw}.ix-style-mughal-miniature .ix-layout-quote .ix-quote{border-left:.5cqw solid var(--ix-accent);padding-left:3cqw}
+.ix-style-mughal-miniature .ix-layout-data{grid-template-rows:auto auto 1fr auto;align-content:stretch}
+.ix-style-mughal-miniature .ix-layout-closing{text-align:center;justify-items:center}
