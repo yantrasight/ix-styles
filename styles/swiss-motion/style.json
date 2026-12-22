@@ -245,7 +245,8 @@
           "sub",
           "caption"
         ],
-        "use": "The ask or thank-you, centred."
+        "use": "The ask or thank-you, left-aligned like the rest.",
+        "centred": false
       }
     }
   },
